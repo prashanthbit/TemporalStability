@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "States, Not Traits: code and results"
+abstract: >-
+  Pipeline, models, audit package and committed result tables for an audit of
+  behaviour-derived Felder-Silverman learning-style indicators on the Open University
+  Learning Analytics Dataset.
+type: software
+license: MIT
+authors:
+  - family-names: "Prashanth Kumar"
+    given-names: "K. N."
+    affiliation: "Department of Computer Science and Engineering, Bangalore Institute of Technology"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add before release
+  # add co-authors here, in the order used on the paper
+keywords:
+  - learning analytics
+  - learning styles
+  - Felder-Silverman model
+  - explainable AI
+  - reproducibility
+  - OULAD
+preferred-citation:
+  type: article
+  title: >-
+    States, Not Traits: Construct Validity and Temporal Stability of Behaviour-Derived
+    Learning-Style Indicators in Virtual Learning Environments
+  authors:
+    - family-names: "Prashanth Kumar"
+      given-names: "K. N."
+  year: 2026
+  # journal, volume, pages and doi: add once accepted

@@ -1,0 +1,5 @@
+# lsaudit runtime dependencies, pinned to the versions the paper's results were produced
+# with. Any numpy>=1.24 / pandas>=2.0 / scikit-learn>=1.3 should work.
+numpy==2.0.2
+pandas==2.2.3
+scikit-learn==1.5.2
