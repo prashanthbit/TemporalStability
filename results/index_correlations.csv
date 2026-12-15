@@ -1,0 +1,7 @@
+index_a,index_b,n_weeks_both_defined,pearson_r,spearman_r,shared_activity_types,n_shared_activity_types
+active_reflective,sensing_intuitive,378342,0.29631135349217513,0.2295845417279575,oucontent,1
+active_reflective,visual_verbal,464990,0.09198767297270603,0.08087620254671234,forumng glossary oucollaborate oucontent,4
+active_reflective,sequential_global,495517,0.720426350856223,0.6706339052596417,oucontent resource,2
+sensing_intuitive,visual_verbal,369563,0.09343987623357913,0.08838953167951573,oucontent,1
+sensing_intuitive,sequential_global,393459,0.565403603709774,0.44719433204697995,oucontent,1
+visual_verbal,sequential_global,463391,0.11126899961704557,0.004635866883158547,oucontent,1

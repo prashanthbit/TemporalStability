@@ -62,7 +62,7 @@ def main():
             "sequential_global": "all 6 modules; a navigation-breadth proxy, NOT the FSLSM "
                                  "understanding dimension",
             "visual_verbal": "demonstration target only - degenerate by construction",
-            "sensing_intuitive_modnorm": "RETIRED stage-3 diagnostic (per-module cuts over "
+            "sensing_intuitive_modnorm": "retired diagnostic (per-module cuts over "
                                          "all modules). Its rows were removed from the "
                                          "results; it is not quoted anywhere."},
         "superseded": {
@@ -297,7 +297,7 @@ def main():
         "shap_ranking_*.csv; do not interpret them.",
         "Only the XGBoost models are explained with SHAP; on sensing the best model is the "
         "LSTM.",
-        "Two bugs found and fixed in stage 4: a merge-suffix collision made the persistence "
+        "Two bugs found and fixed before submission: a merge-suffix collision made the persistence "
         "baseline read the week t+1 label (0.781 -> 0.600 accuracy after the fix), and "
         "per-block scores were keyed on the presentation code alone (2 blocks instead of "
         "11).",
@@ -305,7 +305,7 @@ def main():
         "logreg rows come from the max_iter=2000 re-run.",
         "OULAD records daily click sums only: no timestamps, dwell time, within-day order, "
         "forum post-vs-read or question types, so most classic FSLSM indicators are not "
-        "computable (listed in code/README.md)."]
+        "computable (listed in docs/PIPELINE.md)."]
 
     with open(RESULTS_DIR / "paper_numbers.json", "w") as f:
         json.dump(P, f, indent=2, default=str)

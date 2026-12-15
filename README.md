@@ -1,8 +1,6 @@
 # States, Not Traits — code and results
 
-Code and results for the paper *States, Not Traits: Construct Validity and Temporal
-Stability of Behaviour-Derived Learning-Style Indicators in Virtual Learning
-Environments*.
+Code and results for the paper *States, Not Traits? An Audit of the Temporal Stability of Behaviour-Derived Learning-Style Indicators in Virtual Learning Environments* (IJIES, revision 1; submitted as *States, Not Traits: Construct Validity and Temporal Stability of Behaviour-Derived Learning-Style Indicators in Virtual Learning Environments*).
 
 The paper audits automatic learning-style detection on the Open University Learning
 Analytics Dataset (OULAD) and reports three findings: one Felder–Silverman dimension is
@@ -61,6 +59,56 @@ python make_paper_numbers.py              # rewrites results/paper_numbers.json
 `make_paper_numbers.py` reads only `results/`, so after a full run you can regenerate the
 manuscript's number file and diff it against the committed one.
 
+## Revision 1 (version 1.1.0): corrected re-run and new analyses
+
+Version 1.1.0 accompanies the revised manuscript ("States, Not Traits? An Audit of the
+Temporal Stability of Behaviour-Derived Learning-Style Indicators in Virtual Learning
+Environments"). It fixes two feature-processing errors and adds new analyses. Everything is in `revision1/` (code) and `results/revision1/` (outputs).
+
+**The two corrections** (`revision1/canon_common.py`):
+
+1. Standardisation is computed in double precision. A column that is constant over all
+   training rows is dropped. A column that is constant within one module's training rows
+   is set to zero for that module. Before the fix, module GGG's 2014 test rows got z-scores
+   of 240–1,900.
+2. `delta__week_norm` is removed. It is a rounding artefact of a quantity that should be
+   constant.
+
+**Which result file feeds which part of the revised paper:**
+
+| Revised paper element | Result file (under `results/revision1/`) | Script |
+|---|---|---|
+| Main results and all-metrics tables | `canonical/table4_main.csv` | `canon_tabular.py`, `canon_temporal.py`, `canon_analyse.py` |
+| Significance text, Holm adjustment | `canonical/tests_primary.csv`, `tests_vs_persistence.csv`, `tests_seq_vs_nonseq.csv` | `canon_analyse.py`, `canon_primary_tests.py` |
+| Per-presentation table (Appendix) | `canonical/block_scores_seed_avg.csv` | `canon_analyse.py` |
+| visual_verbal per-class table | `canonical/per_class_pooled.csv` | `canon_analyse.py` |
+| Feature-family ablation | `canonical/ablation_table.csv`, `ablation_excluded_columns.json` | `canon_analyse.py` |
+| SHAP table and figure | `canonical/shap/` | `canon_shap.py` |
+| Stability figure and method-comparison figure | `canonical/fig1_*.png`, `fig2_*.png` | `canon_figures.py` |
+| Robustness (label definitions, nulls, first-8-weeks check) | `canonical/robust/` | `canon_robust.py`, `canon_robust_tables.py` |
+| Clustering cost | `canonical/cluster_cost/` | `canon_cluster_cost.py` |
+| Schedule adjustment and event support | `A_*.csv` | `a_stability_adjusted.py` |
+| Design ladder | `B_*.csv` | `b_design_ladder.py` |
+| Transparent baselines | `C_*.csv` | `c_transparent_baselines.py` |
+| Outcomes at a fixed decision point, absolute fit | `D_*.csv` | `d_outcomes_decision_point.py`, `d_rq4_fit.py` |
+| Leave-module-out | `E_*.csv` | `e_leave_module_out.py` |
+| LaTeX of every revised table | `tex/` | `tex_tables.py`, `tex_tables_canon.py` |
+
+`results/revision1/canonical/CANONICAL.md` lists every corrected number next to the
+submitted one. `results/revision1/REPORT.md` describes the new analyses.
+
+**To reproduce** (data as above; about 6 hours on a 10-core laptop, CPU only):
+
+```bash
+make revision1        # or: make all   (original pipeline + EPM replication + revision 1)
+```
+
+`PY=python` tells the shell runners which interpreter to use; by default they look for
+`./.venv/bin/python`.
+
+`verify.py` checks the numbers of the *submitted* version (`results/paper_numbers.json`).
+The corrected numbers of the revised version are in `results/revision1/canonical/`.
+
 ## Where each paper element comes from
 
 | Paper element | Command | Output file |
@@ -81,8 +129,8 @@ manuscript's number file and diff it against the committed one.
 | Supplement S2 (EPM replication) | `python epm_build.py && python epm_indices.py && python epm_forecast.py && python epm_report.py` | `results/table_epm_replication.csv` |
 | **Every number in the manuscript** | `python make_paper_numbers.py` | `results/paper_numbers.json` |
 
-The per-stage maps, including intermediate tables not quoted in the paper, are in
-[docs/DEVELOPMENT-LOG.md](docs/DEVELOPMENT-LOG.md).
+The full maps, including intermediate tables not quoted in the paper, are in
+[docs/PIPELINE.md](docs/PIPELINE.md).
 
 ## The audit package
 
@@ -126,8 +174,8 @@ make_paper_numbers.py     builds results/paper_numbers.json from results/
 mapping_variants.py       robustness under four independent label definitions
 epm_*.py                  replication on the UCI Educational Process Mining dataset
 lsaudit/                  the reusable audit package and its 24 tests
-results/                  173 files: every table, figure and log the paper draws on
-docs/                     data instructions and the full development log
+results/                  every table and figure the paper draws on
+docs/                     data instructions and the pipeline reference
 ```
 
 ## Reproducibility notes
@@ -138,11 +186,13 @@ docs/                     data instructions and the full development log
   `results/paper_numbers.json` under `_provenance.seeds`.
 - **Versions.** `requirements.txt` is pinned, and `_provenance.software` records the exact
   versions used for the committed results.
-- **Subsampling.** Spectral and density-peak clustering were fitted on 5,000-instance
-  subsamples; full-scale fitting needs an estimated 165 GB pairwise matrix. The measured
-  cost of that cap is about 0.005 macro-F1 — see `results/clustering_scaling.csv`.
+- **Subsampling.** The clustering pipelines fit the clustering on 5,000 training instances and
+  the SVM on 10,000. Density-peak clustering needs a dense distance matrix (165 GB for the
+  full training set). Spectral clustering uses a sparse graph, but a full-size fit is
+  estimated at about 10 hours or more per seed. On validation, larger subsamples change
+  macro-F1 by -0.004 to +0.009; see `results/revision1/canonical/cluster_cost/`.
 - **Known limitations** are listed under `known_issues` in `results/paper_numbers.json` and
-  in the paper's Limitations section, not buried here.
+  in the paper's Limitations section.
 
 ## Data
 

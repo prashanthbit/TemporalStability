@@ -1,0 +1,79 @@
+{
+  "seed": 20260928,
+  "indices": {
+    "active_reflective": {
+      "pole_a": [
+        "forumng",
+        "oucollaborate",
+        "ouwiki",
+        "glossary",
+        "htmlactivity"
+      ],
+      "pole_b": [
+        "oucontent",
+        "resource"
+      ]
+    },
+    "sensing_intuitive": {
+      "pole_a": [
+        "quiz",
+        "externalquiz",
+        "questionnaire"
+      ],
+      "pole_b": [
+        "oucontent"
+      ]
+    },
+    "visual_verbal": {
+      "pole_a": [
+        "dataplus",
+        "dualpane",
+        "ouelluminate",
+        "oucollaborate"
+      ],
+      "pole_b": [
+        "forumng",
+        "glossary",
+        "oucontent"
+      ]
+    },
+    "sequential_global": {
+      "pole_a": [
+        "homepage",
+        "subpage",
+        "folder",
+        "page"
+      ],
+      "pole_b": [
+        "oucontent",
+        "resource",
+        "url"
+      ]
+    }
+  },
+  "active_student_weeks": 579438,
+  "degenerate_tertiles": {
+    "active_reflective": false,
+    "sensing_intuitive": false,
+    "visual_verbal": true,
+    "sequential_global": false
+  },
+  "tertile_cuts_from_2013": {
+    "active_reflective": [
+      -0.7168141592920354,
+      0.625
+    ],
+    "sensing_intuitive": [
+      -1.0,
+      -0.5555555555555556
+    ],
+    "visual_verbal": [
+      -1.0,
+      -1.0
+    ],
+    "sequential_global": [
+      0.0,
+      0.7272727272727273
+    ]
+  }
+}

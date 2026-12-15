@@ -4,7 +4,7 @@
 #
 # The tabular methods and the LSTM run in SEPARATE processes on purpose: xgboost links
 # libomp and torch links its own OpenMP runtime, and calling both inside one process
-# deadlocks on macOS (observed 2026-09-29: the worker sat at 0% CPU indefinitely).
+# deadlocks on macOS.
 #
 # ~40 min wall-clock with 4 workers on a 10-core laptop, no GPU.
 set -e

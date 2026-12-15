@@ -1,0 +1,104 @@
+
+=== D_twopole/consumption_vs_interaction [full] train=167172 test=204858 cuts=[-0.8571428571428571, -0.07536541153254925]
+  majority     seed=20260928 macroF1=0.1982 acc=0.4231 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.5116 acc=0.5352 kappa=0.2771 (0.0s)
+  xgboost      seed=20260928 macroF1=0.5640 acc=0.5787 kappa=0.3534 (103.88s)
+  majority     seed=20260929 macroF1=0.1982 acc=0.4231 kappa=0.0000 (0.0s)
+  persistence  seed=20260929 macroF1=0.5116 acc=0.5352 kappa=0.2771 (0.0s)
+  xgboost      seed=20260929 macroF1=0.5644 acc=0.5781 kappa=0.3523 (104.35s)
+  majority     seed=20260930 macroF1=0.1982 acc=0.4231 kappa=0.0000 (0.0s)
+  persistence  seed=20260930 macroF1=0.5116 acc=0.5352 kappa=0.2771 (0.0s)
+  xgboost      seed=20260930 macroF1=0.5624 acc=0.5760 kappa=0.3501 (62.84s)
+
+=== D_twopole/consumption_vs_interaction [family_strict] train=167172 test=204858 cuts=[-0.8571428571428571, -0.07536541153254925]
+  majority     seed=20260928 macroF1=0.1982 acc=0.4231 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.5116 acc=0.5352 kappa=0.2771 (0.0s)
+  xgboost      seed=20260928 macroF1=0.4546 acc=0.4621 kappa=0.1867 (15.02s)
+  majority     seed=20260929 macroF1=0.1982 acc=0.4231 kappa=0.0000 (0.0s)
+  persistence  seed=20260929 macroF1=0.5116 acc=0.5352 kappa=0.2771 (0.0s)
+  xgboost      seed=20260929 macroF1=0.4552 acc=0.4630 kappa=0.1874 (12.42s)
+  majority     seed=20260930 macroF1=0.1982 acc=0.4231 kappa=0.0000 (0.0s)
+  persistence  seed=20260930 macroF1=0.5116 acc=0.5352 kappa=0.2771 (0.0s)
+  xgboost      seed=20260930 macroF1=0.4546 acc=0.4625 kappa=0.1866 (13.94s)
+
+=== D_twopole/consumption_vs_interaction [full] train=167172 test=204858 cuts=[-0.8571428571428571, -0.07536541153254925]
+    epoch 0 val_macroF1=0.5876
+    epoch 1 val_macroF1=0.5963
+    epoch 2 val_macroF1=0.5957
+    epoch 3 val_macroF1=0.6018
+    epoch 4 val_macroF1=0.6050
+    epoch 5 val_macroF1=0.6059
+    epoch 6 val_macroF1=0.6064
+    epoch 7 val_macroF1=0.6067
+    epoch 8 val_macroF1=0.6085
+    epoch 9 val_macroF1=0.6075
+    epoch 10 val_macroF1=0.6085
+    epoch 11 val_macroF1=0.6090
+    epoch 12 val_macroF1=0.6079
+    epoch 13 val_macroF1=0.6071
+    epoch 14 val_macroF1=0.6084
+  lstm         seed=20260928 macroF1=0.5391 acc=0.5503 kappa=0.3167 (61.04s)
+    epoch 0 val_macroF1=0.5843
+    epoch 1 val_macroF1=0.5969
+    epoch 2 val_macroF1=0.6020
+    epoch 3 val_macroF1=0.6036
+    epoch 4 val_macroF1=0.6040
+    epoch 5 val_macroF1=0.6050
+    epoch 6 val_macroF1=0.6056
+    epoch 7 val_macroF1=0.6064
+    epoch 8 val_macroF1=0.6023
+    epoch 9 val_macroF1=0.6062
+    epoch 10 val_macroF1=0.6038
+  lstm         seed=20260929 macroF1=0.5455 acc=0.5578 kappa=0.3264 (54.41s)
+    epoch 0 val_macroF1=0.5867
+    epoch 1 val_macroF1=0.5990
+    epoch 2 val_macroF1=0.6012
+    epoch 3 val_macroF1=0.6010
+    epoch 4 val_macroF1=0.6036
+    epoch 5 val_macroF1=0.6050
+    epoch 6 val_macroF1=0.6087
+    epoch 7 val_macroF1=0.6047
+    epoch 8 val_macroF1=0.6073
+    epoch 9 val_macroF1=0.6068
+  lstm         seed=20260930 macroF1=0.5545 acc=0.5680 kappa=0.3403 (25.3s)
+
+=== D_twopole/consumption_vs_interaction [family_strict] train=167172 test=204858 cuts=[-0.8571428571428571, -0.07536541153254925]
+    epoch 0 val_macroF1=0.5050
+    epoch 1 val_macroF1=0.5133
+    epoch 2 val_macroF1=0.5277
+    epoch 3 val_macroF1=0.5279
+    epoch 4 val_macroF1=0.5310
+    epoch 5 val_macroF1=0.5340
+    epoch 6 val_macroF1=0.5348
+    epoch 7 val_macroF1=0.5336
+    epoch 8 val_macroF1=0.5353
+    epoch 9 val_macroF1=0.5382
+    epoch 10 val_macroF1=0.5362
+    epoch 11 val_macroF1=0.5336
+    epoch 12 val_macroF1=0.5352
+  lstm         seed=20260928 macroF1=0.4531 acc=0.4639 kappa=0.1849 (32.43s)
+    epoch 0 val_macroF1=0.5035
+    epoch 1 val_macroF1=0.5120
+    epoch 2 val_macroF1=0.5281
+    epoch 3 val_macroF1=0.5314
+    epoch 4 val_macroF1=0.5334
+    epoch 5 val_macroF1=0.5342
+    epoch 6 val_macroF1=0.5357
+    epoch 7 val_macroF1=0.5355
+    epoch 8 val_macroF1=0.5374
+    epoch 9 val_macroF1=0.5364
+    epoch 10 val_macroF1=0.5366
+    epoch 11 val_macroF1=0.5359
+  lstm         seed=20260929 macroF1=0.4563 acc=0.4646 kappa=0.1890 (34.24s)
+    epoch 0 val_macroF1=0.5064
+    epoch 1 val_macroF1=0.5160
+    epoch 2 val_macroF1=0.5278
+    epoch 3 val_macroF1=0.5307
+    epoch 4 val_macroF1=0.5335
+    epoch 5 val_macroF1=0.5335
+    epoch 6 val_macroF1=0.5351
+    epoch 7 val_macroF1=0.5378
+    epoch 8 val_macroF1=0.5349
+    epoch 9 val_macroF1=0.5362
+    epoch 10 val_macroF1=0.5362
+  lstm         seed=20260930 macroF1=0.4550 acc=0.4629 kappa=0.1876 (33.55s)

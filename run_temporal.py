@@ -1,4 +1,4 @@
-"""Stage 4: temporal models (LSTM and a small Transformer encoder) over the weekly
+"""Temporal models (LSTM and a small Transformer encoder) over the weekly
 sequence of weeks t-7..t, predicting the week-t+1 label.
 
 Same protocol as run_tabular.py: same instances, same splits, same labels, same

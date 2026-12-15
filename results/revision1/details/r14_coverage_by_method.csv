@@ -1,0 +1,9 @@
+index,protocol,test_rows_in_scope,test_labelled,share_test_rows_labelled,persistence_week_t_undefined,persistence_share_fallback_to_train_majority,persistence_note_in_model_runs,coverage_all_learned_methods,denominator_all_methods
+active_reflective,main (retrospective),320327,177430,0.5539027306471199,38810,0.21873414867835203,undefined_at_t=0.2187,1.0,177430
+sensing_intuitive,main (retrospective),187203,89206,0.47652014123705283,24971,0.2799251171445867,undefined_at_t=0.2799,1.0,89206
+sequential_global,main (retrospective),320327,203966,0.636743078166998,36059,0.17678926879970192,undefined_at_t=0.1768,1.0,203966
+visual_verbal,main (retrospective),320327,170480,0.53220615183859,38935,0.228384561238855,undefined_at_t=0.2284,1.0,170480
+active_reflective,prefix (>=4 active of weeks 0-7),334060,173604,0.5196790995629528,36793,0.211936360913343,,1.0,173604
+sensing_intuitive,prefix (>=4 active of weeks 0-7),195946,86469,0.44128994723035936,23588,0.2727914050122009,,1.0,86469
+sequential_global,prefix (>=4 active of weeks 0-7),334060,199112,0.5960366401245285,33738,0.1694423239181968,,1.0,199112
+visual_verbal,prefix (>=4 active of weeks 0-7),334060,167013,0.4999491109381548,37053,0.22185698119308078,,1.0,167013

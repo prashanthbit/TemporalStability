@@ -1,0 +1,11 @@
+{
+  "rule_<index>": "mean of the rule-derived weekly bipolar index over ALL weeks of the presentation in which it is defined (weeks 0..end; retrospective, includes weeks after any decision point); all six modules, including sensing_intuitive outside DDD/FFF/GGG",
+  "pred_<index>": "mean predicted class (0/1/2) of the paper's XGBoost (seed 20260928) over the 2014 test weeks of the presentation; sensing_intuitive restricted to DDD/FFF/GGG (ORIGINAL features, before the standardisation / delta__week_norm fixes)",
+  "pred_fixed_<index>": "same aggregation, predictions of the XGBoost refitted on the fixed features (revision1/c_transparent_baselines.py, seed 20260928)",
+  "unit": "student-presentation in the 19,384 modelling cohort (>= 8 active weeks over the whole presentation); learners in both years keep 2013 only, but a learner can still hold several presentations in one year",
+  "outcome": "success = Pass or Distinction; Withdrawn and Fail = 0",
+  "controls": "log1p(total clicks), active weeks, n assessments submitted, all over the whole presentation; module FE + year dummy; all continuous terms z-scored",
+  "published_covariance": "HC1 (heteroskedasticity-robust, NOT clustered)",
+  "n_rows": 19384,
+  "n_learners": 19239
+}

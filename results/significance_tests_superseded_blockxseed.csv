@@ -1,0 +1,22 @@
+target,comparison,test,n_pairs,statistic,p_value,mean_diff_macro_f1,n_only_a_correct,n_only_b_correct
+active_reflective,transformer vs xgboost,wilcoxon_block_x_seed,55,145.0,1.6356816381526557e-07,-0.013712170020645514,,
+active_reflective,transformer vs xgboost,wilcoxon_seeds,5,0.0,0.0625,-0.012938380124297887,,
+active_reflective,transformer vs xgboost,mcnemar_seed20260928,24993,391.9857560116833,0.0,,10931.0,14062.0
+active_reflective,transformer vs persistence,wilcoxon_block_x_seed,55,71.0,4.7242437027875215e-09,0.034035124930380765,,
+active_reflective,transformer vs persistence,wilcoxon_seeds,5,0.0,0.0625,0.05441360731899634,,
+active_reflective,transformer vs persistence,mcnemar_seed20260928,45663,906.5623371219586,0.0,,26049.0,19614.0
+sensing_intuitive,lstm vs xgboost,wilcoxon_block_x_seed,30,26.0,1.991167664527893e-06,0.028026967491097572,,
+sensing_intuitive,lstm vs xgboost,wilcoxon_seeds,5,0.0,0.0625,0.03530611326211049,,
+sensing_intuitive,lstm vs xgboost,mcnemar_seed20260928,19972,2430.3569497296216,0.0,,6502.0,13470.0
+sensing_intuitive,lstm vs persistence,wilcoxon_block_x_seed,30,0.0,1.862645149230957e-09,0.08938444741173521,,
+sensing_intuitive,lstm vs persistence,wilcoxon_seeds,5,0.0,0.0625,0.0803908806706489,,
+sensing_intuitive,lstm vs persistence,mcnemar_seed20260928,27610,98.48609199565375,0.0,,14630.0,12980.0
+sequential_global,lstm vs xgboost,wilcoxon_block_x_seed,55,596.0,0.1448770988047386,1.6654881631238507e-05,,
+sequential_global,lstm vs xgboost,wilcoxon_seeds,5,2.0,0.1875,-0.0031446671538730266,,
+sequential_global,lstm vs xgboost,mcnemar_seed20260928,30498,66.20896452226376,4.440892098500626e-16,,14538.0,15960.0
+sequential_global,lstm vs persistence,wilcoxon_block_x_seed,55,265.0,2.3248213636830962e-05,0.044651231503658524,,
+sequential_global,lstm vs persistence,wilcoxon_seeds,5,0.0,0.0625,0.07041863255776108,,
+sequential_global,lstm vs persistence,mcnemar_seed20260928,68629,1190.2467470019963,0.0,,38834.0,29795.0
+visual_verbal,lstm vs persistence,wilcoxon_block_x_seed,55,129.0,4.159703309878034e-06,-0.03862103944820911,,
+visual_verbal,lstm vs persistence,wilcoxon_seeds,5,0.0,0.0625,-0.027877167519905988,,
+visual_verbal,lstm vs persistence,mcnemar_seed20260928,14442,11265.061972026035,0.0,,843.0,13599.0

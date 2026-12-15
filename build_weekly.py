@@ -1,4 +1,4 @@
-"""Stage 3, step 1: build the per-student, per-module-presentation, per-WEEK tables.
+"""Build the per-student, per-module-presentation, per-WEEK tables.
 
 Inputs  : data/raw/*.csv (OULAD, Kuzilek et al. 2017, CC BY 4.0)
 Outputs : data/processed/weekly_activity.parquet

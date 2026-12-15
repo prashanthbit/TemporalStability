@@ -1,0 +1,9 @@
+target,kind,selected,val_macro_f1_mean,test_macro_f1_mean,candidates
+active_reflective,sequence,lstm,0.6689502238131123,0.6210665595007747,lstm:0.6690;transformer:0.6664
+active_reflective,non_sequence,xgboost,0.6774669762224701,0.635569277776189,logreg:0.6002;rf:0.6713;xgboost:0.6775;kmeans_svm:0.6177;fcm_svm:0.6177;spectral_svm:0.6176;dpc_svm:0.6175
+sensing_intuitive,sequence,lstm,0.5227834846599853,0.5015951498694987,lstm:0.5228;transformer:0.5156
+sensing_intuitive,non_sequence,xgboost,0.5288467844210473,0.466440383916398,logreg:0.4563;rf:0.5048;xgboost:0.5288;kmeans_svm:0.4478;fcm_svm:0.4473;spectral_svm:0.4479;dpc_svm:0.4482
+sequential_global,sequence,lstm,0.6494513688738527,0.5558297467269564,lstm:0.6495;transformer:0.6465
+sequential_global,non_sequence,xgboost,0.6529961277921347,0.5614792502341638,logreg:0.6032;rf:0.6486;xgboost:0.6530;kmeans_svm:0.5887;fcm_svm:0.5886;spectral_svm:0.5888;dpc_svm:0.5885
+visual_verbal,sequence,lstm,0.34472693350370437,0.35344544713669696,lstm:0.3447;transformer:0.3389
+visual_verbal,non_sequence,xgboost,0.3513110004467088,0.3503523025566838,logreg:0.3407;rf:0.3321;xgboost:0.3513

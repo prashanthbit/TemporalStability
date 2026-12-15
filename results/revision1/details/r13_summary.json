@@ -1,0 +1,38 @@
+{
+  "scipy_version": "1.13.1",
+  "exact_null_attainable_p_n6": [
+    0.03125,
+    0.0625,
+    0.09375,
+    0.15625
+  ],
+  "exact_null_attainable_p_n11": [
+    0.0009765625,
+    0.001953125,
+    0.0029296875,
+    0.0048828125
+  ],
+  "selection_of_best_sequence_model": {
+    "active_reflective": {
+      "lstm_test_macro_f1": 0.6214479713318366,
+      "transformer_test_macro_f1": 0.6221895163451063,
+      "chosen": "transformer"
+    },
+    "sensing_intuitive": {
+      "lstm_test_macro_f1": 0.5015881703804459,
+      "transformer_test_macro_f1": 0.4934331705600437,
+      "chosen": "lstm"
+    },
+    "sequential_global": {
+      "lstm_test_macro_f1": 0.5560196494247605,
+      "transformer_test_macro_f1": 0.554302112165744,
+      "chosen": "lstm"
+    },
+    "visual_verbal": {
+      "lstm_test_macro_f1": 0.3557098484048874,
+      "transformer_test_macro_f1": 0.3507214130094504,
+      "chosen": "lstm"
+    }
+  },
+  "selection_rule": "significance.py: best_t = mean TEST macro-F1 over 5 seeds (runs table built from test-set scores); best baseline likewise, excluding persistence"
+}

@@ -1,0 +1,107 @@
+
+=== A_nazempour/naz_input [full] train=167172 test=204858 cuts=[0.27586206896551724, 0.5403225806451613]
+  majority     seed=20260928 macroF1=0.1814 acc=0.3738 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.4611 acc=0.4740 kappa=0.1994 (0.0s)
+  xgboost      seed=20260928 macroF1=0.5410 acc=0.5526 kappa=0.3242 (70.49s)
+  majority     seed=20260929 macroF1=0.1814 acc=0.3738 kappa=0.0000 (0.0s)
+  persistence  seed=20260929 macroF1=0.4611 acc=0.4740 kappa=0.1994 (0.0s)
+  xgboost      seed=20260929 macroF1=0.5368 acc=0.5457 kappa=0.3151 (137.26s)
+  majority     seed=20260930 macroF1=0.1814 acc=0.3738 kappa=0.0000 (0.0s)
+  persistence  seed=20260930 macroF1=0.4611 acc=0.4740 kappa=0.1994 (0.0s)
+  xgboost      seed=20260930 macroF1=0.5416 acc=0.5521 kappa=0.3240 (114.78s)
+
+=== A_nazempour/naz_input [family_strict] train=167172 test=204858 cuts=[0.27586206896551724, 0.5403225806451613]
+  majority     seed=20260928 macroF1=0.1814 acc=0.3738 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.4611 acc=0.4740 kappa=0.1994 (0.0s)
+  xgboost      seed=20260928 macroF1=0.5031 acc=0.5120 kappa=0.2655 (43.53s)
+  majority     seed=20260929 macroF1=0.1814 acc=0.3738 kappa=0.0000 (0.0s)
+  persistence  seed=20260929 macroF1=0.4611 acc=0.4740 kappa=0.1994 (0.0s)
+  xgboost      seed=20260929 macroF1=0.5031 acc=0.5133 kappa=0.2672 (51.14s)
+  majority     seed=20260930 macroF1=0.1814 acc=0.3738 kappa=0.0000 (0.0s)
+  persistence  seed=20260930 macroF1=0.4611 acc=0.4740 kappa=0.1994 (0.0s)
+  xgboost      seed=20260930 macroF1=0.5027 acc=0.5130 kappa=0.2666 (51.35s)
+
+=== A_nazempour/naz_input [full] train=167172 test=204858 cuts=[0.27586206896551724, 0.5403225806451613]
+    epoch 0 val_macroF1=0.5573
+    epoch 1 val_macroF1=0.5674
+    epoch 2 val_macroF1=0.5687
+    epoch 3 val_macroF1=0.5727
+    epoch 4 val_macroF1=0.5761
+    epoch 5 val_macroF1=0.5768
+    epoch 6 val_macroF1=0.5753
+    epoch 7 val_macroF1=0.5757
+    epoch 8 val_macroF1=0.5788
+    epoch 9 val_macroF1=0.5781
+    epoch 10 val_macroF1=0.5792
+    epoch 11 val_macroF1=0.5760
+    epoch 12 val_macroF1=0.5776
+    epoch 13 val_macroF1=0.5736
+  lstm         seed=20260928 macroF1=0.5343 acc=0.5368 kappa=0.3035 (72.84s)
+    epoch 0 val_macroF1=0.5466
+    epoch 1 val_macroF1=0.5577
+    epoch 2 val_macroF1=0.5700
+    epoch 3 val_macroF1=0.5718
+    epoch 4 val_macroF1=0.5758
+    epoch 5 val_macroF1=0.5764
+    epoch 6 val_macroF1=0.5769
+    epoch 7 val_macroF1=0.5788
+    epoch 8 val_macroF1=0.5790
+    epoch 9 val_macroF1=0.5802
+    epoch 10 val_macroF1=0.5753
+    epoch 11 val_macroF1=0.5733
+    epoch 12 val_macroF1=0.5750
+  lstm         seed=20260929 macroF1=0.5411 acc=0.5503 kappa=0.3202 (66.38s)
+    epoch 0 val_macroF1=0.5538
+    epoch 1 val_macroF1=0.5681
+    epoch 2 val_macroF1=0.5624
+    epoch 3 val_macroF1=0.5690
+    epoch 4 val_macroF1=0.5741
+    epoch 5 val_macroF1=0.5707
+    epoch 6 val_macroF1=0.5744
+    epoch 7 val_macroF1=0.5791
+    epoch 8 val_macroF1=0.5792
+    epoch 9 val_macroF1=0.5767
+    epoch 10 val_macroF1=0.5745
+  lstm         seed=20260930 macroF1=0.5444 acc=0.5510 kappa=0.3223 (54.55s)
+
+=== A_nazempour/naz_input [family_strict] train=167172 test=204858 cuts=[0.27586206896551724, 0.5403225806451613]
+    epoch 0 val_macroF1=0.5177
+    epoch 1 val_macroF1=0.5279
+    epoch 2 val_macroF1=0.5263
+    epoch 3 val_macroF1=0.5379
+    epoch 4 val_macroF1=0.5437
+    epoch 5 val_macroF1=0.5485
+    epoch 6 val_macroF1=0.5467
+    epoch 7 val_macroF1=0.5481
+    epoch 8 val_macroF1=0.5486
+    epoch 9 val_macroF1=0.5452
+    epoch 10 val_macroF1=0.5502
+    epoch 11 val_macroF1=0.5517
+    epoch 12 val_macroF1=0.5467
+    epoch 13 val_macroF1=0.5532
+    epoch 14 val_macroF1=0.5526
+  lstm         seed=20260928 macroF1=0.5058 acc=0.5084 kappa=0.2610 (71.99s)
+    epoch 0 val_macroF1=0.5090
+    epoch 1 val_macroF1=0.5273
+    epoch 2 val_macroF1=0.5358
+    epoch 3 val_macroF1=0.5389
+    epoch 4 val_macroF1=0.5406
+    epoch 5 val_macroF1=0.5466
+    epoch 6 val_macroF1=0.5428
+    epoch 7 val_macroF1=0.5343
+    epoch 8 val_macroF1=0.5517
+    epoch 9 val_macroF1=0.5493
+    epoch 10 val_macroF1=0.5476
+    epoch 11 val_macroF1=0.5422
+  lstm         seed=20260929 macroF1=0.4979 acc=0.5084 kappa=0.2570 (60.36s)
+    epoch 0 val_macroF1=0.5142
+    epoch 1 val_macroF1=0.5264
+    epoch 2 val_macroF1=0.5385
+    epoch 3 val_macroF1=0.5377
+    epoch 4 val_macroF1=0.5433
+    epoch 5 val_macroF1=0.5462
+    epoch 6 val_macroF1=0.5523
+    epoch 7 val_macroF1=0.5470
+    epoch 8 val_macroF1=0.5485
+    epoch 9 val_macroF1=0.5468
+  lstm         seed=20260930 macroF1=0.5028 acc=0.5058 kappa=0.2577 (46.88s)

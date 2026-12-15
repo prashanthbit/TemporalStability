@@ -1,0 +1,25 @@
+ar_svm   revision1/canon_tabular.py --targets active_reflective --methods kmeans_svm,fcm_svm,spectral_svm,dpc_svm
+sg_svm   revision1/canon_tabular.py --targets sequential_global --methods kmeans_svm,fcm_svm,spectral_svm,dpc_svm
+seq_a    revision1/canon_temporal.py --targets active_reflective,sensing_intuitive --models lstm,transformer
+seq_b    revision1/canon_temporal.py --targets sequential_global,visual_verbal --models lstm,transformer
+ar_fast  revision1/canon_tabular.py --targets active_reflective --methods majority,persistence,logreg,rf,xgboost
+sg_fast  revision1/canon_tabular.py --targets sequential_global --methods majority,persistence,logreg,rf,xgboost
+si_all   revision1/canon_tabular.py --targets sensing_intuitive --methods all
+vv_fast  revision1/canon_tabular.py --targets visual_verbal --methods majority,persistence,logreg,rf,xgboost
+abl_ar   revision1/canon_tabular.py --modes family,family_strict --targets active_reflective --methods majority,persistence,logreg,xgboost
+abl_si   revision1/canon_tabular.py --modes family,family_strict --targets sensing_intuitive --methods majority,persistence,logreg,xgboost
+abl_sg   revision1/canon_tabular.py --modes family,family_strict --targets sequential_global --methods majority,persistence,logreg,xgboost
+abl_seq  revision1/canon_temporal.py --modes family,family_strict --targets active_reflective,sensing_intuitive,sequential_global --models lstm
+shap     revision1/canon_shap.py
+null_w   revision1/canon_robust.py --variants B_ours --null within_learner --methods majority,persistence,xgboost --modes full
+null_g   revision1/canon_robust.py --variants B_ours --null global --methods majority,persistence,xgboost --modes full
+prefix   revision1/canon_robust.py --variants B_ours --indices active_reflective,sequential_global --suffix _prefix --min-t 8 --methods majority,persistence,xgboost --modes full
+retro8   revision1/canon_robust.py --variants B_ours --indices active_reflective,sequential_global --min-t 8 --methods majority,persistence,xgboost --modes full
+map_A    revision1/canon_robust.py --variants A_nazempour --methods majority,persistence,xgboost
+map_B    revision1/canon_robust.py --variants B_ours --methods majority,persistence,xgboost
+map_C    revision1/canon_robust.py --variants C_datadriven --methods majority,persistence,xgboost
+map_D    revision1/canon_robust.py --variants D_twopole --methods majority,persistence,xgboost
+mapl_A   revision1/canon_robust.py --variants A_nazempour --methods lstm
+mapl_B   revision1/canon_robust.py --variants B_ours --methods lstm
+mapl_C   revision1/canon_robust.py --variants C_datadriven --methods lstm
+mapl_D   revision1/canon_robust.py --variants D_twopole --methods lstm

@@ -1,0 +1,21 @@
+activity_type,nazempour_dimension,nazempour_counterpart_index,our_indices,moved_to_navigation_breadth,changed_vs_nazempour,n_our_indices_using_it
+folder,input,visual_verbal,sequential_global:A,True,True,1
+homepage,input,visual_verbal,sequential_global:A,True,True,1
+page,input,visual_verbal,sequential_global:A,True,True,1
+resource,input,visual_verbal,active_reflective:B sequential_global:B,True,True,2
+subpage,input,visual_verbal,sequential_global:A,True,True,1
+url,input,visual_verbal,sequential_global:B,True,True,1
+repeatactivity,understanding,(dropped),(unused),False,True,0
+sharedsubpage,understanding,(dropped),(unused),False,True,0
+dataplus,input,visual_verbal,visual_verbal:A,False,False,1
+dualpane,input,visual_verbal,visual_verbal:A,False,False,1
+ouelluminate,input,visual_verbal,visual_verbal:A,False,False,1
+externalquiz,perception,sensing_intuitive,sensing_intuitive:A,False,False,1
+oucontent,perception,sensing_intuitive,active_reflective:B sensing_intuitive:B visual_verbal:B sequential_global:B,True,False,4
+questionnaire,perception,sensing_intuitive,sensing_intuitive:A,False,False,1
+quiz,perception,sensing_intuitive,sensing_intuitive:A,False,False,1
+forumng,processing,active_reflective,active_reflective:A visual_verbal:B,False,False,2
+glossary,processing,active_reflective,active_reflective:A visual_verbal:B,False,False,2
+htmlactivity,processing,active_reflective,active_reflective:A,False,False,1
+oucollaborate,processing,active_reflective,active_reflective:A visual_verbal:A,False,False,2
+ouwiki,processing,active_reflective,active_reflective:A,False,False,1

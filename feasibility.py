@@ -1,4 +1,4 @@
-"""Stage 3, step 2: feasibility analysis of OULAD for weekly FSLSM indicators.
+"""Feasibility analysis of OULAD for weekly FSLSM indicators.
 
 Inputs  : data/processed/*.parquet  (produced by build_weekly.py)
 Outputs : code/results/*.csv, code/results/*.png, code/results/feasibility_summary.json,

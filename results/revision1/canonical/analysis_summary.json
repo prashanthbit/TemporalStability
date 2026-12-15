@@ -1,0 +1,8 @@
+{
+  "scipy_version": "1.13.1",
+  "n_boot": 2000,
+  "bootstrap_seed": 20260928,
+  "wilcoxon": "scipy.stats.wilcoxon(zero_method='wilcox' [zero differences dropped], method='exact'); two-sided; seed-averaged block macro-F1; if a zero difference occurs scipy falls back to the normal approximation and this is flagged per row",
+  "holm_family_vs_persistence": "32 comparisons: every model except majority vs persistence, all 4 indices",
+  "holm_family_seq_vs_nonseq": "4 comparisons (one per index)"
+}

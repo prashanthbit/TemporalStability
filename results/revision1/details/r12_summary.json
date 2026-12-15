@@ -1,0 +1,43 @@
+{
+  "label_design_cuts": [
+    -0.7168141592920354,
+    0.625
+  ],
+  "modelling_cuts": [
+    -0.7916666666666666,
+    0.6067525370803946
+  ],
+  "table3_pairs": 373442,
+  "table3_share_change": 0.39248932899888067,
+  "fig1_pairs": 281561,
+  "fig1_share_stay": 0.6115548673289269,
+  "fig1_pairs_by_split": {
+    "test": 138620,
+    "train": 114572,
+    "val": 28369
+  },
+  "fig1_labelled_instances_all_splits": 356903,
+  "fig1_labelled_but_week_t_undefined": 75342,
+  "transition_matrix_counts": [
+    [
+      65713,
+      25530,
+      7281
+    ],
+    [
+      26933,
+      56633,
+      22674
+    ],
+    [
+      6828,
+      20125,
+      49844
+    ]
+  ],
+  "sampled_learners_in_modelling_cohort": 10,
+  "sampled_learners_total": 12,
+  "sampled_learners_with_bridged_gaps_in_original": 12,
+  "total_gaps_bridged_in_original": 51,
+  "trajectory_pool_rule": "weekly_labels.parquet, all OULAD sp, >=15 defined weeks; same RNG draw as figures.py, so the same 12 learners as the submitted Figure 1"
+}

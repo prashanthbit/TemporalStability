@@ -1,0 +1,13 @@
+code_module,code_presentation,id_student,n_defined_weeks,first_week,last_week,n_gaps_bridged_in_original,n_class_changes_adjacent,in_modelling_cohort
+FFF,2014J,676007,32,0,37,4,14,True
+BBB,2013B,522383,20,0,20,1,2,True
+DDD,2014J,110640,31,0,34,2,11,True
+DDD,2013J,593103,26,0,35,5,18,True
+FFF,2013J,601105,36,0,37,2,12,True
+CCC,2014J,646173,25,0,35,6,5,False
+DDD,2014J,687411,23,0,34,5,9,True
+EEE,2014J,641899,31,0,36,6,11,True
+CCC,2014J,684270,18,0,34,5,3,False
+DDD,2014J,152320,21,0,34,8,10,True
+BBB,2014J,656197,30,1,32,1,10,True
+GGG,2013J,585518,15,6,32,6,5,True

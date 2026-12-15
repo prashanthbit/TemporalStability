@@ -1,0 +1,95 @@
+{
+  "criteria": {
+    "icc_ceiling": 0.5,
+    "change_floor": 0.5,
+    "competitive_ratio": 0.9
+  },
+  "n_index_constructions": 6,
+  "a_within_person_instability": {
+    "replicates_for": 6,
+    "of": 6,
+    "icc_range": [
+      0.1898532026227785,
+      0.3596485697554878
+    ],
+    "within_learner_lag1_r_range": [
+      -0.2998108195859482,
+      -0.2149649592057574
+    ],
+    "session_change_rate_range": [
+      0.6031331592689295,
+      0.6553524804177546
+    ]
+  },
+  "b_persistence_competitive": {
+    "replicates_for": 3,
+    "of": 6,
+    "persistence_over_best_range": [
+      0.6039271674362279,
+      0.9799130178919031
+    ],
+    "n_with_overlapping_bootstrap_cis": 4
+  },
+  "c_models_lean_on_position_and_task_structure": {
+    "share_importance_session_position_range": [
+      0.0,
+      0.4295352082960227
+    ],
+    "share_importance_own_lagged_index_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "count_vs_time_agreement": [
+    {
+      "index": "active_reflective",
+      "n": 520,
+      "pearson_r": 0.4624660865167235,
+      "spearman_r": 0.4352201715293919,
+      "mean_count": 0.7246929420227537,
+      "mean_time": 0.7662880985148682,
+      "mean_abs_difference": 0.1208157691100695
+    },
+    {
+      "index": "sensing_intuitive",
+      "n": 520,
+      "pearson_r": 0.6765451618018542,
+      "spearman_r": 0.7669728729392684,
+      "mean_count": 0.7294929361889455,
+      "mean_time": 0.914400453409178,
+      "mean_abs_difference": 0.1964229720862049
+    },
+    {
+      "index": "sequential_global",
+      "n": 520,
+      "pearson_r": 0.9477364984548,
+      "spearman_r": 0.948806745325859,
+      "mean_count": -0.1272339554628754,
+      "mean_time": -0.1694181005787996,
+      "mean_abs_difference": 0.1398834361309245
+    }
+  ],
+  "nulls": {
+    "within_learner_gbm_range": [
+      0.3507973895692587,
+      0.4159908023421601
+    ],
+    "within_learner_persistence_range": [
+      0.4650006597592986,
+      0.5271101179875508
+    ],
+    "global_persistence_range": [
+      0.3435389956003195,
+      0.37029399939149643
+    ],
+    "real_persistence_range": [
+      0.3056756822453446,
+      0.39295241922673596
+    ],
+    "global_gbm_range": [
+      0.3188237291863297,
+      0.3463058210191572
+    ],
+    "note": "the within-learner null keeps each learner's marginal label distribution, so a model that predicts 'what this learner usually does' still scores above the majority rule; the global null destroys learner identity as well."
+  }
+}

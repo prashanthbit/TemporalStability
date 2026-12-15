@@ -1,0 +1,69 @@
+{
+  "criteria": {
+    "icc_ceiling": 0.5,
+    "change_floor": 0.5,
+    "competitive_ratio": 0.9,
+    "absolute_gap": 0.1
+  },
+  "n_label_definitions": 4,
+  "n_indices": 10,
+  "finding1_holds_for": 10,
+  "finding2_holds_for": 4,
+  "finding2b_gap_below_0_10_holds_for": 10,
+  "persistence_beats_majority_for": 10,
+  "best_minus_persistence_range": [
+    0.009927438782990627,
+    0.07923007267055754
+  ],
+  "persistence_minus_majority_range": [
+    0.0386628406549408,
+    0.3694645964766998
+  ],
+  "strict_ablation_drop_xgboost_range": [
+    0.003872137988733537,
+    0.1188528289445071
+  ],
+  "finding1_fails_for": [],
+  "finding2_fails_for": [
+    {
+      "label_definition": "A_nazempour",
+      "index": "naz_input"
+    },
+    {
+      "label_definition": "A_nazempour",
+      "index": "naz_perception"
+    },
+    {
+      "label_definition": "B_ours",
+      "index": "active_reflective"
+    },
+    {
+      "label_definition": "B_ours",
+      "index": "sensing_intuitive"
+    },
+    {
+      "label_definition": "B_ours",
+      "index": "sequential_global"
+    },
+    {
+      "label_definition": "C_datadriven",
+      "index": "dd_share_G1"
+    }
+  ],
+  "icc_range": [
+    0.1780050490219005,
+    0.470140793816436
+  ],
+  "class_change_rate_range": [
+    0.1147860973548313,
+    0.49551315579032
+  ],
+  "persistence_over_best_range": [
+    0.8406697250522075,
+    0.9733553625123722
+  ],
+  "best_model_f1_range": [
+    0.37258674611731263,
+    0.6659504849242422
+  ]
+}

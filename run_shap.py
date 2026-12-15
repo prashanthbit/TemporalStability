@@ -5,7 +5,7 @@ DeepExplainer run on the LSTM would need a background-sample approximation whose
 attributions are not comparable with exact TreeSHAP, so it is skipped deliberately).
 
 For each index the script
-  * refits XGBoost with the stage-4 protocol and seed 20260928 (and asserts the test
+  * refits XGBoost with the main protocol and seed 20260928 (and asserts the test
     macro-F1 matches the recorded run, so the explained model is the reported model),
   * computes exact TreeSHAP on a seeded sample of test instances,
   * writes the global mean |SHAP| ranking, a ranking aggregated into feature groups,
@@ -48,7 +48,7 @@ VOLUME_FEATURES = {"clicks_total", "n_sites", "n_new_sites", "n_repeat_sites",
                    "active_week", "n_active_days"}
 # Course position is separated from volume: the RQ3 argument is about WHERE IN THE COURSE
 # the learner is, and leaving week_norm/t_norm inside "volume" made the table and the text
-# argue past each other (internal review, issue 6).
+# argue past each other.
 COURSE_POSITION_FEATURES = {"week_norm", "t_norm"}
 ASSESSMENT_FEATURES = {"n_sub_TMA", "n_sub_CMA", "n_sub_Exam", "days_early_TMA",
                        "days_early_CMA", "n_due_TMA", "n_due_CMA", "n_due_Exam",

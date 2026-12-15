@@ -1,7 +1,7 @@
 """Robustness of the paper's two central findings to the activity-type -> label mapping.
 
-The referee objection this answers is: "your instability result is an artefact of your own
-activity-type mapping". Four INDEPENDENT label definitions are built over exactly the same
+It tests whether the instability result is an artefact of one particular activity-type
+mapping. Four INDEPENDENT label definitions are built over exactly the same
 weekly OULAD grid, the same cohort, the same 2013 -> 2014 split and the same cut-point rule:
 
   A_nazempour   Nazempour & Darabi (2023) Table 2 EXACTLY as published: one feature per

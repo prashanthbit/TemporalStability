@@ -1,0 +1,299 @@
+{
+  "active_reflective": {
+    "test_macro_f1_of_explained_model": 0.6359870999246097,
+    "n_train": 143820,
+    "n_test": 177430,
+    "n_explained": 20000,
+    "top10_features": [
+      {
+        "feature": "cummean__idx_active_reflective",
+        "mean_abs_shap": 0.20086699724197388,
+        "share_of_total": 0.07706429064273834,
+        "group": "own_lagged_index",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "mean8__n_due_Exam",
+        "mean_abs_shap": 0.15295642614364624,
+        "share_of_total": 0.05868300050497055,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "delta__week_norm",
+        "mean_abs_shap": 0.13946005702018738,
+        "share_of_total": 0.053505007177591324,
+        "group": "course_position",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "last__idx_active_reflective",
+        "mean_abs_shap": 0.13689999282360077,
+        "share_of_total": 0.05252281576395035,
+        "group": "own_lagged_index",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "mean8__clicks_forumng",
+        "mean_abs_shap": 0.11541406065225601,
+        "share_of_total": 0.0442795604467392,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "last__clicks_forumng",
+        "mean_abs_shap": 0.1030951738357544,
+        "share_of_total": 0.03955331817269325,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "last__week_norm",
+        "mean_abs_shap": 0.09825970977544785,
+        "share_of_total": 0.03769815340638161,
+        "group": "course_position",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "mean8__idx_active_reflective",
+        "mean_abs_shap": 0.09173287451267242,
+        "share_of_total": 0.03519407659769058,
+        "group": "own_lagged_index",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__clicks_forumng",
+        "mean_abs_shap": 0.08664418756961823,
+        "share_of_total": 0.03324175998568535,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__n_sub_TMA",
+        "mean_abs_shap": 0.053391799330711365,
+        "share_of_total": 0.020484207198023796,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      }
+    ],
+    "group_shares": {
+      "dimension_activity_types": 0.2132476419210434,
+      "assessment_timing": 0.1791650801897049,
+      "own_lagged_index": 0.17627298831939697,
+      "other_activity_types": 0.12798182666301727,
+      "course_position": 0.10845864564180374,
+      "static_covariates": 0.0880514606833458,
+      "volume_breadth": 0.05433893948793411,
+      "other_lagged_indices": 0.05248339846730232
+    },
+    "group_shares_excl_rare_type_artefacts": {
+      "dimension_activity_types": 0.22198039293289185,
+      "assessment_timing": 0.1865020990371704,
+      "own_lagged_index": 0.1834915727376938,
+      "other_activity_types": 0.09227168560028076,
+      "course_position": 0.11290015280246735,
+      "static_covariates": 0.09165726602077484,
+      "volume_breadth": 0.05656418204307556,
+      "other_lagged_indices": 0.054632656276226044
+    },
+    "rare_type_artefact_share_of_total": 0.039340127259492874
+  },
+  "sensing_intuitive": {
+    "test_macro_f1_of_explained_model": 0.46617092653564324,
+    "n_train": 76087,
+    "n_test": 89206,
+    "n_explained": 20000,
+    "top10_features": [
+      {
+        "feature": "last__week_norm",
+        "mean_abs_shap": 0.12963494658470154,
+        "share_of_total": 0.06850334256887436,
+        "group": "course_position",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__n_sub_CMA",
+        "mean_abs_shap": 0.1002877876162529,
+        "share_of_total": 0.05299534648656845,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "mean8__n_due_CMA",
+        "mean_abs_shap": 0.05513615906238556,
+        "share_of_total": 0.029135748744010925,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__clicks_quiz",
+        "mean_abs_shap": 0.05054536461830139,
+        "share_of_total": 0.026709822937846184,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__clicks_oucontent",
+        "mean_abs_shap": 0.04757092520594597,
+        "share_of_total": 0.02513803169131279,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__idx_sensing_intuitive",
+        "mean_abs_shap": 0.045700784772634506,
+        "share_of_total": 0.024149788543581963,
+        "group": "own_lagged_index",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__n_due_TMA",
+        "mean_abs_shap": 0.04320167750120163,
+        "share_of_total": 0.022829178720712662,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__clicks_externalquiz",
+        "mean_abs_shap": 0.04179198294878006,
+        "share_of_total": 0.022084251046180725,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "mean8__clicks_externalquiz",
+        "mean_abs_shap": 0.041110336780548096,
+        "share_of_total": 0.021724045276641846,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__n_sub_TMA",
+        "mean_abs_shap": 0.03858185186982155,
+        "share_of_total": 0.020387912169098854,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      }
+    ],
+    "group_shares": {
+      "assessment_timing": 0.25501522421836853,
+      "other_activity_types": 0.192091166973114,
+      "dimension_activity_types": 0.18330201506614685,
+      "volume_breadth": 0.10019304603338242,
+      "course_position": 0.09646066278219223,
+      "static_covariates": 0.06850170344114304,
+      "own_lagged_index": 0.055391691625118256,
+      "other_lagged_indices": 0.04904451593756676
+    },
+    "group_shares_excl_rare_type_artefacts": {
+      "assessment_timing": 0.25541889667510986,
+      "other_activity_types": 0.1908123642206192,
+      "dimension_activity_types": 0.18359217047691345,
+      "volume_breadth": 0.10035164654254913,
+      "course_position": 0.09661335498094559,
+      "static_covariates": 0.06861013919115067,
+      "own_lagged_index": 0.055479373782873154,
+      "other_lagged_indices": 0.049122154712677
+    },
+    "rare_type_artefact_share_of_total": 0.0015803849091753364
+  },
+  "sequential_global": {
+    "test_macro_f1_of_explained_model": 0.557362595617794,
+    "n_train": 166630,
+    "n_test": 203966,
+    "n_explained": 20000,
+    "top10_features": [
+      {
+        "feature": "mean8__n_due_Exam",
+        "mean_abs_shap": 0.2711780071258545,
+        "share_of_total": 0.10191896557807922,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__idx_sequential_global",
+        "mean_abs_shap": 0.13918569684028625,
+        "share_of_total": 0.052311256527900696,
+        "group": "own_lagged_index",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "last__week_norm",
+        "mean_abs_shap": 0.09259133040904999,
+        "share_of_total": 0.034799329936504364,
+        "group": "course_position",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "delta__clicks_sharedsubpage",
+        "mean_abs_shap": 0.07784812152385712,
+        "share_of_total": 0.02925827167928219,
+        "group": "other_activity_types",
+        "rare_type_artefact": true
+      },
+      {
+        "feature": "last__idx_sequential_global",
+        "mean_abs_shap": 0.07562784105539322,
+        "share_of_total": 0.02842380665242672,
+        "group": "own_lagged_index",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "mean8__idx_sequential_global",
+        "mean_abs_shap": 0.07474660873413086,
+        "share_of_total": 0.028092605993151665,
+        "group": "own_lagged_index",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__n_due_Exam",
+        "mean_abs_shap": 0.07287844270467758,
+        "share_of_total": 0.027390478178858757,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "mean8__n_sub_Exam",
+        "mean_abs_shap": 0.06434105336666107,
+        "share_of_total": 0.024181803688406944,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__clicks_oucontent",
+        "mean_abs_shap": 0.05957838520407677,
+        "share_of_total": 0.02239181287586689,
+        "group": "dimension_activity_types",
+        "rare_type_artefact": false
+      },
+      {
+        "feature": "cummean__n_due_TMA",
+        "mean_abs_shap": 0.05411132425069809,
+        "share_of_total": 0.02033708430826664,
+        "group": "assessment_timing",
+        "rare_type_artefact": false
+      }
+    ],
+    "group_shares": {
+      "assessment_timing": 0.294783353805542,
+      "dimension_activity_types": 0.15625502169132233,
+      "other_activity_types": 0.13465525209903717,
+      "own_lagged_index": 0.11821959167718887,
+      "static_covariates": 0.10685660690069199,
+      "volume_breadth": 0.07224201411008835,
+      "other_lagged_indices": 0.06425067782402039,
+      "course_position": 0.05273747071623802
+    },
+    "group_shares_excl_rare_type_artefacts": {
+      "assessment_timing": 0.30790966749191284,
+      "dimension_activity_types": 0.16185347735881805,
+      "other_activity_types": 0.09748195111751556,
+      "own_lagged_index": 0.12348375469446182,
+      "static_covariates": 0.11161479353904724,
+      "volume_breadth": 0.07545885443687439,
+      "other_lagged_indices": 0.06711167842149734,
+      "course_position": 0.05508580058813095
+    },
+    "rare_type_artefact_share_of_total": 0.042630426585674286
+  }
+}

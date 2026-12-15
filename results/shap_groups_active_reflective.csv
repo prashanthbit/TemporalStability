@@ -1,0 +1,9 @@
+group,mean_abs_shap,share_of_total,share_excl_rare_type_artefacts,share_under_previous_grouping
+dimension_activity_types,0.555827,0.21324764,0.2219804,0.21324767
+assessment_timing,0.46699128,0.17916508,0.1865021,0.1791651
+own_lagged_index,0.4594531,0.17627299,0.18349157,0.176273
+other_activity_types,0.33358285,0.12798183,0.092271686,0.12798184
+course_position,0.28269595,0.108458646,0.11290015,
+static_covariates,0.2295049,0.08805146,0.091657266,0.08805147
+volume_breadth,0.14163369,0.05433894,0.056564182,
+other_lagged_indices,0.13679725,0.0524834,0.054632656,0.052483402

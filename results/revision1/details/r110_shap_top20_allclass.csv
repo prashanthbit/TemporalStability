@@ -1,0 +1,21 @@
+rank_allclass,feature,mean_abs_shap_allclass,group,mean_abs_shap_class0,mean_abs_shap_class1,mean_abs_shap_class2,share_of_total_allclass,rank_class0,rank_class1,rank_class2
+1,cummean__idx_active_reflective,0.200867,own_lagged_index,0.3398002,0.016598739,0.24620293,0.07706429,1,20,2
+2,mean8__n_due_Exam,0.15295643,assessment_timing,0.042734623,0.019859407,0.39627436,0.058683,12,18,1
+3,delta__week_norm,0.13946006,course_position,0.28211108,0.008625494,0.12764305,0.053505007,2,44,5
+4,last__idx_active_reflective,0.1369,own_lagged_index,0.17812209,0.012243511,0.22033465,0.052522816,5,33,3
+5,mean8__clicks_forumng,0.11541406,dimension_activity_types,0.1790557,0.12287199,0.044313774,0.04427956,4,1,15
+6,last__clicks_forumng,0.103095174,dimension_activity_types,0.2069874,0.038840823,0.06345737,0.03955332,3,9,11
+7,last__week_norm,0.09825971,course_position,0.09002199,0.10374229,0.10101384,0.037698153,7,2,8
+8,mean8__idx_active_reflective,0.091732875,own_lagged_index,0.061155956,0.0153275635,0.1987154,0.035194077,8,26,4
+9,cummean__clicks_forumng,0.08664419,dimension_activity_types,0.13834758,0.07587337,0.045711808,0.03324176,6,4,14
+10,cummean__n_sub_TMA,0.0533918,assessment_timing,0.016937355,0.053002752,0.090235025,0.020484207,22,5,9
+11,stat__highest_education_Post Graduate Qualification,0.052985173,static_covariates,0.010936988,0.09134179,0.05667657,0.020328201,36,3,13
+12,delta__clicks_sharedsubpage,0.04799812,other_activity_types,0.011180154,0.04625916,0.08655496,0.018414877,34,6,10
+13,cummean__n_due_Exam,0.04766996,assessment_timing,0.038840394,0.0026489836,0.10152063,0.018288976,13,136,7
+14,last__clicks_sharedsubpage,0.046493784,other_activity_types,0.010100422,0.02141375,0.10796775,0.017837726,43,17,6
+15,mean8__week_norm,0.03650555,course_position,0.060649183,0.02805219,0.020814925,0.014005657,9,12,23
+16,cummean__n_due_TMA,0.03581601,assessment_timing,0.029496003,0.03964376,0.03830854,0.0137411095,14,8,16
+17,mean8__clicks_ouwiki,0.030177616,dimension_activity_types,0.047463316,0.0123432735,0.03072613,0.011577892,11,31,19
+18,delta__clicks_forumng,0.027292898,dimension_activity_types,0.0566434,0.0072598592,0.017975809,0.010471147,10,48,25
+19,stat__age_band_55<=,0.027179882,static_covariates,0.013160419,0.0069642244,0.061415132,0.010427787,26,52,12
+20,cummean__clicks_oucontent,0.025731426,dimension_activity_types,0.005349034,0.043623723,0.028221326,0.009872075,90,7,20

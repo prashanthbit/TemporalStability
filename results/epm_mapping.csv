@@ -1,0 +1,14 @@
+activity_family,n_events,total_seconds,excluded,exclusion_reason,fslsm_assignment
+Aulaweb,8261,39456.0,False,,sensing_intuitive:intuitive
+Blank,24303,48238.0,True,page title not recorded by the logger,(unassigned)
+Deeds,1066,10957.0,False,,active_reflective:active sensing_intuitive:intuitive
+Deeds_Es,37306,794200.0,False,,active_reflective:active sensing_intuitive:sensing
+Diagram,20814,325719.0,False,,active_reflective:active
+FSM_Es,17276,464067.0,False,,active_reflective:active sensing_intuitive:sensing
+FSM_Related,3320,25188.0,False,,active_reflective:active sensing_intuitive:intuitive
+Other,33602,158650.0,True,off-task activity (the data set's README gives Facebook as the example),(unassigned)
+Properties,19677,72312.0,False,,active_reflective:active
+Study_Es,21844,389500.0,False,,active_reflective:reflective sensing_intuitive:sensing
+Study_Materials,417,12601.0,False,,active_reflective:reflective sensing_intuitive:intuitive
+TextEditor,4817,28633.0,False,,active_reflective:active sensing_intuitive:intuitive
+TextEditor_Es,37614,1281602.0,False,,active_reflective:active sensing_intuitive:sensing

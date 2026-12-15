@@ -1,9 +1,9 @@
-"""Stage 4: shared dataset for every method (one protocol, identical splits/features/labels).
+"""Shared dataset for every method (one protocol, identical splits/features/labels).
 
 Builder:  python dataset.py     -> data/processed/model_*.{npz,parquet}
 Loader:   from dataset import load_task; task = load_task("active_reflective", mode="full")
 
-Protocol (settled 2026-09-28, see STATUS.md):
+Protocol:
   * cohort  : the 6 modules present in both 2013 and 2014 (AAA BBB DDD EEE FFF GGG);
               student-presentations with >= 8 active weeks.
   * split   : train = 2013 presentations, test = 2014 presentations, grouped by
@@ -40,7 +40,7 @@ N_CLASSES = 3
 # all, so every instance there is class 0 and every method - majority included - scores
 # macro-F1 = 1.000 on it. The restriction applies to training AND evaluation, and the
 # quantile cut points are fitted on the restricted training rows.
-# `sensing_intuitive_modnorm` (per-module cuts over all modules) was a stage-3 diagnostic
+# `sensing_intuitive_modnorm` (per-module cuts over all modules) was an early diagnostic
 # and is NOT part of the reported results any more: it tested whether module
 # normalisation repairs the one-sidedness (it does not - AAA stays at 100% class 0).
 TARGETS = ["active_reflective", "sensing_intuitive", "sequential_global", "visual_verbal"]

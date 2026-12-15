@@ -1,0 +1,19 @@
+\begin{table*}[htbp]
+\centering
+\caption{\rev{Out-of-sample value of the indicators for predicting success (pass or distinction against fail or withdrawn) at a fixed decision point. Inputs use weeks before the decision week only; models are fitted on 2013 and evaluated on 2014. Base: module and presentation dummies, log clicks, active weeks and assessment submissions to date. Indicator trajectories: mean, last value and slope of each of the three indices with a never-defined flag; click trajectory: the same three summaries of weekly log clicks. $\Delta$AUC is against the row's reference (base, or base + click trajectory for the last row) with a learner-clustered bootstrap interval (2,000 resamples). Source: \texttt{D\_decision\_point\_auc.csv}, \texttt{D\_decision\_point\_delta\_auc.csv}.}}
+\label{tab:outcomes}
+\begin{revblock}
+\begin{tabularx}{\textwidth}{|>{\centering\arraybackslash}p{1.3cm}|>{\raggedright\arraybackslash}p{4.6cm}|C|C|C|>{\centering\arraybackslash}p{3.8cm}|}
+\hline
+\textbf{Decision week} & \textbf{Model} & \textbf{Test AUC} & \textbf{Test Brier} & \textbf{McFadden $R^2$ (test)} & \textbf{$\Delta$AUC (95\% CI)} \\ \hline
+8 & Base & 0.743 & 0.1916 & 0.148 & -- \\ \cline{2-6}
+ & Base + indicator trajectories & 0.743 & 0.1938 & 0.141 & 0.0000 (-0.0026, +0.0025) \\ \cline{2-6}
+ & Base + click trajectory & 0.757 & 0.1877 & 0.163 & +0.0147 (+0.0113, +0.0184) \\ \cline{2-6}
+ & Base + click trajectory + indicators & 0.757 & 0.1898 & 0.156 & -0.0002 (-0.0023, +0.0019) \\ \hline
+16 & Base & 0.797 & 0.1699 & 0.207 & -- \\ \cline{2-6}
+ & Base + indicator trajectories & 0.798 & 0.1701 & 0.207 & +0.0014 (+0.0000, +0.0028) \\ \cline{2-6}
+ & Base + click trajectory & 0.821 & 0.1597 & 0.248 & +0.0239 (+0.0202, +0.0275) \\ \cline{2-6}
+ & Base + click trajectory + indicators & 0.821 & 0.1612 & 0.243 & +0.0000 (-0.0014, +0.0015) \\ \hline
+\end{tabularx}
+\end{revblock}
+\end{table*}

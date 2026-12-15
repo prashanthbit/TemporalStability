@@ -1,4 +1,4 @@
-"""Stage 3, step 3: diagnostics for the weekly FSLSM labelling scheme.
+"""Diagnostics for the weekly FSLSM labelling scheme.
 
 Answers, with numbers, the question "can we build a week-t+1 label that is NOT
 computable from the week-<= t inputs?" and "how strong is the trivial persistence

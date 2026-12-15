@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper."
-title: "States, Not Traits: code and results"
+title: "States, Not Traits? Code and results"
+version: "1.1.0"
 abstract: >-
   Pipeline, models, audit package and committed result tables for an audit of
   behaviour-derived Felder-Silverman learning-style indicators on the Open University
@@ -11,8 +12,9 @@ authors:
   - family-names: "Prashanth Kumar"
     given-names: "K. N."
     affiliation: "Department of Computer Science and Engineering, Bangalore Institute of Technology"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add before release
-  # add co-authors here, in the order used on the paper
+  - family-names: "Harish Kumar"
+    given-names: "B. T."
+    affiliation: "Department of Computer Science and Engineering, Bangalore Institute of Technology"
 keywords:
   - learning analytics
   - learning styles
@@ -23,10 +25,10 @@ keywords:
 preferred-citation:
   type: article
   title: >-
-    States, Not Traits: Construct Validity and Temporal Stability of Behaviour-Derived
-    Learning-Style Indicators in Virtual Learning Environments
+    States, Not Traits? An Audit of the Temporal Stability of Behaviour-Derived Learning-Style Indicators in Virtual Learning Environments
   authors:
     - family-names: "Prashanth Kumar"
       given-names: "K. N."
+    - family-names: "Harish Kumar"
+      given-names: "B. T."
   year: 2026
-  # journal, volume, pages and doi: add once accepted

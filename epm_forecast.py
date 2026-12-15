@@ -37,7 +37,7 @@ import numpy as np
 import pandas as pd
 
 # numpy 2.x raises spurious FP flags from the BLAS matmul kernel on this machine even when
-# inputs and outputs are finite (documented in code/README.md, stage 4); silence them so
+# inputs and outputs are finite (checked); silence them so
 # the permutation-null runs are readable.
 np.seterr(all="ignore")
 

@@ -1,0 +1,8 @@
+group,mean_abs_shap,share_of_total
+assessment_timing,0.46832868,0.27164865
+volume_breadth_recency,0.3688915,0.21397127
+dimension_activity_types,0.30314505,0.17583579
+other_activity_types,0.2889917,0.16762629
+static_covariates,0.10551926,0.061205227
+own_lagged_index,0.10253734,0.059475604
+other_lagged_indices,0.08660998,0.050237123

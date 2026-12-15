@@ -46,7 +46,7 @@ def main():
     w("")
     w("Every table below is generated from `code/results/` by "
       "`python make_supplementary.py`; the commands that produce each source file are "
-      "listed in `code/README.md`. No number in this document is typed by hand. The "
+      "listed in `docs/PIPELINE.md`. No number in this document is typed by hand. The "
       "main paper's headline results are unchanged by anything here.")
     w("")
 
@@ -172,7 +172,7 @@ def main():
           f"{rng(v['persistence_over_best_range'])} of the best model's macro-F1). We "
           f"report the ratio failure rather than dropping the criterion: on the indices "
           f"where the models score highest they do pull clearly ahead of persistence, and "
-          f"the honest statement is that a full sequence model buys at most "
+          f"a full sequence model buys at most "
           f"{max(v['best_minus_persistence_range']):.3f} macro-F1 over "
           f"copy-the-previous-week under any of the four mappings.")
         w("")
@@ -347,7 +347,7 @@ def main():
       "-t .`) and a worked OULAD example (`python -m lsaudit.example_oulad`). It depends "
       "only on numpy, pandas and scikit-learn and makes no assumption about which "
       "learning-style theory is in use — a *label family* is simply the set of input "
-      "columns the label was computed from. See `code/lsaudit/README.md`.")
+      "columns the label was computed from. See `lsaudit/README.md`.")
     w("")
     if lx:
         rows = []

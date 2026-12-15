@@ -1,0 +1,104 @@
+{
+  "n_activity_types": 20,
+  "n_changed_vs_nazempour": 8,
+  "nazempour_input_types_moved_to_navigation_breadth": [
+    "folder",
+    "homepage",
+    "page",
+    "resource",
+    "subpage",
+    "url"
+  ],
+  "activity_types_used_by_two_or_more_of_our_indices": [
+    "forumng",
+    "glossary",
+    "oucollaborate",
+    "oucontent",
+    "resource"
+  ],
+  "activity_types_used_by_all_four_indices": [
+    "oucontent"
+  ],
+  "note": "Nazempour Table 2 gives one aggregate per dimension with no poles. We (i) dropped `understanding` (161 clicks in all of OULAD), (ii) built a navigation-breadth index from activity types Nazempour assigns to INPUT, and (iii) re-split the remaining input types into our own visual_verbal index, which is therefore OUR construction, not Nazempour's. Because every index uses `oucontent` as a pole, the indices are mechanically coupled and the strict ablation has to drop all lagged indices, not just the target's.",
+  "index_pole_sets": {
+    "active_reflective": {
+      "pole_a": [
+        "forumng",
+        "oucollaborate",
+        "ouwiki",
+        "glossary",
+        "htmlactivity"
+      ],
+      "pole_b": [
+        "oucontent",
+        "resource"
+      ]
+    },
+    "sensing_intuitive": {
+      "pole_a": [
+        "quiz",
+        "externalquiz",
+        "questionnaire"
+      ],
+      "pole_b": [
+        "oucontent"
+      ]
+    },
+    "visual_verbal": {
+      "pole_a": [
+        "dataplus",
+        "dualpane",
+        "ouelluminate",
+        "oucollaborate"
+      ],
+      "pole_b": [
+        "forumng",
+        "glossary",
+        "oucontent"
+      ]
+    },
+    "sequential_global": {
+      "pole_a": [
+        "homepage",
+        "subpage",
+        "folder",
+        "page"
+      ],
+      "pole_b": [
+        "oucontent",
+        "resource",
+        "url"
+      ]
+    }
+  },
+  "nazempour_table2": {
+    "processing": [
+      "forumng",
+      "oucollaborate",
+      "ouwiki",
+      "glossary",
+      "htmlactivity"
+    ],
+    "perception": [
+      "oucontent",
+      "questionnaire",
+      "quiz",
+      "externalquiz"
+    ],
+    "input": [
+      "dataplus",
+      "dualpane",
+      "folder",
+      "page",
+      "homepage",
+      "resource",
+      "url",
+      "ouelluminate",
+      "subpage"
+    ],
+    "understanding": [
+      "repeatactivity",
+      "sharedsubpage"
+    ]
+  }
+}

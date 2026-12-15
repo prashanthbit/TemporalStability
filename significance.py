@@ -37,7 +37,7 @@ from harness import PRED_DIR
 from aggregate import BASELINES, TEMPORAL, load_runs
 
 N_BOOT = 2000
-QUOTE = "PAPER SHOULD QUOTE THIS"
+QUOTE = "reported"
 
 
 def macro_f1_from_counts(M):

@@ -1,0 +1,9 @@
+method,n,seconds,main_matrix_bytes,main_matrix_gb,peak_rss_gb,rss_before_fit_gb,note
+spectral,5000,3.45,933372.0,0.0009,0.413,0.212,"affinity nnz=76114 (sparse CSR, float64 data + int32 indices)"
+dpc,5000,0.48,200000000.0,0.2,1.138,0.212,dense n x n float64 distance matrix (cdist)
+spectral,10000,24.2,1856564.0,0.0019,0.955,0.214,"affinity nnz=151380 (sparse CSR, float64 data + int32 indices)"
+dpc,10000,1.89,800000000.0,0.8,3.915,0.214,dense n x n float64 distance matrix (cdist)
+spectral,20000,382.78,3682860.0,0.0037,3.659,0.219,"affinity nnz=300238 (sparse CSR, float64 data + int32 indices)"
+dpc,20000,,,3.2,,,NOT RUN: estimated peak 12.8 GB vs 13.5 GB free (or n > --max-n)
+spectral,40000,2692.57,7284740.0,0.0073,10.468,0.226,"affinity nnz=593728 (sparse CSR, float64 data + int32 indices)"
+dpc,40000,,,12.8,,,NOT RUN: estimated peak 51.2 GB vs 17.2 GB free (or n > --max-n)

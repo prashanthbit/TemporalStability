@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+\centering
+\caption{\rev{The degenerate visual\_verbal label on the 2014 test set: per-class recall with the number of correctly classified instances for the two minority classes, per-class precision, and overall scores (Acc accuracy, mF1 macro-F1; mean over 5 seeds; counts from the seed-averaged recall). Class supports: class 0 168,535, class 1 294, class 2 1,651. An always-majority rule has zero recall on both minority classes. Source: \texttt{per\_class\_pooled.csv}, \texttt{table4\_main.csv}.}}
+\label{tab:vvconf}
+\begin{revblock}
+\small
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\centering\arraybackslash}p{1.0cm}|>{\centering\arraybackslash}p{1.55cm}|>{\centering\arraybackslash}p{1.9cm}|C|C|C|C|C|C|}
+\hline
+\multirow{2}{*}{\textbf{Method}} & \multicolumn{3}{c|}{\textbf{Recall, class (number correct)}} & \multicolumn{3}{c|}{\textbf{Precision, class}} & \multirow{2}{*}{\textbf{Acc}} & \multirow{2}{*}{\textbf{mF1}} & \multirow{2}{*}{$\boldsymbol{\kappa}$} \\ \cline{2-7}
+ & 0 & 1 & 2 & 0 & 1 & 2 & & & \\ \hline
+Majority class & 1.000 & 0.000 (0) & 0.000 (0) & 0.989 & 0.000 & 0.000 & 0.989 & 0.331 & 0.000 \\ \hline
+Persistence (t+1 = t) & 0.994 & 0.003 (1) & 0.125 (207) & 0.990 & 0.005 & 0.202 & 0.984 & 0.384 & 0.139 \\ \hline
+Logistic regression & 0.995 & 0.003 (1) & 0.061 (100) & 0.989 & 0.002 & 0.304 & 0.985 & 0.365 & 0.071 \\ \hline
+Random forest & 1.000 & 0.000 (0) & 0.000 (1) & 0.989 & 0.000 & 0.500 & 0.989 & 0.332 & 0.001 \\ \hline
+Gradient boosting (XGBoost) & 1.000 & 0.000 (0) & 0.030 (50) & 0.989 & 0.000 & 0.461 & 0.989 & 0.350 & 0.050 \\ \hline
+LSTM & 0.894 & 0.040 (12) & 0.634 (1,047) & 0.996 & 0.005 & 0.060 & 0.890 & 0.353 & 0.094 \\ \hline
+Transformer encoder & 0.891 & 0.007 (2) & 0.663 (1,094) & 0.996 & 0.005 & 0.059 & 0.887 & 0.351 & 0.096 \\ \hline
+\end{tabularx}
+\end{revblock}
+\end{table*}

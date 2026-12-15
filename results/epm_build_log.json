@@ -1,0 +1,49 @@
+{
+  "source": "UCI Educational Process Mining (EPM) Data Set, Vahdat et al. 2015",
+  "n_files": 520,
+  "n_events": 230317,
+  "events_dropped_bad_or_negative_duration": 1,
+  "n_students": 115,
+  "n_sessions": 6,
+  "files_per_session": {
+    "1": 77,
+    "2": 82,
+    "3": 87,
+    "4": 99,
+    "5": 91,
+    "6": 84
+  },
+  "student_sessions": 520,
+  "activity_families": {
+    "TextEditor_Es": 37614,
+    "Deeds_Es": 37306,
+    "Other": 33602,
+    "Blank": 24303,
+    "Study_Es": 21844,
+    "Diagram": 20814,
+    "Properties": 19677,
+    "FSM_Es": 17276,
+    "Aulaweb": 8261,
+    "TextEditor": 4817,
+    "FSM_Related": 3320,
+    "Deeds": 1066,
+    "Study_Materials": 417
+  },
+  "duration_seconds": {
+    "total": 3651123.0,
+    "median": 2.0,
+    "p95": 68.0,
+    "max": 3861.0
+  },
+  "idle_time_field_discarded": {
+    "reason": "documented as ms of idle time but inconsistent with the timestamps; not used anywhere downstream",
+    "min": -205909206249217.0,
+    "max": 7244735922.0,
+    "share_negative": 0.0006860110195947325,
+    "share_exceeding_event_duration": 0.23429881424297816
+  },
+  "date_range": [
+    "2014-10-02 09:24:19",
+    "2014-12-11 14:25:05"
+  ]
+}

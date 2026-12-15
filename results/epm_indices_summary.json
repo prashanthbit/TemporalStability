@@ -1,0 +1,59 @@
+{
+  "n_students": 115,
+  "n_student_sessions": 520,
+  "sessions_per_student": {
+    "6": 50,
+    "5": 21,
+    "4": 15,
+    "1": 13,
+    "3": 10,
+    "2": 6
+  },
+  "excluded_families": {
+    "Blank": "page title not recorded by the logger",
+    "Other": "off-task activity (the data set's README gives Facebook as the example)"
+  },
+  "contested_mapping_decisions": {
+    "TextEditor/TextEditor_Es -> active": "writing up the solution could equally be read as reflective consolidation. This is the single most contestable line in the mapping; it is reported here rather than buried.",
+    "Diagram, Properties -> active": "they are simulator sub-windows, so 'doing'; but they are also where a student sits while thinking."
+  },
+  "poles": {
+    "active_reflective": {
+      "pole_a_name": "active",
+      "pole_b_name": "reflective",
+      "pole_a": [
+        "Deeds",
+        "Deeds_Es",
+        "FSM_Es",
+        "FSM_Related",
+        "Diagram",
+        "Properties",
+        "TextEditor",
+        "TextEditor_Es"
+      ],
+      "pole_b": [
+        "Study_Es",
+        "Study_Materials"
+      ]
+    },
+    "sensing_intuitive": {
+      "pole_a_name": "sensing",
+      "pole_b_name": "intuitive",
+      "pole_a": [
+        "Study_Es",
+        "Deeds_Es",
+        "TextEditor_Es",
+        "FSM_Es"
+      ],
+      "pole_b": [
+        "Study_Materials",
+        "Aulaweb",
+        "Deeds",
+        "TextEditor",
+        "FSM_Related"
+      ]
+    }
+  },
+  "sequential_global_definition": "pole A (global) = events/seconds in runs on an exercise the student had already left; pole B (sequential) = runs on an exercise seen for the first time. Built from the `exercise` column's visit order.",
+  "visual_verbal": "not computable on EPM: no verbal channel is logged"
+}

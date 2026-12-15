@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+\centering
+\caption{\rev{Transparent reference models on the main protocol (train 2013, test 2014): macro-F1 / balanced accuracy. All are fitted on 2013 rows only. The course-week model predicts the most common week-$t+1$ class of the module-week; the Markov model the most likely next class given the current class (or `undefined') and the third of the course; the calendar, submission and history models are XGBoost with the paper's settings on the named inputs only (3 seeds). Source: \texttt{C\_baselines\_summary.csv}.}}
+\label{tab:baselines}
+\begin{revblock}
+\begin{tabularx}{\textwidth}{|L|C|C|C|}
+\hline
+\textbf{Reference model} & \textbf{active\_reflective} & \textbf{sensing\_intuitive} & \textbf{sequential\_global} \\ \hline
+Majority class & 0.205 / 0.333 & 0.257 / 0.333 & 0.204 / 0.333 \\ \hline
+Persistence & 0.568 / 0.563 & 0.421 / 0.419 & 0.486 / 0.486 \\ \hline
+Course-week modal class & 0.461 / 0.472 & 0.370 / 0.386 & 0.488 / 0.490 \\ \hline
+Markov: current class $\times$ course phase & 0.568 / 0.563 & 0.369 / 0.385 & 0.506 / 0.513 \\ \hline
+Calendar only (position and assessment schedule) & 0.465 / 0.475 & 0.361 / 0.381 & 0.498 / 0.496 \\ \hline
+Calendar + own submissions & 0.478 / 0.493 & 0.422 / 0.430 & 0.497 / 0.497 \\ \hline
+History only (own lagged index) & 0.607 / 0.605 & 0.384 / 0.396 & 0.539 / 0.538 \\ \hline
+Logistic regression (corrected features) & 0.592 / 0.593 & 0.412 / 0.416 & 0.537 / 0.548 \\ \hline
+XGBoost (corrected features) & 0.636 / 0.637 & 0.467 / 0.467 & 0.560 / 0.563 \\ \hline
+\end{tabularx}
+\end{revblock}
+\end{table*}

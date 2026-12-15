@@ -1,14 +1,14 @@
-"""Stage 4: baselines and the static clustering -> SVM pipelines, one shared protocol.
+"""Baselines and the static clustering -> SVM pipelines, one shared protocol.
 
 Methods
   majority      predict the training-majority class
   persistence   label at t+1 = label at t (train majority where the week-t index is
-                undefined); the number reviewers will look for
+                undefined); the reference every model must beat
   logreg        multinomial logistic regression
   rf            random forest
   xgboost       XGBoost (hist); needs libomp (brew install libomp on macOS)
   {kmeans,fcm,spectral,dpc}_svm
-                the author's published static pipelines, re-run under this protocol:
+                the authors' published static pipelines, re-run under this protocol:
                 cluster the week-<=t feature vectors, then an RBF-SVM predicts the
                 week-t+1 label from [PCA-50 features + cluster one-hot].
                 Clustering is fitted on a seeded subsample (spectral and DPC are
@@ -30,7 +30,7 @@ from sklearn.metrics import f1_score
 from sklearn.svm import SVC
 
 # numpy 2.x raises spurious FP flags from the BLAS matmul kernel on this machine even
-# when inputs and outputs are finite (verified in stage 3); silence them.
+# when inputs and outputs are finite; silence them.
 np.seterr(all="ignore")
 
 from cluster_models import assign_nearest, density_peaks, fuzzy_cmeans

@@ -1,0 +1,18 @@
+step,student_presentations,distinct_students,rule,source,instances
+0 all OULAD,32593,28785,every row of studentInfo.csv,student_presentation.parquet,
+1 six shared modules,28159,26816,"drop module CCC (2014 only: 4,434 sp)",dataset.py MODULES,
+2 >=8 active weeks,19721,19239,n_active_weeks >= 8 over the WHOLE presentation (retrospective),dataset.py MIN_ACTIVE_WEEKS,
+3 cross-year de-duplication,19384,19239,331 learners in both 2013 and 2014 keep their 2013 rows only; 337 2014 sp dropped,dataset.py,
+"4 instances (sp, t)",19384,19239,every grid week t with 3 <= t <= last grid week - 1 (t+1 must exist in the presentation grid); MIN_T=3,model_instances.parquet: 643798 rows,643798.0
+5 labelled active_reflective [train],7746,7697,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,143820.0
+5 labelled active_reflective [val],1936,1922,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,35653.0
+5 labelled active_reflective [test],9693,9612,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,177430.0
+5 labelled sensing_intuitive [train],4741,4706,index at week t+1 defined (>=1 click in either pole); DDD/FFF/GGG only,model_instances.parquet,76087.0
+5 labelled sensing_intuitive [val],1183,1172,index at week t+1 defined (>=1 click in either pole); DDD/FFF/GGG only,model_instances.parquet,18786.0
+5 labelled sensing_intuitive [test],5651,5594,index at week t+1 defined (>=1 click in either pole); DDD/FFF/GGG only,model_instances.parquet,89206.0
+5 labelled sequential_global [train],7750,7701,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,166630.0
+5 labelled sequential_global [val],1939,1925,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,41530.0
+5 labelled sequential_global [test],9695,9613,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,203966.0
+5 labelled visual_verbal [train],7731,7682,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,138040.0
+5 labelled visual_verbal [val],1927,1913,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,34272.0
+5 labelled visual_verbal [test],9684,9603,index at week t+1 defined (>=1 click in either pole),model_instances.parquet,170480.0

@@ -1,4 +1,4 @@
-"""Stage 4: aggregate all runs into the paper's tables, figures and significance tests.
+"""Aggregate all runs into the paper's tables, figures and significance tests.
 
 Inputs  : code/results/model_runs.csv, code/results/per_presentation_scores.csv,
           data/processed/preds/*.npy

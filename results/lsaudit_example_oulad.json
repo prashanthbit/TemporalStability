@@ -1,0 +1,153 @@
+{
+  "active_reflective": {
+    "n_train": 179473,
+    "n_test": 177430,
+    "n_features": 238,
+    "split_agreement_with_paper_pipeline": 1.0,
+    "n_label_family_columns": 36,
+    "n_mixed_aggregate_columns": 68,
+    "baselines": {
+      "majority": {
+        "accuracy": 0.2192413909710872,
+        "macro_f1": 0.11987858056364505,
+        "balanced_acc": 0.3333333333333333,
+        "kappa": 0.0
+      },
+      "persistence": {
+        "accuracy": 0.5134588288339064,
+        "macro_f1": 0.5087391639576831,
+        "balanced_acc": 0.5297352348935873,
+        "kappa": 0.2790862064880093
+      }
+    },
+    "probe_r2": {
+      "label_family": 0.2625117770942109,
+      "disjoint": 0.07670223475737181,
+      "disjoint_plus_mixed": 0.3948821831882988,
+      "all_features": 0.4227603249142704
+    },
+    "strict_family_ablation": {
+      "full": {
+        "score": 0.5659657135923591,
+        "n_features": 238
+      },
+      "family": {
+        "score": 0.5438884667574292,
+        "n_features": 202
+      },
+      "family_strict": {
+        "score": 0.43225517958496534,
+        "n_features": 142
+      },
+      "leak_estimate_full_minus_strict": 0.1337105340073938
+    },
+    "degeneracy": {
+      "n_train": 179473,
+      "n_test": 177430,
+      "n_classes": 3,
+      "test_class_shares": {
+        "0": 0.4445865975314208,
+        "1": 0.336172011497492,
+        "2": 0.2192413909710872
+      },
+      "majority_class": 2,
+      "majority_test_share": 0.4445865975314208,
+      "majority_baseline": {
+        "accuracy": 0.2192413909710872,
+        "macro_f1": 0.11987858056364505,
+        "balanced_acc": 0.3333333333333333,
+        "kappa": 0.0
+      },
+      "unsupported_classes": [],
+      "persistence_baseline": {
+        "accuracy": 0.5134588288339064,
+        "macro_f1": 0.5087391639576831,
+        "balanced_acc": 0.5297352348935873,
+        "kappa": 0.2790862064880093
+      },
+      "persistence_fallback_share": 0.21873414867835203,
+      "flags": [],
+      "is_degenerate": false,
+      "verdict": "no trivial rule reaches the ceiling"
+    }
+  },
+  "visual_verbal": {
+    "n_train": 172312,
+    "n_test": 170480,
+    "n_features": 238,
+    "split_agreement_with_paper_pipeline": 1.0,
+    "n_label_family_columns": 36,
+    "n_mixed_aggregate_columns": 68,
+    "baselines": {
+      "majority": {
+        "accuracy": 0.9885910370717973,
+        "macro_f1": 0.33142093024399116,
+        "balanced_acc": 0.3333333333333333,
+        "kappa": 0.0
+      },
+      "persistence": {
+        "accuracy": 0.984086109807602,
+        "macro_f1": 0.38358701592479344,
+        "balanced_acc": 0.3743296123408461,
+        "kappa": 0.13945484334836578
+      }
+    },
+    "probe_r2": {
+      "label_family": 0.06616061463590817,
+      "disjoint": -0.10157679255037744,
+      "disjoint_plus_mixed": -0.09396979084464796,
+      "all_features": -0.012505190191861804
+    },
+    "strict_family_ablation": {
+      "full": {
+        "score": 0.3300817399571414,
+        "n_features": 238
+      },
+      "family": {
+        "score": 0.3230926091106533,
+        "n_features": 202
+      },
+      "family_strict": {
+        "score": 0.32297708400113706,
+        "n_features": 142
+      },
+      "leak_estimate_full_minus_strict": 0.0071046559560043465
+    },
+    "degeneracy": {
+      "n_train": 172312,
+      "n_test": 170480,
+      "n_classes": 3,
+      "test_class_shares": {
+        "0": 0.9885910370717973,
+        "1": 0.0017245424683247303,
+        "2": 0.00968442045987799
+      },
+      "majority_class": 0,
+      "majority_test_share": 0.9885910370717973,
+      "majority_baseline": {
+        "accuracy": 0.9885910370717973,
+        "macro_f1": 0.33142093024399116,
+        "balanced_acc": 0.3333333333333333,
+        "kappa": 0.0
+      },
+      "unsupported_classes": [
+        1,
+        2
+      ],
+      "persistence_baseline": {
+        "accuracy": 0.984086109807602,
+        "macro_f1": 0.38358701592479344,
+        "balanced_acc": 0.3743296123408461,
+        "kappa": 0.13945484334836578
+      },
+      "persistence_fallback_share": 0.228384561238855,
+      "flags": [
+        "majority rule reaches accuracy 0.989",
+        "class(es) [1, 2] below 5% of the test rows",
+        "persistence reaches accuracy 0.984"
+      ],
+      "is_degenerate": true,
+      "verdict": "DEGENERATE: majority rule reaches accuracy 0.989; class(es) [1, 2] below 5% of the test rows; persistence reaches accuracy 0.984"
+    }
+  }
+}

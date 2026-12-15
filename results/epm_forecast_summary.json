@@ -1,0 +1,177 @@
+{
+  "n_folds": 5,
+  "n_seeds": 3,
+  "n_bootstrap": 2000,
+  "seed": 20260928,
+  "no_sequence_model": "115 students x <= 5 forecastable transitions gives < 600 instances; the OULAD LSTM was fitted on 143,820. A recurrent model here would have more parameters than rows.",
+  "macro_f1": [
+    {
+      "construction": "count",
+      "index": "active_reflective",
+      "method": "gbm",
+      "mean": 0.5061465996686142,
+      "std": 0.013610862122083574
+    },
+    {
+      "construction": "count",
+      "index": "active_reflective",
+      "method": "logreg",
+      "mean": 0.4832510690495882,
+      "std": 0.011076480141892686
+    },
+    {
+      "construction": "count",
+      "index": "active_reflective",
+      "method": "majority",
+      "mean": 0.22600333459510277,
+      "std": 0.06369500265822273
+    },
+    {
+      "construction": "count",
+      "index": "active_reflective",
+      "method": "persistence",
+      "mean": 0.3056756822453446,
+      "std": 0.004487131452391452
+    },
+    {
+      "construction": "count",
+      "index": "sensing_intuitive",
+      "method": "gbm",
+      "mean": 0.3872527440430373,
+      "std": 0.00881966246431236
+    },
+    {
+      "construction": "count",
+      "index": "sensing_intuitive",
+      "method": "logreg",
+      "mean": 0.39214992143206207,
+      "std": 0.017252368301763223
+    },
+    {
+      "construction": "count",
+      "index": "sensing_intuitive",
+      "method": "majority",
+      "mean": 0.1967737906044779,
+      "std": 0.04735680836095247
+    },
+    {
+      "construction": "count",
+      "index": "sensing_intuitive",
+      "method": "persistence",
+      "mean": 0.3842728129765646,
+      "std": 0.0060742369183809436
+    },
+    {
+      "construction": "count",
+      "index": "sequential_global",
+      "method": "gbm",
+      "mean": 0.3838882272096236,
+      "std": 0.010519341667581028
+    },
+    {
+      "construction": "count",
+      "index": "sequential_global",
+      "method": "logreg",
+      "mean": 0.3799617071731208,
+      "std": 0.007897132298591897
+    },
+    {
+      "construction": "count",
+      "index": "sequential_global",
+      "method": "majority",
+      "mean": 0.20730992777073495,
+      "std": 0.06778657128179479
+    },
+    {
+      "construction": "count",
+      "index": "sequential_global",
+      "method": "persistence",
+      "mean": 0.34682340639552695,
+      "std": 0.013892960842369989
+    },
+    {
+      "construction": "time",
+      "index": "active_reflective",
+      "method": "gbm",
+      "mean": 0.5239707043837908,
+      "std": 0.009189190673689732
+    },
+    {
+      "construction": "time",
+      "index": "active_reflective",
+      "method": "logreg",
+      "mean": 0.5075268776153092,
+      "std": 0.022041212411606427
+    },
+    {
+      "construction": "time",
+      "index": "active_reflective",
+      "method": "majority",
+      "mean": 0.20612777431606086,
+      "std": 0.073624690218076
+    },
+    {
+      "construction": "time",
+      "index": "active_reflective",
+      "method": "persistence",
+      "mean": 0.39295241922673596,
+      "std": 0.0017841016813497203
+    },
+    {
+      "construction": "time",
+      "index": "sensing_intuitive",
+      "method": "gbm",
+      "mean": 0.4297242999730216,
+      "std": 0.013752277215445767
+    },
+    {
+      "construction": "time",
+      "index": "sensing_intuitive",
+      "method": "logreg",
+      "mean": 0.39488384500918344,
+      "std": 0.012765289852431968
+    },
+    {
+      "construction": "time",
+      "index": "sensing_intuitive",
+      "method": "majority",
+      "mean": 0.19756390222711465,
+      "std": 0.05201985571813628
+    },
+    {
+      "construction": "time",
+      "index": "sensing_intuitive",
+      "method": "persistence",
+      "mean": 0.3102527672041007,
+      "std": 0.006983161069061331
+    },
+    {
+      "construction": "time",
+      "index": "sequential_global",
+      "method": "gbm",
+      "mean": 0.3709174656614451,
+      "std": 0.029725644295004166
+    },
+    {
+      "construction": "time",
+      "index": "sequential_global",
+      "method": "logreg",
+      "mean": 0.3608566685703248,
+      "std": 0.012617269363876775
+    },
+    {
+      "construction": "time",
+      "index": "sequential_global",
+      "method": "majority",
+      "mean": 0.21291606943780858,
+      "std": 0.07430494297255084
+    },
+    {
+      "construction": "time",
+      "index": "sequential_global",
+      "method": "persistence",
+      "mean": 0.35216075279747266,
+      "std": 0.009059804734695347
+    }
+  ]
+}

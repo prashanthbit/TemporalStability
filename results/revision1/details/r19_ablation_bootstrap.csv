@@ -1,0 +1,37 @@
+index,mode,method,n_seeds,n_test_in_runs,same_rows_as_main,comparison,boot_mean_diff,ci_low,ci_high,share_opposite_sign,n_learners,n_boot
+active_reflective,family,logreg,5,[177430],True,vs persistence (full-mode predictions),-0.023339675363023615,-0.027666980995300624,-0.01910153761949295,0.0,9612,2000
+active_reflective,family,logreg,5,[177430],True,"vs same model, full features",-0.020083190821435608,-0.022175112601316965,-0.018043741801408525,0.0,9612,2000
+active_reflective,family,xgboost,5,[177430],True,vs persistence (full-mode predictions),0.00996238729192212,0.0062256644499231965,0.013801443396634834,0.0,9612,2000
+active_reflective,family,xgboost,5,[177430],True,"vs same model, full features",-0.057454432062822296,-0.06032927427039404,-0.05471927628098558,0.0,9612,2000
+active_reflective,family,lstm,5,[177430],True,vs persistence (full-mode predictions),0.04349258691489983,0.040811453602372816,0.04636242900805843,0.0,9612,2000
+active_reflective,family,lstm,5,[177430],True,"vs same model, full features",-0.01023190339041978,-0.011601480101148347,-0.008825572220834276,0.0,9612,2000
+active_reflective,family_strict,logreg,5,[177430],True,vs persistence (full-mode predictions),-0.13452221005727824,-0.14019431391910614,-0.12890223970206674,0.0,9612,2000
+active_reflective,family_strict,logreg,5,[177430],True,"vs same model, full features",-0.13126572551569024,-0.13601838192168197,-0.12660680127377166,0.0,9612,2000
+active_reflective,family_strict,xgboost,5,[177430],True,vs persistence (full-mode predictions),-0.051750194172108833,-0.056569722013296166,-0.04698923078658831,0.0,9612,2000
+active_reflective,family_strict,xgboost,5,[177430],True,"vs same model, full features",-0.11916701352685324,-0.12324763839838328,-0.11520418290301633,0.0,9612,2000
+active_reflective,family_strict,lstm,5,[177430],True,vs persistence (full-mode predictions),-0.05215269532282663,-0.05713515861062648,-0.047257990088612645,0.0,9612,2000
+active_reflective,family_strict,lstm,5,[177430],True,"vs same model, full features",-0.10587718562814626,-0.1095597480696287,-0.10217322906063991,0.0,9612,2000
+sensing_intuitive,family,logreg,5,[89206],True,vs persistence (full-mode predictions),-0.06046221257501235,-0.06570876810737232,-0.055376726782135705,0.0,5594,2000
+sensing_intuitive,family,logreg,5,[89206],True,"vs same model, full features",-0.02854799710636059,-0.03166478229413237,-0.025563167945987265,0.0,5594,2000
+sensing_intuitive,family,xgboost,5,[89206],True,vs persistence (full-mode predictions),0.029570964019559817,0.024999897912203087,0.03429564694668984,0.0,5594,2000
+sensing_intuitive,family,xgboost,5,[89206],True,"vs same model, full features",-0.015557204218765542,-0.017929659130133252,-0.013259595075522369,0.0,5594,2000
+sensing_intuitive,family,lstm,5,[89206],True,vs persistence (full-mode predictions),0.06480182755420197,0.06011835467130281,0.06960767959277234,0.0,5594,2000
+sensing_intuitive,family,lstm,5,[89206],True,"vs same model, full features",-0.015698935852856165,-0.01796266523256325,-0.013538664535677872,0.0,5594,2000
+sensing_intuitive,family_strict,logreg,5,[89206],True,vs persistence (full-mode predictions),-0.07340453736558848,-0.07892822607552519,-0.06798976539423762,0.0,5594,2000
+sensing_intuitive,family_strict,logreg,5,[89206],True,"vs same model, full features",-0.04149032189693672,-0.044899533587772905,-0.037952182396363644,0.0,5594,2000
+sensing_intuitive,family_strict,xgboost,5,[89206],True,vs persistence (full-mode predictions),0.019387886485786262,0.014652784782059097,0.024364937247105277,0.0,5594,2000
+sensing_intuitive,family_strict,xgboost,5,[89206],True,"vs same model, full features",-0.025740281752539094,-0.028615624685161337,-0.022747858544442983,0.0,5594,2000
+sensing_intuitive,family_strict,lstm,5,[89206],True,vs persistence (full-mode predictions),0.05998578831666566,0.05505859303121277,0.06519075339563722,0.0,5594,2000
+sensing_intuitive,family_strict,lstm,5,[89206],True,"vs same model, full features",-0.020514975090392486,-0.02321055201225744,-0.017752740886872374,0.0,5594,2000
+sequential_global,family,logreg,5,[203966],True,vs persistence (full-mode predictions),-0.0013929095003269612,-0.00487277322529097,0.002107763979684019,0.228,9613,2000
+sequential_global,family,logreg,5,[203966],True,"vs same model, full features",-0.0115076310071743,-0.01370860796449427,-0.009358414760118968,0.0,9613,2000
+sequential_global,family,xgboost,5,[203966],True,vs persistence (full-mode predictions),0.05496243946929117,0.05156354513217046,0.058461907799066,0.0,9613,2000
+sequential_global,family,xgboost,5,[203966],True,"vs same model, full features",-0.018614494308441514,-0.02012012469516914,-0.017078578077207977,0.0,9613,2000
+sequential_global,family,lstm,5,[203966],True,vs persistence (full-mode predictions),0.07392588923467662,0.07096147509731476,0.07674105893783789,0.0,9613,2000
+sequential_global,family,lstm,5,[203966],True,"vs same model, full features",0.003497335045510541,0.0015567762290083999,0.005508317273304982,0.001,9613,2000
+sequential_global,family_strict,logreg,5,[203966],True,vs persistence (full-mode predictions),-0.07824487638084424,-0.08293943821439545,-0.07373969809469805,0.0,9613,2000
+sequential_global,family_strict,logreg,5,[203966],True,"vs same model, full features",-0.08835959788769156,-0.09266401152800831,-0.08418055640361549,0.0,9613,2000
+sequential_global,family_strict,xgboost,5,[203966],True,vs persistence (full-mode predictions),0.020988372081163022,0.017038883650785493,0.024950900210684395,0.0,9613,2000
+sequential_global,family_strict,xgboost,5,[203966],True,"vs same model, full features",-0.052588561696569655,-0.0552918946229927,-0.049998698146123115,0.0,9613,2000
+sequential_global,family_strict,lstm,5,[203966],True,vs persistence (full-mode predictions),0.02276044742008475,0.018887210422026467,0.02657217420481041,0.0,9613,2000
+sequential_global,family_strict,lstm,5,[203966],True,"vs same model, full features",-0.047668106769081335,-0.05003016062744561,-0.0453083867789937,0.0,9613,2000

@@ -1,0 +1,24 @@
+\begin{table*}[htbp]
+\centering
+\caption{\rev{One-factor-at-a-time design ladder (XGBoost, 3 seeds; sd $\leq$ 0.005). The data (learner-weeks in which both the week-$t$ and the week-$t+1$ class are defined) and the label rule (the training cut points) are the same in every row; one factor changes at a time. \emph{Same week}: the label is the class of week $t$ and the inputs include week $t$; \emph{next week}: the label is the class of week $t+1$. \emph{Temporal}: train 2013, test 2014 (the paper's protocol). \emph{Random}: instances drawn at random from both years (64/16/20), so a learner appears on both sides. \emph{Strict}: the label's own activity types, all lagged indices and all aggregates that contain them are removed. Persistence repeats the previous week's class. Source: \texttt{B\_design\_ladder\_summary.csv}.}}
+\label{tab:ladder}
+\begin{revblock}
+\begin{tabularx}{\textwidth}{|>{\centering\arraybackslash}p{1.2cm}|>{\centering\arraybackslash}p{1.4cm}|>{\centering\arraybackslash}p{1.9cm}|C|C|C|C|C|C|}
+\hline
+\multirow{2}{*}{\textbf{Label}} & \multirow{2}{*}{\textbf{Split}} & \multirow{2}{*}{\textbf{Inputs}} & \multicolumn{2}{c|}{\textbf{active\_reflective}} & \multicolumn{2}{c|}{\textbf{sensing\_intuitive}} & \multicolumn{2}{c|}{\textbf{sequential\_global}} \\ \cline{4-9}
+ & & & Acc & Macro-F1 & Acc & Macro-F1 & Acc & Macro-F1 \\ \hline
+same week & random & full & 0.998 & 0.998 & 1.000 & 0.999 & 0.998 & 0.998 \\ \hline
+same week & temporal & full & 0.991 & 0.992 & 0.999 & 0.998 & 0.998 & 0.998 \\ \hline
+same week & random & strict & 0.684 & 0.688 & 0.746 & 0.578 & 0.643 & 0.620 \\ \hline
+same week & temporal & strict & 0.568 & 0.563 & 0.746 & 0.529 & 0.552 & 0.520 \\ \hline
+next week & random & full & 0.682 & 0.685 & 0.683 & 0.502 & 0.661 & 0.643 \\ \hline
+next week & temporal & full & 0.650 & 0.643 & 0.682 & 0.463 & 0.601 & 0.570 \\ \hline
+next week & random & strict & 0.642 & 0.645 & 0.669 & 0.478 & 0.635 & 0.612 \\ \hline
+next week & temporal & strict & 0.523 & 0.520 & 0.664 & 0.434 & 0.551 & 0.516 \\ \hline
+same week & random & persistence & 0.560 & 0.565 & 0.562 & 0.423 & 0.554 & 0.530 \\ \hline
+same week & temporal & persistence & 0.549 & 0.546 & 0.576 & 0.421 & 0.538 & 0.502 \\ \hline
+next week & random & persistence & 0.609 & 0.612 & 0.557 & 0.430 & 0.575 & 0.564 \\ \hline
+next week & temporal & persistence & 0.604 & 0.596 & 0.571 & 0.431 & 0.562 & 0.531 \\ \hline
+\end{tabularx}
+\end{revblock}
+\end{table*}

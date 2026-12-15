@@ -1,0 +1,74 @@
+{
+  "seed": 20260928,
+  "modules": [
+    "AAA",
+    "BBB",
+    "DDD",
+    "EEE",
+    "FFF",
+    "GGG"
+  ],
+  "cohort_rule": "retrospective",
+  "prefix_weeks": 8,
+  "prefix_min_active": 4,
+  "student_presentations_after_cohort_filter": 19721,
+  "students_in_both_years": 331,
+  "student_presentations_dropped_cross_year_2014": 337,
+  "empirical_quantile_cuts_train_only": {
+    "active_reflective": [
+      -0.7916666666666666,
+      0.6067525370803946
+    ],
+    "sensing_intuitive": [
+      -1.0,
+      -0.75
+    ],
+    "sequential_global": [
+      -0.047619047619047616,
+      0.7735849056603774
+    ],
+    "visual_verbal": [
+      -1.0,
+      -1.0
+    ]
+  },
+  "target_modules": {
+    "sensing_intuitive": [
+      "DDD",
+      "FFF",
+      "GGG"
+    ]
+  },
+  "instances": 643798,
+  "instances_per_split": {
+    "test": 320327,
+    "train": 258753,
+    "val": 64718
+  },
+  "labelled_active_reflective": {
+    "test": 177430,
+    "train": 143820,
+    "val": 35653
+  },
+  "labelled_sensing_intuitive": {
+    "test": 89206,
+    "train": 76087,
+    "val": 18786
+  },
+  "labelled_sequential_global": {
+    "test": 203966,
+    "train": 166630,
+    "val": 41530
+  },
+  "labelled_visual_verbal": {
+    "test": 170480,
+    "train": 138040,
+    "val": 34272
+  },
+  "weekly_tensor_shape": [
+    19384,
+    39,
+    47
+  ],
+  "n_static_features": 49
+}

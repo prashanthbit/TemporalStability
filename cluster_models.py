@@ -1,7 +1,7 @@
 """Fuzzy c-means and density-peaks clustering (Rodriguez & Laio 2014), plus an
 out-of-sample assignment rule shared by all four clustering -> SVM pipelines.
 
-These are the author's own published pipeline families (kumar2024spectral,
+These are the authors' own published pipeline families (kumar2024spectral,
 kumar2026dpc) plus K-Means and FCM; they are given a fair implementation here and
 their scaling limits are measured rather than assumed.
 """

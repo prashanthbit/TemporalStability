@@ -1,0 +1,96 @@
+
+=== C_datadriven/dd_share_G2 [full] train=167172 test=204858 cuts=[0.0, 0.0]
+  majority     seed=20260928 macroF1=0.4453 acc=0.8026 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.6119 acc=0.7652 kappa=0.2246 (0.0s)
+Traceback (most recent call last):
+  File "./run_mapping_robustness.py", line 165, in <module>
+    run_cell(v, i, variants[v][i], mode, mths, SEEDS[:a.seeds],
+  File "./run_mapping_robustness.py", line 128, in run_cell
+    m.fit(X[tr], y[tr], eval_set=[(X[va], y[va])], verbose=False)
+  File "./.venv/lib/python3.9/site-packages/xgboost/core.py", line 726, in inner_f
+    return func(**kwargs)
+  File "./.venv/lib/python3.9/site-packages/xgboost/sklearn.py", line 1491, in fit
+    raise ValueError(
+ValueError: Invalid classes inferred from unique values of `y`.  Expected: [0 1], got [1 2]
+
+=== C_datadriven/dd_share_G2 [full] train=167172 test=204858 cuts=[0.0, 0.0]
+  majority     seed=20260928 macroF1=0.4453 acc=0.8026 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.6119 acc=0.7652 kappa=0.2246 (0.0s)
+  xgboost      seed=20260928 macroF1=0.6642 acc=0.7845 kappa=0.3284 (11.94s)
+  majority     seed=20260929 macroF1=0.4453 acc=0.8026 kappa=0.0000 (0.0s)
+  persistence  seed=20260929 macroF1=0.6119 acc=0.7652 kappa=0.2246 (0.0s)
+  xgboost      seed=20260929 macroF1=0.6672 acc=0.7925 kappa=0.3346 (17.2s)
+  majority     seed=20260930 macroF1=0.4453 acc=0.8026 kappa=0.0000 (0.0s)
+  persistence  seed=20260930 macroF1=0.6119 acc=0.7652 kappa=0.2246 (0.0s)
+  xgboost      seed=20260930 macroF1=0.6664 acc=0.7919 kappa=0.3329 (16.31s)
+
+=== C_datadriven/dd_share_G2 [family_strict] train=167172 test=204858 cuts=[0.0, 0.0]
+  majority     seed=20260928 macroF1=0.4453 acc=0.8026 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.6119 acc=0.7652 kappa=0.2246 (0.0s)
+  xgboost      seed=20260928 macroF1=0.6604 acc=0.8048 kappa=0.3234 (9.56s)
+  majority     seed=20260929 macroF1=0.4453 acc=0.8026 kappa=0.0000 (0.0s)
+  persistence  seed=20260929 macroF1=0.6119 acc=0.7652 kappa=0.2246 (0.0s)
+  xgboost      seed=20260929 macroF1=0.6561 acc=0.7990 kappa=0.3140 (8.27s)
+  majority     seed=20260930 macroF1=0.4453 acc=0.8026 kappa=0.0000 (0.0s)
+  persistence  seed=20260930 macroF1=0.6119 acc=0.7652 kappa=0.2246 (0.0s)
+  xgboost      seed=20260930 macroF1=0.6558 acc=0.7978 kappa=0.3132 (12.07s)
+
+=== C_datadriven/dd_share_G2 [full] train=167172 test=204858 cuts=[0.0, 0.0]
+    epoch 0 val_macroF1=0.6732
+    epoch 1 val_macroF1=0.7097
+    epoch 2 val_macroF1=0.7138
+    epoch 3 val_macroF1=0.7186
+    epoch 4 val_macroF1=0.7186
+    epoch 5 val_macroF1=0.7280
+    epoch 6 val_macroF1=0.7165
+    epoch 7 val_macroF1=0.7312
+    epoch 8 val_macroF1=0.7225
+    epoch 9 val_macroF1=0.7309
+    epoch 10 val_macroF1=0.7346
+    epoch 11 val_macroF1=0.7329
+    epoch 12 val_macroF1=0.7254
+    epoch 13 val_macroF1=0.7248
+  lstm         seed=20260928 macroF1=0.6554 acc=0.7065 kappa=0.3478 (73.26s)
+    epoch 0 val_macroF1=0.6725
+    epoch 1 val_macroF1=0.6952
+    epoch 2 val_macroF1=0.7220
+    epoch 3 val_macroF1=0.7129
+    epoch 4 val_macroF1=0.7177
+    epoch 5 val_macroF1=0.7190
+  lstm         seed=20260929 macroF1=0.6353 acc=0.6798 kappa=0.3212 (29.82s)
+    epoch 0 val_macroF1=0.6744
+    epoch 1 val_macroF1=0.7020
+    epoch 2 val_macroF1=0.7145
+    epoch 3 val_macroF1=0.7060
+    epoch 4 val_macroF1=0.7253
+    epoch 5 val_macroF1=0.7122
+    epoch 6 val_macroF1=0.7116
+    epoch 7 val_macroF1=0.7214
+  lstm         seed=20260930 macroF1=0.6386 acc=0.6854 kappa=0.3240 (42.04s)
+
+=== C_datadriven/dd_share_G2 [family_strict] train=167172 test=204858 cuts=[0.0, 0.0]
+    epoch 0 val_macroF1=0.6888
+    epoch 1 val_macroF1=0.6995
+    epoch 2 val_macroF1=0.6964
+    epoch 3 val_macroF1=0.6943
+    epoch 4 val_macroF1=0.6968
+  lstm         seed=20260928 macroF1=0.6166 acc=0.6562 kappa=0.2966 (30.33s)
+    epoch 0 val_macroF1=0.6827
+    epoch 1 val_macroF1=0.6852
+    epoch 2 val_macroF1=0.6971
+    epoch 3 val_macroF1=0.6950
+    epoch 4 val_macroF1=0.6788
+    epoch 5 val_macroF1=0.6936
+  lstm         seed=20260929 macroF1=0.6132 acc=0.6491 kappa=0.2966 (30.22s)
+    epoch 0 val_macroF1=0.6769
+    epoch 1 val_macroF1=0.6888
+    epoch 2 val_macroF1=0.6931
+    epoch 3 val_macroF1=0.6949
+    epoch 4 val_macroF1=0.7013
+    epoch 5 val_macroF1=0.6919
+    epoch 6 val_macroF1=0.6992
+    epoch 7 val_macroF1=0.7085
+    epoch 8 val_macroF1=0.6934
+    epoch 9 val_macroF1=0.7066
+    epoch 10 val_macroF1=0.7069
+  lstm         seed=20260930 macroF1=0.6438 acc=0.6935 kappa=0.3296 (57.32s)

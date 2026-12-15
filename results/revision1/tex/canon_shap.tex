@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+\centering
+\caption{Share of total mean \textbar{}\(SHAP\)\textbar{} attribution by feature group, gradient-boosted model. Theory predicts that the dimension's own activity types should dominate if the indicators capture genuine learner preferences. \rev{Recomputed after the corrections of Section~\ref{sec:cohort}: exact path-dependent TreeSHAP on 20,000 test instances per index, absolute values averaged over instances and all three classes. Largest group per column in bold. Source: \texttt{canonical/shap/shap\_groups\_*.csv}.}}
+\label{tab:shap}
+\begin{revblock}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{5.2cm}|C|C|C|}
+\hline
+\textbf{Feature group} & \textbf{active\_reflective} & \textbf{sensing\_intuitive} & \textbf{sequential\_global} \\ \hline
+Dimension's own activity types & \textbf{21.1\%} & 18.8\% & 15.8\% \\ \hline
+Assessment timing & 20.5\% & \textbf{25.9\%} & \textbf{28.9\%} \\ \hline
+Own lagged index & 16.9\% & 5.4\% & 11.7\% \\ \hline
+Other activity types & 13.7\% & 18.9\% & 14.2\% \\ \hline
+Course position & 5.4\% & 9.2\% & 4.7\% \\ \hline
+Static covariates & 10.4\% & 6.4\% & 10.2\% \\ \hline
+Volume and breadth & 6.2\% & 10.2\% & 8.0\% \\ \hline
+Other lagged indices & 5.8\% & 5.2\% & 6.7\% \\ \hline
+\emph{Calendar (assessment timing + course position)} & 25.9\% & 35.1\% & 33.6\% \\ \hline
+\end{tabularx}
+\end{revblock}
+\end{table*}

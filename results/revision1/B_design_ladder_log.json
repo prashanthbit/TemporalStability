@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    20260928,
+    20260929,
+    20260930
+  ],
+  "smoke": false,
+  "sequential_global": {
+    "n_rows_paper_risk_set": 412126,
+    "n_rows_common": 342692,
+    "share_rows_dropped_week_t_undefined": 0.16847760151021773,
+    "n_features_full": 237,
+    "n_features_strict": 141,
+    "n_test_temporal_common": 167907
+  },
+  "active_reflective": {
+    "n_rows_paper_risk_set": 356903,
+    "n_rows_common": 281561,
+    "share_rows_dropped_week_t_undefined": 0.21109937433980663,
+    "n_features_full": 237,
+    "n_features_strict": 141,
+    "n_test_temporal_common": 138620
+  },
+  "sensing_intuitive": {
+    "n_rows_paper_risk_set": 184079,
+    "n_rows_common": 134347,
+    "share_rows_dropped_week_t_undefined": 0.2701666132475731,
+    "n_features_full": 237,
+    "n_features_strict": 153,
+    "n_test_temporal_common": 64235
+  }
+}

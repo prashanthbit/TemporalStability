@@ -1,0 +1,68 @@
+{
+  "test_macro_f1_of_refit": 0.6359870999246097,
+  "recorded_in_shap_summary": 0.6359870999246097,
+  "shap_version": "0.46.0",
+  "xgboost_version": "2.1.3",
+  "n_explained": 20000,
+  "explainer": "shap.TreeExplainer(model) defaults",
+  "feature_perturbation": "tree_path_dependent",
+  "model_output": "raw",
+  "background_data": "none (tree_path_dependent: expectations taken over the training cover stored in the trees)",
+  "expected_value_per_class": [
+    0.4671337604522705,
+    0.58893221616745,
+    0.41198331117630005
+  ],
+  "local_accuracy_max_abs_error_vs_output_margin": 5.7220458984375e-06,
+  "shap_array_shape": [
+    20000,
+    238,
+    3
+  ],
+  "top20_identical_to_results_ranking": true,
+  "max_abs_diff_vs_results_ranking": 7.176399224873009e-09,
+  "group_shares_allclass_and_by_class": {
+    "mean_abs_shap_allclass": {
+      "assessment_timing": 0.17919999361038208,
+      "course_position": 0.10849999636411667,
+      "dimension_activity_types": 0.21320000290870667,
+      "other_activity_types": 0.12800000607967377,
+      "other_lagged_indices": 0.05249999836087227,
+      "own_lagged_index": 0.17630000412464142,
+      "static_covariates": 0.08810000121593475,
+      "volume_breadth": 0.05429999902844429
+    },
+    "mean_abs_shap_class0": {
+      "assessment_timing": 0.09740000218153,
+      "course_position": 0.15690000355243683,
+      "dimension_activity_types": 0.27869999408721924,
+      "other_activity_types": 0.0982000008225441,
+      "other_lagged_indices": 0.044599998742341995,
+      "own_lagged_index": 0.22059999406337738,
+      "static_covariates": 0.056699998676776886,
+      "volume_breadth": 0.04690000042319298
+    },
+    "mean_abs_shap_class1": {
+      "assessment_timing": 0.16120000183582306,
+      "course_position": 0.08619999885559082,
+      "dimension_activity_types": 0.2529999911785126,
+      "other_activity_types": 0.1607999950647354,
+      "other_lagged_indices": 0.06639999896287918,
+      "own_lagged_index": 0.0406000018119812,
+      "static_covariates": 0.149399995803833,
+      "volume_breadth": 0.08229999989271164
+    },
+    "mean_abs_shap_class2": {
+      "assessment_timing": 0.2590000033378601,
+      "course_position": 0.07859999686479568,
+      "dimension_activity_types": 0.13590000569820404,
+      "other_activity_types": 0.13619999587535858,
+      "other_lagged_indices": 0.051899999380111694,
+      "own_lagged_index": 0.20990000665187836,
+      "static_covariates": 0.08259999752044678,
+      "volume_breadth": 0.045899998396635056
+    }
+  },
+  "beeswarm_class": "class 2 (sv[:, :, 2]) in run_shap.py",
+  "table5_aggregation": "sum over the features in a group of mean_{n,classes}|SHAP|, divided by the sum over all features"
+}

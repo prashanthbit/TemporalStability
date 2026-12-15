@@ -1,0 +1,5 @@
+dimension,n_activity_types,activity_types,clicks,share_clicks,student_weeks_nonzero,share_student_weeks_nonzero,share_of_active_student_weeks_nonzero,n_students,share_students,n_module_presentations,n_modules
+processing,5,forumng oucollaborate ouwiki glossary htmlactivity,8591923,0.2293800393580377,340183,0.28054548288479825,0.587091285003745,26040,0.7989445586475623,22,7
+perception,4,oucontent questionnaire quiz externalquiz,17710577,0.472822306404929,393779,0.3247455625498422,0.6795878074962292,27597,0.8467155524192311,22,7
+input,9,dataplus dualpane folder page homepage resource url ouelluminate subpage,11154491,0.2977933559924684,575721,0.4747912916045744,0.9935851635550309,28491,0.8741447550087442,22,7
+understanding,2,repeatactivity sharedsubpage,161,4.298244564883096e-06,134,0.0001105084460615697,0.00023125856433302614,119,0.0036510907250023013,5,2

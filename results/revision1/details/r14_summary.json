@@ -1,0 +1,116 @@
+{
+  "all_oulad_students_in_more_than_one_year": 1801,
+  "all_oulad_students_with_more_than_one_sp": 3538,
+  "model_cohort_students_in_both_years": 331,
+  "model_cohort_2014_sp_dropped": 337,
+  "modelled_sp_by_year": {
+    "2013": 9689,
+    "2014": 9695
+  },
+  "modelled_students": 19239,
+  "modelled_students_with_2plus_sp_same_year": 144,
+  "val_split_rule": "20% of 2013 learners (id_student) drawn with np.random.default_rng(20260928); all their 2013 instances",
+  "prefix_cohort": {
+    "after_filter": 20635,
+    "students_in_both_years": 384,
+    "dropped_2014": 391,
+    "instances": 672207,
+    "labelled": {
+      "active_reflective": {
+        "test": 173604,
+        "train": 140242,
+        "val": 35774
+      },
+      "sensing_intuitive": {
+        "test": 86469,
+        "train": 74289,
+        "val": 17923
+      },
+      "sequential_global": {
+        "test": 199112,
+        "train": 162363,
+        "val": 41369
+      },
+      "visual_verbal": {
+        "test": 167013,
+        "train": 134830,
+        "val": 34318
+      }
+    }
+  },
+  "prefix_vs_main_max_abs_diff": 0.04547522840086887,
+  "withdrawals": {
+    "sp_withdrawn_in_model_cohort": 2291,
+    "sp_with_unregistration_date": 2285,
+    "share_sp_withdrawn": 0.11819026000825424,
+    "instances_with_t_plus_1_after_unregistration": 38103,
+    "test_instances_t_plus_1_after_unregistration": 18419,
+    "labelled_ar_test_instances_after_unregistration": 143,
+    "note": "Weeks after unregistration stay in the dense grid as zero-click weeks; the index is undefined there, so they produce no label and drop out of every metric. A week after unregistration is only labelled if the learner still clicked in it."
+  },
+  "assessments": {
+    "banked_submissions_total": 1909,
+    "banked_handling": "excluded from every timing/score/count feature (n_submitted, days_early_*, n_sub_*, n_late_*); counted separately as n_banked, which is NOT in the model feature list (dataset.WEEK_FEATURES)",
+    "exams_without_date": 11,
+    "exams_without_date_list": [
+      {
+        "code_module": "AAA",
+        "code_presentation": "2013J",
+        "id_assessment": "1757"
+      },
+      {
+        "code_module": "AAA",
+        "code_presentation": "2014J",
+        "id_assessment": "1763"
+      },
+      {
+        "code_module": "BBB",
+        "code_presentation": "2013B",
+        "id_assessment": "14990"
+      },
+      {
+        "code_module": "BBB",
+        "code_presentation": "2013J",
+        "id_assessment": "15002"
+      },
+      {
+        "code_module": "BBB",
+        "code_presentation": "2014B",
+        "id_assessment": "15014"
+      },
+      {
+        "code_module": "BBB",
+        "code_presentation": "2014J",
+        "id_assessment": "15025"
+      },
+      {
+        "code_module": "CCC",
+        "code_presentation": "2014B",
+        "id_assessment": "24290"
+      },
+      {
+        "code_module": "CCC",
+        "code_presentation": "2014B",
+        "id_assessment": "40087"
+      },
+      {
+        "code_module": "CCC",
+        "code_presentation": "2014J",
+        "id_assessment": "24299"
+      },
+      {
+        "code_module": "CCC",
+        "code_presentation": "2014J",
+        "id_assessment": "40088"
+      },
+      {
+        "code_module": "DDD",
+        "code_presentation": "2014J",
+        "id_assessment": "25368"
+      }
+    ],
+    "exams_without_date_in_6_modules": 7,
+    "missing_exam_date_handling": "due_date imputed as module_presentation_length (the OULAD convention that the exam sits at the end); enters the features only through the course-calendar count n_due_Exam (due_week = floor(date/7)); there is no days_early_Exam feature",
+    "submissions_before_day0": 2057
+  }
+}

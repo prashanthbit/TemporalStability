@@ -1,0 +1,90 @@
+{
+  "spectral": {
+    "measured": {
+      "1000": 0.09,
+      "2000": 0.31,
+      "5000": 3.36,
+      "10000": 24.91,
+      "20000": 366.04
+    },
+    "rule": "t(N) = median_n(t_n / n^2) * N^2 over the 5 measured sizes (scaling_check.py)",
+    "k_median": 1.3439999999999999e-07,
+    "extrapolated_seconds_paper_rule": 2779.95545856,
+    "extrapolated_seconds_anchored_at_20k_quadratic": 18928.104465239998,
+    "loglog_slope_10k_to_20k": 3.8772043847917925,
+    "extrapolated_seconds_anchored_at_20k_with_that_slope": 768202.5313050194,
+    "loglog_slope_all_sizes": 2.755850194746839,
+    "extrapolated_seconds_loglog_fit_all": 51709.10428230713,
+    "dense_matrix_gb_float64": 165.4735392,
+    "dense_matrix_gb_float32": 82.7367696,
+    "implementation_note": "run_tabular/scaling_check use sklearn SpectralClustering(affinity='nearest_neighbors', n_neighbors=10): the affinity is a SPARSE k-NN graph (about n*10 stored entries), not a dense n x n matrix, so the 165 GB figure (n^2 x 8 bytes, float64) does not describe this implementation's memory need"
+  },
+  "dpc": {
+    "measured": {
+      "1000": 0.03,
+      "2000": 0.1,
+      "5000": 0.56,
+      "10000": 2.14,
+      "20000": 13.0
+    },
+    "rule": "t(N) = median_n(t_n / n^2) * N^2 over the 5 measured sizes (scaling_check.py)",
+    "k_median": 2.5000000000000002e-08,
+    "extrapolated_seconds_paper_rule": 517.10481,
+    "extrapolated_seconds_anchored_at_20k_quadratic": 672.2362529999999,
+    "loglog_slope_10k_to_20k": 2.60282892151467,
+    "extrapolated_seconds_anchored_at_20k_with_that_slope": 2208.102821667311,
+    "loglog_slope_all_sizes": 1.996291028611476,
+    "extrapolated_seconds_loglog_fit_all": 529.1822240506126,
+    "dense_matrix_gb_float64": 165.4735392,
+    "dense_matrix_gb_float32": 82.7367696,
+    "implementation_note": "cluster_models.density_peaks builds the dense float64 distance matrix scipy.spatial.distance.cdist(X, X): n^2 x 8 bytes is exact for it"
+  },
+  "n_full_training": 143820,
+  "in_pipeline_cluster_fit_seconds_at_5000": {
+    "spectral": [
+      {
+        "n_fit": 5000,
+        "seconds": 4.867980003356934
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 9.773498773574829
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 5.452301025390625
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 3.5029377937316895
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 3.8726882934570312
+      }
+    ],
+    "dpc": [
+      {
+        "n_fit": 5000,
+        "seconds": 0.7637403011322021
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 0.7799649238586426
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 0.5153148174285889
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 0.48726725578308105
+      },
+      {
+        "n_fit": 5000,
+        "seconds": 0.521111011505127
+      }
+    ]
+  },
+  "subsampling_cost_0_005": "Source is a code comment (run_tabular.py SVM_TRAIN_N) and code/README.md only: '66 s fit+predict at 10k vs 134 s at 20k, test macro-F1 0.5075 vs 0.5121 on active_reflective seed 0'. It compares the SVM TRAINING subsample (10k vs 20k), with the clustering fit at 5,000 in both, evaluated on the TEST split, one seed, pipeline not recorded. No results file holds these two numbers, and no run varied the 5,000-instance clustering subsample."
+}

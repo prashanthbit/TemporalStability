@@ -1,0 +1,32 @@
+[
+  {
+    "D": 8,
+    "six_module_student_presentations": 28159,
+    "not_unregistered_before_D": 23290,
+    "active_at_least_1_week_before_D": 22559,
+    "after_cross_year_rule": 22063,
+    "n_2013": 11054,
+    "n_2014": 11009,
+    "final_result_2014": {
+      "Pass": 5489,
+      "Fail": 2584,
+      "Withdrawn": 1507,
+      "Distinction": 1429
+    }
+  },
+  {
+    "D": 16,
+    "six_module_student_presentations": 28159,
+    "not_unregistered_before_D": 22017,
+    "active_at_least_1_week_before_D": 21466,
+    "after_cross_year_rule": 21109,
+    "n_2013": 10505,
+    "n_2014": 10604,
+    "final_result_2014": {
+      "Pass": 5547,
+      "Fail": 2662,
+      "Distinction": 1437,
+      "Withdrawn": 958
+    }
+  }
+]

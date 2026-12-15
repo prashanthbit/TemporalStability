@@ -1,0 +1,239 @@
+feature,mean_abs_shap,aggregation,base_feature,group,group_volume_incl_course_position,rare_type_artefact,caveat,share_of_total
+last__week_norm,0.12963495,last,week_norm,course_position,volume_breadth_recency,False,,0.06850334
+cummean__n_sub_CMA,0.10028779,cummean,n_sub_CMA,assessment_timing,assessment_timing,False,,0.052995346
+mean8__n_due_CMA,0.05513616,mean8,n_due_CMA,assessment_timing,assessment_timing,False,,0.029135749
+cummean__clicks_quiz,0.050545365,cummean,clicks_quiz,dimension_activity_types,dimension_activity_types,False,,0.026709823
+cummean__clicks_oucontent,0.047570925,cummean,clicks_oucontent,dimension_activity_types,dimension_activity_types,False,,0.025138032
+cummean__idx_sensing_intuitive,0.045700785,cummean,idx_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.024149789
+cummean__n_due_TMA,0.043201678,cummean,n_due_TMA,assessment_timing,assessment_timing,False,,0.022829179
+cummean__clicks_externalquiz,0.041791983,cummean,clicks_externalquiz,dimension_activity_types,dimension_activity_types,False,,0.022084251
+mean8__clicks_externalquiz,0.041110337,mean8,clicks_externalquiz,dimension_activity_types,dimension_activity_types,False,,0.021724045
+cummean__n_sub_TMA,0.038581852,cummean,n_sub_TMA,assessment_timing,assessment_timing,False,,0.020387912
+mean8__clicks_oucontent,0.03342557,mean8,clicks_oucontent,dimension_activity_types,dimension_activity_types,False,,0.017663164
+mean8__week_norm,0.033344854,mean8,week_norm,course_position,volume_breadth_recency,False,,0.017620511
+last__clicks_quiz,0.032893997,last,clicks_quiz,dimension_activity_types,dimension_activity_types,False,,0.017382264
+last__clicks_oucontent,0.029718071,last,clicks_oucontent,dimension_activity_types,dimension_activity_types,False,,0.015704
+cummean__days_early_CMA,0.027527094,cummean,days_early_CMA,assessment_timing,assessment_timing,False,,0.014546216
+cummean__n_due_CMA,0.027437693,cummean,n_due_CMA,assessment_timing,assessment_timing,False,,0.014498974
+mean8__clicks_quiz,0.026855055,mean8,clicks_quiz,dimension_activity_types,dimension_activity_types,False,,0.014191089
+stat__precourse_clicks,0.025686774,stat,precourse_clicks,static_covariates,static_covariates,False,,0.013573731
+cummean__n_new_sites,0.025589818,cummean,n_new_sites,volume_breadth,volume_breadth_recency,False,,0.013522496
+cummean__clicks_url,0.024668474,cummean,clicks_url,other_activity_types,other_activity_types,False,,0.013035628
+mean8__clicks_url,0.020889567,mean8,clicks_url,other_activity_types,other_activity_types,False,,0.01103873
+mean8__idx_sensing_intuitive,0.020737806,mean8,idx_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.010958535
+cummean__days_early_TMA,0.020643588,cummean,days_early_TMA,assessment_timing,assessment_timing,False,,0.010908747
+mean8__days_early_CMA,0.019657617,mean8,days_early_CMA,assessment_timing,assessment_timing,False,,0.010387728
+mean8__clicks_dualpane,0.018613404,mean8,clicks_dualpane,other_activity_types,other_activity_types,False,,0.0098359315
+cummean__n_types_used,0.017274313,cummean,n_types_used,volume_breadth,volume_breadth_recency,False,,0.009128312
+mean8__n_due_TMA,0.017187553,mean8,n_due_TMA,assessment_timing,assessment_timing,False,,0.0090824645
+cummean__clicks_page,0.016887818,cummean,clicks_page,other_activity_types,other_activity_types,False,,0.008924075
+cummean__clicks_resource,0.016875563,cummean,clicks_resource,other_activity_types,other_activity_types,False,,0.008917599
+mean8__n_sub_TMA,0.01679805,mean8,n_sub_TMA,assessment_timing,assessment_timing,False,,0.0088766385
+cummean__clicks_ouwiki,0.015553703,cummean,clicks_ouwiki,other_activity_types,other_activity_types,False,,0.008219085
+cummean__n_repeat_sites,0.015324737,cummean,n_repeat_sites,volume_breadth,volume_breadth_recency,False,,0.008098092
+cummean__submitted_this_week,0.014816275,cummean,submitted_this_week,assessment_timing,assessment_timing,False,,0.007829404
+mean8__clicks_page,0.013759351,mean8,clicks_page,other_activity_types,other_activity_types,False,,0.007270891
+mean8__n_types_used,0.013688353,mean8,n_types_used,volume_breadth,volume_breadth_recency,False,,0.0072333734
+cummean__has_sensing_intuitive,0.0134878615,cummean,has_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.007127427
+mean8__n_sub_CMA,0.012744653,mean8,n_sub_CMA,assessment_timing,assessment_timing,False,,0.0067346916
+delta__clicks_ouwiki,0.012450438,delta,clicks_ouwiki,other_activity_types,other_activity_types,False,,0.0065792184
+stat__age_band_0-35,0.01230842,stat,age_band_0-35,static_covariates,static_covariates,False,,0.0065041715
+mean8__idx_sequential_global,0.011515797,mean8,idx_sequential_global,other_lagged_indices,other_lagged_indices,False,,0.0060853236
+stat__n_weeks_grid,0.011038096,stat,n_weeks_grid,static_covariates,static_covariates,False,,0.0058328905
+delta__clicks_questionnaire,0.011027664,delta,clicks_questionnaire,dimension_activity_types,dimension_activity_types,False,,0.005827378
+last__idx_sensing_intuitive,0.0110197095,last,idx_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.005823175
+cummean__idx_sequential_global,0.010603093,cummean,idx_sequential_global,other_lagged_indices,other_lagged_indices,False,,0.005603021
+mean8__submitted_this_week,0.010574538,mean8,submitted_this_week,assessment_timing,assessment_timing,False,,0.0055879317
+cummean__clicks_subpage,0.010255837,cummean,clicks_subpage,other_activity_types,other_activity_types,False,,0.0054195197
+mean8__days_early_TMA,0.009884083,mean8,days_early_TMA,assessment_timing,assessment_timing,False,,0.0052230726
+mean8__clicks_subpage,0.009385082,mean8,clicks_subpage,other_activity_types,other_activity_types,False,,0.004959384
+delta__clicks_quiz,0.009263428,delta,clicks_quiz,dimension_activity_types,dimension_activity_types,False,,0.004895098
+cummean__repeat_site_ratio,0.009225736,cummean,repeat_site_ratio,volume_breadth,volume_breadth_recency,False,,0.004875181
+last__n_sub_CMA,0.009186876,last,n_sub_CMA,assessment_timing,assessment_timing,False,,0.0048546456
+delta__clicks_forumng,0.008986091,delta,clicks_forumng,other_activity_types,other_activity_types,False,,0.004748544
+cummean__clicks_dualpane,0.008857819,cummean,clicks_dualpane,other_activity_types,other_activity_types,False,,0.004680761
+last__clicks_url,0.008793735,last,clicks_url,other_activity_types,other_activity_types,False,,0.004646897
+delta__week_norm,0.00867596,delta,week_norm,course_position,volume_breadth_recency,False,,0.0045846608
+mean8__clicks_ouwiki,0.008650067,mean8,clicks_ouwiki,other_activity_types,other_activity_types,False,,0.004570978
+last__clicks_ouwiki,0.00820666,last,clicks_ouwiki,other_activity_types,other_activity_types,False,,0.0043366672
+delta__clicks_oucontent,0.007882304,delta,clicks_oucontent,dimension_activity_types,dimension_activity_types,False,,0.004165267
+last__days_early_CMA,0.0078747,last,days_early_CMA,assessment_timing,assessment_timing,False,,0.004161249
+mean8__clicks_per_site,0.0077319467,mean8,clicks_per_site,other_activity_types,other_activity_types,False,,0.004085813
+last__n_due_CMA,0.007709198,last,n_due_CMA,assessment_timing,assessment_timing,False,,0.004073792
+delta__days_early_CMA,0.007607478,delta,days_early_CMA,assessment_timing,assessment_timing,False,,0.0040200404
+mean8__clicks_resource,0.00746601,mean8,clicks_resource,other_activity_types,other_activity_types,False,,0.0039452836
+mean8__clicks_homepage,0.0072788796,mean8,clicks_homepage,other_activity_types,other_activity_types,False,,0.003846398
+stat__gender_F,0.0071768165,stat,gender_F,static_covariates,static_covariates,False,,0.0037924645
+last__n_active_days,0.0071662264,last,n_active_days,volume_breadth,volume_breadth_recency,False,,0.0037868684
+delta__clicks_resource,0.0071170507,delta,clicks_resource,other_activity_types,other_activity_types,False,,0.0037608822
+mean8__has_sensing_intuitive,0.0070732865,mean8,has_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.0037377558
+delta__clicks_per_site,0.007042436,delta,clicks_per_site,other_activity_types,other_activity_types,False,,0.0037214535
+mean8__repeat_site_ratio,0.0070238183,mean8,repeat_site_ratio,volume_breadth,volume_breadth_recency,False,,0.0037116152
+mean8__n_new_sites,0.006944528,mean8,n_new_sites,volume_breadth,volume_breadth_recency,False,,0.0036697155
+last__n_sub_TMA,0.0068420265,last,n_sub_TMA,assessment_timing,assessment_timing,False,,0.0036155505
+delta__n_new_sites,0.0068346355,delta,n_new_sites,volume_breadth,volume_breadth_recency,False,,0.003611645
+last__clicks_subpage,0.006770323,last,clicks_subpage,other_activity_types,other_activity_types,False,,0.00357766
+delta__idx_sequential_global,0.006614073,delta,idx_sequential_global,other_lagged_indices,other_lagged_indices,False,,0.0034950925
+cummean__clicks_per_site,0.0065806783,cummean,clicks_per_site,other_activity_types,other_activity_types,False,,0.0034774456
+stat__date_registration,0.006564188,stat,date_registration,static_covariates,static_covariates,False,,0.0034687314
+cummean__idx_active_reflective,0.0065224343,cummean,idx_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.0034466675
+delta__clicks_url,0.0064914804,delta,clicks_url,other_activity_types,other_activity_types,False,,0.0034303104
+mean8__n_active_days,0.006450003,mean8,n_active_days,volume_breadth,volume_breadth_recency,False,,0.0034083924
+delta__clicks_homepage,0.0063713924,delta,clicks_homepage,other_activity_types,other_activity_types,False,,0.0033668522
+cummean__week_norm,0.006345799,cummean,week_norm,course_position,volume_breadth_recency,False,,0.0033533277
+cummean__n_active_days,0.006268624,cummean,n_active_days,volume_breadth,volume_breadth_recency,False,,0.003312546
+last__idx_active_reflective,0.006053333,last,idx_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.0031987792
+last__idx_sequential_global,0.0060489746,last,idx_sequential_global,other_lagged_indices,other_lagged_indices,False,,0.003196476
+last__repeat_site_ratio,0.0058403253,last,repeat_site_ratio,volume_breadth,volume_breadth_recency,False,,0.0030862188
+delta__idx_active_reflective,0.005836972,delta,idx_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.0030844468
+cummean__idx_visual_verbal,0.0057461415,cummean,idx_visual_verbal,other_lagged_indices,other_lagged_indices,False,,0.003036449
+last__n_new_sites,0.005645802,last,n_new_sites,volume_breadth,volume_breadth_recency,False,,0.0029834262
+cummean__clicks_total,0.0055489624,cummean,clicks_total,other_activity_types,other_activity_types,False,,0.002932253
+delta__clicks_total,0.005547616,delta,clicks_total,other_activity_types,other_activity_types,False,,0.0029315418
+delta__days_early_TMA,0.005502543,delta,days_early_TMA,assessment_timing,assessment_timing,False,,0.0029077237
+delta__clicks_subpage,0.005465956,delta,clicks_subpage,other_activity_types,other_activity_types,False,,0.0028883899
+cummean__clicks_forumng,0.0053990097,cummean,clicks_forumng,other_activity_types,other_activity_types,False,,0.0028530133
+cummean__has_sequential_global,0.0053872,cummean,has_sequential_global,other_lagged_indices,other_lagged_indices,False,,0.0028467725
+delta__repeat_site_ratio,0.005374126,delta,repeat_site_ratio,volume_breadth,volume_breadth_recency,False,,0.002839864
+cummean__clicks_homepage,0.005353089,cummean,clicks_homepage,other_activity_types,other_activity_types,False,,0.0028287473
+last__n_types_used,0.0053120316,last,n_types_used,volume_breadth,volume_breadth_recency,False,,0.0028070512
+delta__idx_sensing_intuitive,0.005286053,delta,idx_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.0027933232
+cummean__clicks_questionnaire,0.00524098,cummean,clicks_questionnaire,dimension_activity_types,dimension_activity_types,False,,0.0027695051
+mean8__idx_visual_verbal,0.0052338066,mean8,idx_visual_verbal,other_lagged_indices,other_lagged_indices,False,,0.0027657144
+last__n_repeat_sites,0.0052139536,last,n_repeat_sites,volume_breadth,volume_breadth_recency,False,,0.0027552235
+cummean__active_week,0.00518055,cummean,active_week,volume_breadth,volume_breadth_recency,False,,0.002737572
+last__clicks_per_site,0.005104677,last,clicks_per_site,other_activity_types,other_activity_types,False,,0.002697478
+mean8__n_sites,0.0050994586,mean8,n_sites,volume_breadth,volume_breadth_recency,False,,0.0026947206
+last__clicks_homepage,0.0050215684,last,clicks_homepage,other_activity_types,other_activity_types,False,,0.0026535608
+cummean__n_sites,0.004965275,cummean,n_sites,volume_breadth,volume_breadth_recency,False,,0.0026238137
+stat__imd_band_20-30%,0.0049527045,stat,imd_band_20-30%,static_covariates,static_covariates,False,,0.002617171
+last__submitted_this_week,0.004936876,last,submitted_this_week,assessment_timing,assessment_timing,False,,0.0026088066
+mean8__clicks_forumng,0.0047430573,mean8,clicks_forumng,other_activity_types,other_activity_types,False,,0.0025063865
+delta__n_sites,0.0046690963,delta,n_sites,volume_breadth,volume_breadth_recency,False,,0.002467303
+t_norm,0.0045394874,,t_norm,course_position,volume_breadth_recency,False,,0.0023988136
+last__n_sites,0.0045385384,last,n_sites,volume_breadth,volume_breadth_recency,False,,0.002398312
+stat__imd_band_80-90%,0.004499902,stat,imd_band_80-90%,static_covariates,static_covariates,False,,0.0023778954
+stat__imd_band_70-80%,0.0044482425,stat,imd_band_70-80%,static_covariates,static_covariates,False,,0.0023505967
+stat__age_band_35-55,0.004280686,stat,age_band_35-55,static_covariates,static_covariates,False,,0.0022620545
+mean8__n_repeat_sites,0.004257666,mean8,n_repeat_sites,volume_breadth,volume_breadth_recency,False,,0.00224989
+mean8__clicks_dataplus,0.0042535122,mean8,clicks_dataplus,other_activity_types,other_activity_types,False,,0.0022476949
+delta__n_sub_TMA,0.0041907835,delta,n_sub_TMA,assessment_timing,assessment_timing,False,,0.002214547
+mean8__idx_active_reflective,0.004071879,mean8,idx_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.0021517142
+last__clicks_forumng,0.004010117,last,clicks_forumng,other_activity_types,other_activity_types,False,,0.002119077
+stat__highest_education_Lower Than A Level,0.0037610515,stat,highest_education_Lower Than A Level,static_covariates,static_covariates,False,,0.0019874626
+cummean__clicks_oucollaborate,0.0037555334,cummean,clicks_oucollaborate,other_activity_types,other_activity_types,False,,0.0019845467
+delta__n_active_days,0.0037162565,delta,n_active_days,volume_breadth,volume_breadth_recency,False,,0.0019637914
+last__clicks_total,0.003693236,last,clicks_total,other_activity_types,other_activity_types,False,,0.0019516266
+delta__n_repeat_sites,0.003640204,delta,n_repeat_sites,volume_breadth,volume_breadth_recency,False,,0.0019236028
+mean8__clicks_oucollaborate,0.0035902723,mean8,clicks_oucollaborate,other_activity_types,other_activity_types,False,,0.0018972172
+mean8__clicks_total,0.0035061818,mean8,clicks_total,other_activity_types,other_activity_types,False,,0.001852781
+delta__n_sub_CMA,0.0033920165,delta,n_sub_CMA,assessment_timing,assessment_timing,False,,0.0017924524
+last__idx_visual_verbal,0.003362172,last,idx_visual_verbal,other_lagged_indices,other_lagged_indices,False,,0.0017766816
+stat__region_West Midlands Region,0.003334925,stat,region_West Midlands Region,static_covariates,static_covariates,False,,0.0017622834
+last__clicks_externalquiz,0.0031946108,last,clicks_externalquiz,dimension_activity_types,dimension_activity_types,False,,0.0016881368
+cummean__clicks_ouelluminate,0.0030421263,cummean,clicks_ouelluminate,other_activity_types,other_activity_types,False,,0.001607559
+cummean__has_active_reflective,0.002923809,cummean,has_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.0015450362
+mean8__clicks_questionnaire,0.0028639243,mean8,clicks_questionnaire,dimension_activity_types,dimension_activity_types,False,,0.0015133913
+stat__highest_education_A Level or Equivalent,0.0027940334,stat,highest_education_A Level or Equivalent,static_covariates,static_covariates,False,,0.0014764586
+last__days_early_TMA,0.0027454572,last,days_early_TMA,assessment_timing,assessment_timing,False,,0.0014507894
+last__clicks_resource,0.0027331514,last,clicks_resource,other_activity_types,other_activity_types,False,,0.0014442866
+cummean__clicks_dataplus,0.0027180265,cummean,clicks_dataplus,other_activity_types,other_activity_types,False,,0.001436294
+last__clicks_dualpane,0.0026516207,last,clicks_dualpane,other_activity_types,other_activity_types,False,,0.0014012031
+delta__idx_visual_verbal,0.0025920062,delta,idx_visual_verbal,other_lagged_indices,other_lagged_indices,False,,0.0013697009
+cummean__has_visual_verbal,0.002591261,cummean,has_visual_verbal,other_lagged_indices,other_lagged_indices,False,,0.001369307
+delta__n_types_used,0.0025059704,delta,n_types_used,volume_breadth,volume_breadth_recency,False,,0.0013242367
+stat__num_of_prev_attempts,0.002416893,stat,num_of_prev_attempts,static_covariates,static_covariates,False,,0.0012771653
+cummean__clicks_glossary,0.0023722714,cummean,clicks_glossary,other_activity_types,other_activity_types,False,,0.0012535858
+stat__region_East Anglian Region,0.0023689375,stat,region_East Anglian Region,static_covariates,static_covariates,False,,0.001251824
+mean8__has_active_reflective,0.002348729,mean8,has_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.0012411452
+stat__presentation_term_B,0.0022650093,stat,presentation_term_B,static_covariates,static_covariates,False,,0.001196905
+stat__highest_education_HE Qualification,0.0022629385,stat,highest_education_HE Qualification,static_covariates,static_covariates,False,,0.0011958107
+stat__studied_credits,0.0021272416,stat,studied_credits,static_covariates,static_covariates,False,,0.001124104
+mean8__clicks_ouelluminate,0.0020259188,mean8,clicks_ouelluminate,other_activity_types,other_activity_types,False,,0.0010705617
+last__clicks_questionnaire,0.001970797,last,clicks_questionnaire,dimension_activity_types,dimension_activity_types,False,,0.0010414337
+stat__gender_M,0.0019126901,stat,gender_M,static_covariates,static_covariates,False,,0.001010728
+delta__submitted_this_week,0.0018990324,delta,submitted_this_week,assessment_timing,assessment_timing,False,,0.0010035108
+last__n_due_TMA,0.0018912805,last,n_due_TMA,assessment_timing,assessment_timing,False,,0.0009994145
+stat__highest_education_No Formal quals,0.0018780625,stat,highest_education_No Formal quals,static_covariates,static_covariates,False,,0.0009924297
+stat__imd_band_90-100%,0.0017336197,stat,imd_band_90-100%,static_covariates,static_covariates,False,,0.00091610133
+mean8__has_sequential_global,0.0017293654,mean8,has_sequential_global,other_lagged_indices,other_lagged_indices,False,,0.00091385323
+last__clicks_oucollaborate,0.0017185961,last,clicks_oucollaborate,other_activity_types,other_activity_types,False,,0.0009081624
+delta__clicks_dualpane,0.0016562447,delta,clicks_dualpane,other_activity_types,other_activity_types,False,,0.0008752139
+delta__clicks_page,0.0015517899,delta,clicks_page,other_activity_types,other_activity_types,False,,0.00082001655
+delta__clicks_externalquiz,0.001523621,delta,clicks_externalquiz,dimension_activity_types,dimension_activity_types,False,,0.00080513116
+stat__region_Wales,0.0015117364,stat,region_Wales,static_covariates,static_covariates,False,,0.00079885096
+mean8__active_week,0.0014998724,mean8,active_week,volume_breadth,volume_breadth_recency,False,,0.00079258165
+delta__clicks_oucollaborate,0.0014988222,delta,clicks_oucollaborate,other_activity_types,other_activity_types,False,,0.0007920267
+stat__region_London Region,0.0014970816,stat,region_London Region,static_covariates,static_covariates,False,,0.00079110684
+last__clicks_glossary,0.001457563,last,clicks_glossary,other_activity_types,other_activity_types,False,,0.00077022397
+stat__imd_band_60-70%,0.0014336247,stat,imd_band_60-70%,static_covariates,static_covariates,False,,0.00075757416
+stat__region_South East Region,0.001425942,stat,region_South East Region,static_covariates,static_covariates,False,,0.0007535144
+delta__clicks_dataplus,0.0013441294,delta,clicks_dataplus,other_activity_types,other_activity_types,False,,0.00071028195
+delta__n_due_TMA,0.0013104203,delta,n_due_TMA,assessment_timing,assessment_timing,False,,0.00069246895
+mean8__has_visual_verbal,0.0013003098,mean8,has_visual_verbal,other_lagged_indices,other_lagged_indices,False,,0.0006871262
+stat__region_South Region,0.001247888,stat,region_South Region,static_covariates,static_covariates,False,,0.0006594248
+stat__highest_education_Post Graduate Qualification,0.0011389209,stat,highest_education_Post Graduate Qualification,static_covariates,static_covariates,False,,0.00060184306
+stat__region_Scotland,0.0011295925,stat,region_Scotland,static_covariates,static_covariates,False,,0.0005969136
+stat__imd_band_0-10%,0.0011283496,stat,imd_band_0-10%,static_covariates,static_covariates,False,,0.0005962568
+stat__imd_band_30-40%,0.0010944969,stat,imd_band_30-40%,static_covariates,static_covariates,False,,0.00057836797
+mean8__n_due_Exam,0.0010689696,mean8,n_due_Exam,assessment_timing,assessment_timing,False,,0.0005648785
+last__clicks_page,0.0010242409,last,clicks_page,other_activity_types,other_activity_types,False,,0.00054124236
+mean8__clicks_glossary,0.001019521,mean8,clicks_glossary,other_activity_types,other_activity_types,False,,0.0005387482
+stat__region_North Region,0.0010170136,stat,region_North Region,static_covariates,static_covariates,False,,0.00053742324
+delta__n_due_CMA,0.000991249,delta,n_due_CMA,assessment_timing,assessment_timing,False,,0.00052380835
+stat__region_Yorkshire Region,0.00095388567,stat,region_Yorkshire Region,static_covariates,static_covariates,False,,0.0005040644
+delta__clicks_glossary,0.00091788004,delta,clicks_glossary,other_activity_types,other_activity_types,False,,0.00048503783
+delta__has_visual_verbal,0.0009111384,delta,has_visual_verbal,other_lagged_indices,other_lagged_indices,False,,0.00048147535
+cummean__clicks_folder,0.00089482765,cummean,clicks_folder,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0004728562
+stat__imd_band_None,0.00089312706,stat,imd_band_None,static_covariates,static_covariates,False,,0.00047195755
+stat__disability_N,0.0008808938,stat,disability_N,static_covariates,static_covariates,False,,0.00046549307
+delta__has_sensing_intuitive,0.00087399903,delta,has_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.00046184968
+stat__region_East Midlands Region,0.00084323704,stat,region_East Midlands Region,static_covariates,static_covariates,False,,0.00044559402
+stat__imd_band_50-60%,0.0008085409,stat,imd_band_50-60%,static_covariates,static_covariates,False,,0.00042725945
+mean8__clicks_folder,0.0007962028,mean8,clicks_folder,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.00042073958
+stat__age_band_55<=,0.0007362788,stat,age_band_55<=,static_covariates,static_covariates,False,,0.00038907377
+delta__clicks_ouelluminate,0.00073621323,delta,clicks_ouelluminate,other_activity_types,other_activity_types,False,,0.00038903914
+last__clicks_dataplus,0.0007315709,last,clicks_dataplus,other_activity_types,other_activity_types,False,,0.00038658598
+stat__region_North Western Region,0.00073097134,stat,region_North Western Region,static_covariates,static_covariates,False,,0.00038626915
+stat__presentation_term_J,0.00071538385,stat,presentation_term_J,static_covariates,static_covariates,False,,0.00037803221
+stat__imd_band_10-20,0.00069758284,stat,imd_band_10-20,static_covariates,static_covariates,False,,0.0003686256
+stat__region_South West Region,0.0006967126,stat,region_South West Region,static_covariates,static_covariates,False,,0.0003681657
+last__clicks_ouelluminate,0.0006441422,last,clicks_ouelluminate,other_activity_types,other_activity_types,False,,0.0003403858
+last__has_sensing_intuitive,0.0006430983,last,has_sensing_intuitive,own_lagged_index,own_lagged_index,False,,0.00033983417
+delta__clicks_folder,0.00058299967,delta,clicks_folder,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0003080761
+stat__imd_band_40-50%,0.000577823,stat,imd_band_40-50%,static_covariates,static_covariates,False,,0.00030534057
+delta__n_due_Exam,0.0005632668,delta,n_due_Exam,assessment_timing,assessment_timing,False,,0.0002976486
+last__clicks_folder,0.0005459035,last,clicks_folder,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.00028847327
+stat__region_Ireland,0.0005271825,stat,region_Ireland,static_covariates,static_covariates,False,,0.00027858047
+delta__has_active_reflective,0.00038531516,delta,has_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.00020361313
+delta__has_sequential_global,0.00038432112,delta,has_sequential_global,other_lagged_indices,other_lagged_indices,False,,0.00020308784
+last__has_active_reflective,0.00037919634,last,has_active_reflective,other_lagged_indices,other_lagged_indices,False,,0.00020037974
+delta__active_week,0.00026532714,delta,active_week,volume_breadth,volume_breadth_recency,False,,0.00014020753
+last__n_due_Exam,0.00025923568,last,n_due_Exam,assessment_timing,assessment_timing,False,,0.0001369886
+last__has_visual_verbal,0.00016308254,last,has_visual_verbal,other_lagged_indices,other_lagged_indices,False,,8.6178145e-05
+stat__disability_Y,0.00013433388,stat,disability_Y,static_covariates,static_covariates,False,,7.098642e-05
+cummean__n_due_Exam,0.00011254889,cummean,n_due_Exam,assessment_timing,assessment_timing,False,,5.9474514e-05
+last__has_sequential_global,0.000106867345,last,has_sequential_global,other_lagged_indices,other_lagged_indices,False,,5.64722e-05
+mean8__clicks_repeatactivity,0.00010545793,mean8,clicks_repeatactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",5.572742e-05
+last__active_week,8.8911125e-05,last,active_week,volume_breadth,volume_breadth_recency,False,,4.6983547e-05
+last__clicks_repeatactivity,6.5310865e-05,last,clicks_repeatactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",3.4512395e-05
+cummean__n_sub_Exam,1.3108694e-05,cummean,n_sub_Exam,assessment_timing,assessment_timing,False,,6.9270623e-06
+mean8__n_sub_Exam,7.3913675e-06,mean8,n_sub_Exam,assessment_timing,assessment_timing,False,,3.9058405e-06
+delta__n_sub_Exam,4.7674407e-06,delta,n_sub_Exam,assessment_timing,assessment_timing,False,,2.5192714e-06
+delta__clicks_repeatactivity,0.0,delta,clicks_repeatactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+stat__code_module_BBB,0.0,stat,code_module_BBB,static_covariates,static_covariates,False,,0.0
+last__n_sub_Exam,0.0,last,n_sub_Exam,assessment_timing,assessment_timing,False,,0.0
+cummean__clicks_htmlactivity,0.0,cummean,clicks_htmlactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+stat__code_module_GGG,0.0,stat,code_module_GGG,static_covariates,static_covariates,False,,0.0
+stat__code_module_FFF,0.0,stat,code_module_FFF,static_covariates,static_covariates,False,,0.0
+stat__code_module_EEE,0.0,stat,code_module_EEE,static_covariates,static_covariates,False,,0.0
+stat__code_module_DDD,0.0,stat,code_module_DDD,static_covariates,static_covariates,False,,0.0
+mean8__clicks_htmlactivity,0.0,mean8,clicks_htmlactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+stat__code_module_AAA,0.0,stat,code_module_AAA,static_covariates,static_covariates,False,,0.0
+cummean__clicks_sharedsubpage,0.0,cummean,clicks_sharedsubpage,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+last__clicks_htmlactivity,0.0,last,clicks_htmlactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+mean8__clicks_sharedsubpage,0.0,mean8,clicks_sharedsubpage,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+cummean__clicks_repeatactivity,0.0,cummean,clicks_repeatactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+last__clicks_sharedsubpage,0.0,last,clicks_sharedsubpage,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+delta__clicks_sharedsubpage,0.0,delta,clicks_sharedsubpage,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0
+delta__clicks_htmlactivity,0.0,delta,clicks_htmlactivity,other_activity_types,other_activity_types,True,"RARE ACTIVITY TYPE - attribution is a within-module standardisation artefact, do not interpret",0.0

@@ -1,0 +1,45 @@
+
+=== B_ours/sequential_global [full] train=162363 test=199112 cuts=[-0.037037037037037035, 0.7777777777777778]
+  majority     seed=20260928 macroF1=0.1590 acc=0.3132 kappa=0.0000 (0.0s)
+  persistence  seed=20260928 macroF1=0.4933 acc=0.5199 kappa=0.2589 (0.0s)
+  xgboost      seed=20260928 macroF1=0.5693 acc=0.5994 kappa=0.3718 (48.09s)
+  majority     seed=20260929 macroF1=0.1590 acc=0.3132 kappa=0.0000 (0.0s)
+  persistence  seed=20260929 macroF1=0.4933 acc=0.5199 kappa=0.2589 (0.0s)
+  xgboost      seed=20260929 macroF1=0.5660 acc=0.5928 kappa=0.3637 (51.77s)
+  majority     seed=20260930 macroF1=0.1590 acc=0.3132 kappa=0.0000 (0.0s)
+  persistence  seed=20260930 macroF1=0.4933 acc=0.5199 kappa=0.2589 (0.0s)
+  xgboost      seed=20260930 macroF1=0.5657 acc=0.5935 kappa=0.3653 (36.96s)
+
+=== B_ours/sequential_global [full] train=162363 test=199112 cuts=[-0.037037037037037035, 0.7777777777777778]
+    epoch 0 val_macroF1=0.6400
+    epoch 1 val_macroF1=0.6459
+    epoch 2 val_macroF1=0.6489
+    epoch 3 val_macroF1=0.6517
+    epoch 4 val_macroF1=0.6500
+    epoch 5 val_macroF1=0.6562
+    epoch 6 val_macroF1=0.6538
+    epoch 7 val_macroF1=0.6533
+    epoch 8 val_macroF1=0.6574
+    epoch 9 val_macroF1=0.6484
+    epoch 10 val_macroF1=0.6533
+    epoch 11 val_macroF1=0.6525
+  lstm         seed=20260928 macroF1=0.5579 acc=0.5774 kappa=0.3445 (41.62s)
+    epoch 0 val_macroF1=0.6451
+    epoch 1 val_macroF1=0.6475
+    epoch 2 val_macroF1=0.6512
+    epoch 3 val_macroF1=0.6499
+    epoch 4 val_macroF1=0.6539
+    epoch 5 val_macroF1=0.6511
+    epoch 6 val_macroF1=0.6525
+    epoch 7 val_macroF1=0.6553
+    epoch 8 val_macroF1=0.6502
+    epoch 9 val_macroF1=0.6554
+    epoch 10 val_macroF1=0.6515
+  lstm         seed=20260929 macroF1=0.5599 acc=0.5784 kappa=0.3483 (37.91s)
+    epoch 0 val_macroF1=0.6435
+    epoch 1 val_macroF1=0.6488
+    epoch 2 val_macroF1=0.6515
+    epoch 3 val_macroF1=0.6494
+    epoch 4 val_macroF1=0.6468
+    epoch 5 val_macroF1=0.6507
+  lstm         seed=20260930 macroF1=0.5517 acc=0.5767 kappa=0.3429 (21.47s)
