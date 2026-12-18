@@ -56,6 +56,6 @@ Then `python epm_build.py` writes `results/epm_build_log.json`, which should rep
 
 ## What is committed instead
 
-`results/` holds all 173 output files — every table, figure and log the paper draws on,
-including `paper_numbers.json`, the only file the manuscript quotes from. That is what
-makes the paper checkable without a download.
+`results/` holds every table, figure and log the paper draws on. `reported_numbers.csv` links
+the numbers printed in the revised article to these files, and `paper_numbers.json` holds the
+numbers of the submitted version. That is what makes the paper checkable without a download.

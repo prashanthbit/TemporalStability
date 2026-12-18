@@ -1,0 +1,542 @@
+where,reported,file,select,column,scale,op
+"Table 2, active_reflective",53.0,reliability.csv,index=active_reflective;scope=all_modules,share_variance_within_learner,100,value
+"Table 2, active_reflective",39.2,label_change_rates.csv,index=active_reflective,share_pairs_class_changed,100,value
+"Table 2, active_reflective",87.2,label_change_rates.csv,index=active_reflective,share_students_with_any_change,100,value
+"Table 2, active_reflective",40.0,label_change_rates.csv,index=active_reflective,median_student_change_rate,100,value
+"Table 2, sensing_intuitive",54.8,reliability.csv,index=sensing_intuitive;scope=all_modules,share_variance_within_learner,100,value
+"Table 2, sensing_intuitive",40.0,label_change_rates.csv,index=sensing_intuitive,share_pairs_class_changed,100,value
+"Table 2, sensing_intuitive",78.1,label_change_rates.csv,index=sensing_intuitive,share_students_with_any_change,100,value
+"Table 2, sensing_intuitive",38.1,label_change_rates.csv,index=sensing_intuitive,median_student_change_rate,100,value
+"Table 2, sequential_global",60.3,reliability.csv,index=sequential_global;scope=all_modules,share_variance_within_learner,100,value
+"Table 2, sequential_global",43.4,label_change_rates.csv,index=sequential_global,share_pairs_class_changed,100,value
+"Table 2, sequential_global",94.6,label_change_rates.csv,index=sequential_global,share_students_with_any_change,100,value
+"Table 2, sequential_global",47.1,label_change_rates.csv,index=sequential_global,median_student_change_rate,100,value
+"Table 2, visual_verbal",82.3,reliability.csv,index=visual_verbal;scope=all_modules,share_variance_within_learner,100,value
+"Table 2, visual_verbal",1.4,label_change_rates.csv,index=visual_verbal,share_pairs_class_changed,100,value
+"Table 2, visual_verbal",9.5,label_change_rates.csv,index=visual_verbal,share_students_with_any_change,100,value
+"Table 2, visual_verbal",0.0,label_change_rates.csv,index=visual_verbal,median_student_change_rate,100,value
+"Table 3, active_reflective, all clicks",0.530,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=all;series=raw,share_within,1,value
+"Table 3, active_reflective, all clicks",0.637,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=all;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, active_reflective, all clicks",39.2,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=all,change_rate_raw,100,value
+"Table 3, active_reflective, all clicks",44.1,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=all,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, active_reflective, 1-4 clicks",0.519,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=1-4;series=raw,share_within,1,value
+"Table 3, active_reflective, 1-4 clicks",0.559,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=1-4;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, active_reflective, 1-4 clicks",45.4,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=1-4,change_rate_raw,100,value
+"Table 3, active_reflective, 1-4 clicks",44.9,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=1-4,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, active_reflective, 50+ clicks",0.308,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=50+;series=raw,share_within,1,value
+"Table 3, active_reflective, 50+ clicks",0.398,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=50+;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, active_reflective, 50+ clicks",27.4,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=50+,change_rate_raw,100,value
+"Table 3, active_reflective, 50+ clicks",37.2,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=50+,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, sensing_intuitive, all clicks",0.862,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=all;series=raw,share_within,1,value
+"Table 3, sensing_intuitive, all clicks",0.867,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=all;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, sensing_intuitive, all clicks",45.2,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=all,change_rate_raw,100,value
+"Table 3, sensing_intuitive, all clicks",51.2,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=all,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, sensing_intuitive, 1-4 clicks",0.655,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=1-4;series=raw,share_within,1,value
+"Table 3, sensing_intuitive, 1-4 clicks",0.670,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=1-4;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, sensing_intuitive, 1-4 clicks",38.0,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=1-4,change_rate_raw,100,value
+"Table 3, sensing_intuitive, 1-4 clicks",47.4,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=1-4,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, sensing_intuitive, 50+ clicks",0.767,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=50+;series=raw,share_within,1,value
+"Table 3, sensing_intuitive, 50+ clicks",0.759,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=50+;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, sensing_intuitive, 50+ clicks",48.9,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=50+,change_rate_raw,100,value
+"Table 3, sensing_intuitive, 50+ clicks",50.9,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=50+,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, sequential_global, all clicks",0.603,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=all;series=raw,share_within,1,value
+"Table 3, sequential_global, all clicks",0.777,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=all;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, sequential_global, all clicks",43.4,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=all,change_rate_raw,100,value
+"Table 3, sequential_global, all clicks",51.5,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=all,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, sequential_global, 1-4 clicks",0.684,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=1-4;series=raw,share_within,1,value
+"Table 3, sequential_global, 1-4 clicks",0.593,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=1-4;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, sequential_global, 1-4 clicks",57.7,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=1-4,change_rate_raw,100,value
+"Table 3, sequential_global, 1-4 clicks",54.1,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=1-4,change_rate_adjusted_residual_tertiles,100,value
+"Table 3, sequential_global, 50+ clicks",0.354,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=50+;series=raw,share_within,1,value
+"Table 3, sequential_global, 50+ clicks",0.535,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=50+;series=adjusted_mpw_fe,share_within,1,value
+"Table 3, sequential_global, 50+ clicks",19.7,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=50+,change_rate_raw,100,value
+"Table 3, sequential_global, 50+ clicks",39.2,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=50+,change_rate_adjusted_residual_tertiles,100,value
+"Table 4, test instances, active_reflective",177430,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=xgboost,n_test,1,value
+"Table 4, test instances, sensing_intuitive",89206,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=xgboost,n_test,1,value
+"Table 4, test instances, sequential_global",203966,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=xgboost,n_test,1,value
+"Table 4, majority, active_reflective",0.205,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=majority,macro_f1_mean,1,value
+"Table 4, majority, active_reflective",0.000,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=majority,macro_f1_sd,1,value
+"Table 4, majority, sensing_intuitive",0.257,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=majority,macro_f1_mean,1,value
+"Table 4, majority, sensing_intuitive",0.000,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=majority,macro_f1_sd,1,value
+"Table 4, majority, sequential_global",0.204,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=majority,macro_f1_mean,1,value
+"Table 4, majority, sequential_global",0.000,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=majority,macro_f1_sd,1,value
+"Table 4, persistence, active_reflective",0.568,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=persistence,macro_f1_mean,1,value
+"Table 4, persistence, active_reflective",0.000,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=persistence,macro_f1_sd,1,value
+"Table 4, persistence, sensing_intuitive",0.421,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=persistence,macro_f1_mean,1,value
+"Table 4, persistence, sensing_intuitive",0.000,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=persistence,macro_f1_sd,1,value
+"Table 4, persistence, sequential_global",0.486,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=persistence,macro_f1_mean,1,value
+"Table 4, persistence, sequential_global",0.000,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=persistence,macro_f1_sd,1,value
+"Table 4, logreg, active_reflective",0.592,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=logreg,macro_f1_mean,1,value
+"Table 4, logreg, active_reflective",0.000,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=logreg,macro_f1_sd,1,value
+"Table 4, logreg, sensing_intuitive",0.412,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=logreg,macro_f1_mean,1,value
+"Table 4, logreg, sensing_intuitive",0.000,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=logreg,macro_f1_sd,1,value
+"Table 4, logreg, sequential_global",0.537,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=logreg,macro_f1_mean,1,value
+"Table 4, logreg, sequential_global",0.000,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=logreg,macro_f1_sd,1,value
+"Table 4, rf, active_reflective",0.611,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=rf,macro_f1_mean,1,value
+"Table 4, rf, active_reflective",0.002,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=rf,macro_f1_sd,1,value
+"Table 4, rf, sensing_intuitive",0.445,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=rf,macro_f1_mean,1,value
+"Table 4, rf, sensing_intuitive",0.001,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=rf,macro_f1_sd,1,value
+"Table 4, rf, sequential_global",0.545,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=rf,macro_f1_mean,1,value
+"Table 4, rf, sequential_global",0.000,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=rf,macro_f1_sd,1,value
+"Table 4, xgboost, active_reflective",0.636,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=xgboost,macro_f1_mean,1,value
+"Table 4, xgboost, active_reflective",0.000,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=xgboost,macro_f1_sd,1,value
+"Table 4, xgboost, sensing_intuitive",0.466,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=xgboost,macro_f1_mean,1,value
+"Table 4, xgboost, sensing_intuitive",0.001,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=xgboost,macro_f1_sd,1,value
+"Table 4, xgboost, sequential_global",0.561,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=xgboost,macro_f1_mean,1,value
+"Table 4, xgboost, sequential_global",0.002,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=xgboost,macro_f1_sd,1,value
+"Table 4, kmeans_svm, active_reflective",0.545,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=kmeans_svm,macro_f1_mean,1,value
+"Table 4, kmeans_svm, active_reflective",0.007,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=kmeans_svm,macro_f1_sd,1,value
+"Table 4, kmeans_svm, sensing_intuitive",0.419,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=kmeans_svm,macro_f1_mean,1,value
+"Table 4, kmeans_svm, sensing_intuitive",0.003,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=kmeans_svm,macro_f1_sd,1,value
+"Table 4, kmeans_svm, sequential_global",0.482,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=kmeans_svm,macro_f1_mean,1,value
+"Table 4, kmeans_svm, sequential_global",0.002,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=kmeans_svm,macro_f1_sd,1,value
+"Table 4, fcm_svm, active_reflective",0.545,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=fcm_svm,macro_f1_mean,1,value
+"Table 4, fcm_svm, active_reflective",0.007,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=fcm_svm,macro_f1_sd,1,value
+"Table 4, fcm_svm, sensing_intuitive",0.418,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=fcm_svm,macro_f1_mean,1,value
+"Table 4, fcm_svm, sensing_intuitive",0.003,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=fcm_svm,macro_f1_sd,1,value
+"Table 4, fcm_svm, sequential_global",0.482,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=fcm_svm,macro_f1_mean,1,value
+"Table 4, fcm_svm, sequential_global",0.002,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=fcm_svm,macro_f1_sd,1,value
+"Table 4, spectral_svm, active_reflective",0.545,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=spectral_svm,macro_f1_mean,1,value
+"Table 4, spectral_svm, active_reflective",0.007,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=spectral_svm,macro_f1_sd,1,value
+"Table 4, spectral_svm, sensing_intuitive",0.419,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=spectral_svm,macro_f1_mean,1,value
+"Table 4, spectral_svm, sensing_intuitive",0.003,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=spectral_svm,macro_f1_sd,1,value
+"Table 4, spectral_svm, sequential_global",0.482,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=spectral_svm,macro_f1_mean,1,value
+"Table 4, spectral_svm, sequential_global",0.002,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=spectral_svm,macro_f1_sd,1,value
+"Table 4, dpc_svm, active_reflective",0.545,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=dpc_svm,macro_f1_mean,1,value
+"Table 4, dpc_svm, active_reflective",0.007,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=dpc_svm,macro_f1_sd,1,value
+"Table 4, dpc_svm, sensing_intuitive",0.418,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=dpc_svm,macro_f1_mean,1,value
+"Table 4, dpc_svm, sensing_intuitive",0.003,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=dpc_svm,macro_f1_sd,1,value
+"Table 4, dpc_svm, sequential_global",0.482,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=dpc_svm,macro_f1_mean,1,value
+"Table 4, dpc_svm, sequential_global",0.002,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=dpc_svm,macro_f1_sd,1,value
+"Table 4, lstm, active_reflective",0.621,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=lstm,macro_f1_mean,1,value
+"Table 4, lstm, active_reflective",0.006,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=lstm,macro_f1_sd,1,value
+"Table 4, lstm, sensing_intuitive",0.502,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=lstm,macro_f1_mean,1,value
+"Table 4, lstm, sensing_intuitive",0.003,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=lstm,macro_f1_sd,1,value
+"Table 4, lstm, sequential_global",0.556,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=lstm,macro_f1_mean,1,value
+"Table 4, lstm, sequential_global",0.002,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=lstm,macro_f1_sd,1,value
+"Table 4, transformer, active_reflective",0.618,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=transformer,macro_f1_mean,1,value
+"Table 4, transformer, active_reflective",0.011,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=transformer,macro_f1_sd,1,value
+"Table 4, transformer, sensing_intuitive",0.494,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=transformer,macro_f1_mean,1,value
+"Table 4, transformer, sensing_intuitive",0.006,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=transformer,macro_f1_sd,1,value
+"Table 4, transformer, sequential_global",0.552,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=transformer,macro_f1_mean,1,value
+"Table 4, transformer, sequential_global",0.004,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=transformer,macro_f1_sd,1,value
+"Table 5, same week, random, full, active_reflective",0.998,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=random;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, random, full, active_reflective",0.998,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=random;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, random, full, sensing_intuitive",1.000,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=random;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, random, full, sensing_intuitive",0.999,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=random;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, random, full, sequential_global",0.998,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=random;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, random, full, sequential_global",0.998,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=random;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, temporal, full, active_reflective",0.991,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=temporal;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, temporal, full, active_reflective",0.992,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=temporal;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, temporal, full, sensing_intuitive",0.999,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=temporal;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, temporal, full, sensing_intuitive",0.998,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=temporal;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, temporal, full, sequential_global",0.998,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=temporal;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, temporal, full, sequential_global",0.998,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=temporal;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, random, strict, active_reflective",0.684,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=random;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, random, strict, active_reflective",0.688,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=random;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, random, strict, sensing_intuitive",0.746,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=random;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, random, strict, sensing_intuitive",0.578,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=random;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, random, strict, sequential_global",0.643,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=random;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, random, strict, sequential_global",0.620,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=random;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, temporal, strict, active_reflective",0.568,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=temporal;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, temporal, strict, active_reflective",0.563,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=contemp;split=temporal;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, temporal, strict, sensing_intuitive",0.746,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=temporal;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, temporal, strict, sensing_intuitive",0.529,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=contemp;split=temporal;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, same week, temporal, strict, sequential_global",0.552,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=temporal;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, same week, temporal, strict, sequential_global",0.520,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=contemp;split=temporal;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, full, active_reflective",0.682,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=random;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, full, active_reflective",0.685,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=random;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, full, sensing_intuitive",0.683,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=random;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, full, sensing_intuitive",0.502,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=random;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, full, sequential_global",0.661,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=random;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, full, sequential_global",0.643,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=random;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, full, active_reflective",0.650,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=temporal;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, full, active_reflective",0.643,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=temporal;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, full, sensing_intuitive",0.682,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=temporal;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, full, sensing_intuitive",0.463,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=temporal;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, full, sequential_global",0.601,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=temporal;features=full;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, full, sequential_global",0.570,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=temporal;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, strict, active_reflective",0.642,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=random;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, strict, active_reflective",0.645,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=random;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, strict, sensing_intuitive",0.669,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=random;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, strict, sensing_intuitive",0.478,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=random;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, strict, sequential_global",0.635,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=random;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, strict, sequential_global",0.612,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=random;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, strict, active_reflective",0.523,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=temporal;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, strict, active_reflective",0.520,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=temporal;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, strict, sensing_intuitive",0.664,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=temporal;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, strict, sensing_intuitive",0.434,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=temporal;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, strict, sequential_global",0.551,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=temporal;features=strict;method=xgboost;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, strict, sequential_global",0.516,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=temporal;features=strict;method=xgboost;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, persistence, active_reflective",0.609,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=random;features=full;method=persistence;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, persistence, active_reflective",0.612,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=random;features=full;method=persistence;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, persistence, sensing_intuitive",0.557,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=random;features=full;method=persistence;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, persistence, sensing_intuitive",0.430,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=random;features=full;method=persistence;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, random, persistence, sequential_global",0.575,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=random;features=full;method=persistence;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, random, persistence, sequential_global",0.564,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=random;features=full;method=persistence;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, persistence, active_reflective",0.604,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=temporal;features=full;method=persistence;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, persistence, active_reflective",0.596,revision1/B_design_ladder_summary.csv,target=active_reflective;target_type=next;split=temporal;features=full;method=persistence;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, persistence, sensing_intuitive",0.571,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=temporal;features=full;method=persistence;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, persistence, sensing_intuitive",0.431,revision1/B_design_ladder_summary.csv,target=sensing_intuitive;target_type=next;split=temporal;features=full;method=persistence;eval_rows=all_test,macro_f1_mean,1,value
+"Table 5, next week, temporal, persistence, sequential_global",0.562,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=temporal;features=full;method=persistence;eval_rows=all_test,accuracy_mean,1,value
+"Table 5, next week, temporal, persistence, sequential_global",0.531,revision1/B_design_ladder_summary.csv,target=sequential_global;target_type=next;split=temporal;features=full;method=persistence;eval_rows=all_test,macro_f1_mean,1,value
+"Table 6, week 8, base",0.743,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,test_auc,1,value
+"Table 6, week 8, base",0.1916,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,test_brier,1,value
+"Table 6, week 8, base",0.148,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,mcfadden_r2_test,1,value
+"Table 6, week 8, base_idx",0.743,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,test_auc,1,value
+"Table 6, week 8, base_idx",0.1938,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,test_brier,1,value
+"Table 6, week 8, base_idx",0.141,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,mcfadden_r2_test,1,value
+"Table 6, week 8, base_idx",0.0000,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx;reference=base,delta_auc,1,value
+"Table 6, week 8, base_idx",-0.0026,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx;reference=base,boot_ci_low,1,value
+"Table 6, week 8, base_idx",+0.0025,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx;reference=base,boot_ci_high,1,value
+"Table 6, week 8, base_clicktraj",0.757,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,test_auc,1,value
+"Table 6, week 8, base_clicktraj",0.1877,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,test_brier,1,value
+"Table 6, week 8, base_clicktraj",0.163,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,mcfadden_r2_test,1,value
+"Table 6, week 8, base_clicktraj",+0.0147,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj;reference=base,delta_auc,1,value
+"Table 6, week 8, base_clicktraj",+0.0113,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj;reference=base,boot_ci_low,1,value
+"Table 6, week 8, base_clicktraj",+0.0184,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj;reference=base,boot_ci_high,1,value
+"Table 6, week 8, base_clicktraj_idx",0.757,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx,test_auc,1,value
+"Table 6, week 8, base_clicktraj_idx",0.1898,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx,test_brier,1,value
+"Table 6, week 8, base_clicktraj_idx",0.156,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx,mcfadden_r2_test,1,value
+"Table 6, week 8, base_clicktraj_idx",-0.0002,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx;reference=base_clicktraj,delta_auc,1,value
+"Table 6, week 8, base_clicktraj_idx",-0.0023,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx;reference=base_clicktraj,boot_ci_low,1,value
+"Table 6, week 8, base_clicktraj_idx",+0.0019,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx;reference=base_clicktraj,boot_ci_high,1,value
+"Table 6, week 16, base",0.797,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,test_auc,1,value
+"Table 6, week 16, base",0.1699,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,test_brier,1,value
+"Table 6, week 16, base",0.207,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,mcfadden_r2_test,1,value
+"Table 6, week 16, base_idx",0.798,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,test_auc,1,value
+"Table 6, week 16, base_idx",0.1701,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,test_brier,1,value
+"Table 6, week 16, base_idx",0.207,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,mcfadden_r2_test,1,value
+"Table 6, week 16, base_idx",+0.0014,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx;reference=base,delta_auc,1,value
+"Table 6, week 16, base_idx",+0.0000,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx;reference=base,boot_ci_low,1,value
+"Table 6, week 16, base_idx",+0.0028,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx;reference=base,boot_ci_high,1,value
+"Table 6, week 16, base_clicktraj",0.821,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,test_auc,1,value
+"Table 6, week 16, base_clicktraj",0.1597,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,test_brier,1,value
+"Table 6, week 16, base_clicktraj",0.248,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,mcfadden_r2_test,1,value
+"Table 6, week 16, base_clicktraj",+0.0239,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj;reference=base,delta_auc,1,value
+"Table 6, week 16, base_clicktraj",+0.0202,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj;reference=base,boot_ci_low,1,value
+"Table 6, week 16, base_clicktraj",+0.0275,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj;reference=base,boot_ci_high,1,value
+"Table 6, week 16, base_clicktraj_idx",0.821,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx,test_auc,1,value
+"Table 6, week 16, base_clicktraj_idx",0.1612,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx,test_brier,1,value
+"Table 6, week 16, base_clicktraj_idx",0.243,revision1/D_decision_point_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx,mcfadden_r2_test,1,value
+"Table 6, week 16, base_clicktraj_idx",+0.0000,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx;reference=base_clicktraj,delta_auc,1,value
+"Table 6, week 16, base_clicktraj_idx",-0.0014,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx;reference=base_clicktraj,boot_ci_low,1,value
+"Table 6, week 16, base_clicktraj_idx",+0.0015,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj_idx;reference=base_clicktraj,boot_ci_high,1,value
+"Section 3.5, cohort",32593,revision1/details/r14_cohort_flow.csv,step^=0,student_presentations,1,value
+"Section 3.5, cohort",28159,revision1/details/r14_cohort_flow.csv,step^=1,student_presentations,1,value
+"Section 3.5, cohort",19721,revision1/details/r14_cohort_flow.csv,step^=2,student_presentations,1,value
+"Section 3.5, cohort",19384,revision1/details/r14_cohort_flow.csv,step^=3,student_presentations,1,value
+"Section 3.5, cohort",19239,revision1/details/r14_cohort_flow.csv,step^=4,distinct_students,1,value
+"Section 3.5, cohort",643798,revision1/details/r14_cohort_flow.csv,step^=4,instances,1,value
+"Section 3.5, risk set",143820,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=xgboost,n_train,1,value
+"Section 3.5, risk set",76087,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=xgboost,n_train,1,value
+"Section 3.5, risk set",166630,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=xgboost,n_train,1,value
+"Section 3.5, undefined current week",0.049,revision1/canonical/persistence_subset.csv,target=active_reflective;subset=persistence_defined;method=xgboost|persistence,macro_f1,1,range
+"Section 3.5, undefined current week",0.033,revision1/canonical/persistence_subset.csv,target=sensing_intuitive;subset=persistence_defined;method=xgboost|persistence,macro_f1,1,range
+"Section 3.5, undefined current week",0.042,revision1/canonical/persistence_subset.csv,target=sequential_global;subset=persistence_defined;method=xgboost|persistence,macro_f1,1,range
+"Section 3.5, undefined current week",0.068,revision1/canonical/tests_primary.csv,target=active_reflective,pooled_diff,1,value
+"Section 3.5, undefined current week",0.045,revision1/canonical/tests_primary.csv,target=sensing_intuitive,pooled_diff,1,value
+"Section 3.5, undefined current week",0.076,revision1/canonical/tests_primary.csv,target=sequential_global,pooled_diff,1,value
+"Section 3.5, undefined current week",0.25,revision1/canonical/persistence_subset.csv,target=active_reflective;subset=persistence_defined;method=persistence,macro_f1_complement,1,value
+"Section 3.5, undefined current week",0.27,revision1/canonical/persistence_subset.csv,target=sensing_intuitive;subset=persistence_defined;method=persistence,macro_f1_complement,1,value
+"Section 3.5, undefined current week",0.18,revision1/canonical/persistence_subset.csv,target=sequential_global;subset=persistence_defined;method=persistence,macro_f1_complement,1,value
+"Section 3.5, undefined current week",0.55,revision1/canonical/persistence_subset.csv,target=active_reflective;subset=persistence_defined;method=xgboost,macro_f1_complement,1,value
+"Section 3.5, undefined current week",0.46,revision1/canonical/persistence_subset.csv,target=sensing_intuitive;subset=persistence_defined;method=xgboost,macro_f1_complement,1,value
+"Section 3.5, undefined current week",0.49,revision1/canonical/persistence_subset.csv,target=sequential_global;subset=persistence_defined;method=xgboost,macro_f1_complement,1,value
+"Section 5, ICC",0.44,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=all;series=raw,icc_anova,1,value
+"Section 5, ICC",0.37,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=all;series=raw,icc_anova,1,value
+"Section 5, ICC",0.085,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=all;series=raw,icc_anova,1,value
+"Section 5, adjacent-week correlation",0.61,reliability.csv,index=active_reflective;scope=all_modules,lag1_pearson_r,1,value
+"Section 5, adjacent-week correlation",0.52,reliability.csv,index=sequential_global;scope=all_modules,lag1_pearson_r,1,value
+"Section 5, adjacent-week correlation",0.20,reliability.csv,index=sensing_intuitive;scope=canonical,lag1_pearson_r,1,value
+Figure 1,281561,revision1/canonical/fig1_summary.json,,n_pairs,1,value
+Figure 1,19384,revision1/canonical/fig1_summary.json,,n_student_presentations_modelling,1,value
+Figure 1,61.2,revision1/canonical/fig1_summary.json,,share_stay,100,value
+"Section 6, accuracy",0.629,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=majority,accuracy_mean,1,value
+"Section 6, accuracy",0.606,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=persistence,accuracy_mean,1,value
+"Section 6, accuracy",0.623,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=lstm,accuracy_mean,1,value
+"Section 6, accuracy",0.611,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=transformer,accuracy_mean,1,value
+"Section 6, accuracy",0.333,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=majority,balanced_acc_mean,1,value
+"Section 6, primary test",+0.049,revision1/canonical/tests_primary.csv,target=active_reflective,block_weighted_mean_diff,1,value
+"Section 6, primary test",10,revision1/canonical/tests_primary.csv,target=active_reflective,n_blocks_a_better,1,value
+"Section 6, primary test",11,revision1/canonical/tests_primary.csv,target=active_reflective,n_blocks,1,value
+"Section 6, primary test",0.002,revision1/canonical/tests_primary.csv,target=active_reflective,wilcoxon_p,1,value
+"Section 6, primary test",0.006,revision1/canonical/tests_primary.csv,target=active_reflective,wilcoxon_p_holm_primary3,1,value
+"Section 6, primary test",+0.068,revision1/canonical/tests_primary.csv,target=active_reflective,pooled_diff,1,value
+"Section 6, primary test",0.065,revision1/canonical/tests_primary.csv,target=active_reflective,boot_ci_low,1,value
+"Section 6, primary test",0.071,revision1/canonical/tests_primary.csv,target=active_reflective,boot_ci_high,1,value
+"Section 6, primary test",+0.061,revision1/canonical/tests_primary.csv,target=sensing_intuitive,block_weighted_mean_diff,1,value
+"Section 6, primary test",6,revision1/canonical/tests_primary.csv,target=sensing_intuitive,n_blocks_a_better,1,value
+"Section 6, primary test",6,revision1/canonical/tests_primary.csv,target=sensing_intuitive,n_blocks,1,value
+"Section 6, primary test",0.031,revision1/canonical/tests_primary.csv,target=sensing_intuitive,wilcoxon_p,1,value
+"Section 6, primary test",0.031,revision1/canonical/tests_primary.csv,target=sensing_intuitive,wilcoxon_p_holm_primary3,1,value
+"Section 6, primary test",+0.045,revision1/canonical/tests_primary.csv,target=sensing_intuitive,pooled_diff,1,value
+"Section 6, primary test",0.041,revision1/canonical/tests_primary.csv,target=sensing_intuitive,boot_ci_low,1,value
+"Section 6, primary test",0.050,revision1/canonical/tests_primary.csv,target=sensing_intuitive,boot_ci_high,1,value
+"Section 6, primary test",+0.047,revision1/canonical/tests_primary.csv,target=sequential_global,block_weighted_mean_diff,1,value
+"Section 6, primary test",9,revision1/canonical/tests_primary.csv,target=sequential_global,n_blocks_a_better,1,value
+"Section 6, primary test",11,revision1/canonical/tests_primary.csv,target=sequential_global,n_blocks,1,value
+"Section 6, primary test",0.007,revision1/canonical/tests_primary.csv,target=sequential_global,wilcoxon_p,1,value
+"Section 6, primary test",0.014,revision1/canonical/tests_primary.csv,target=sequential_global,wilcoxon_p_holm_primary3,1,value
+"Section 6, primary test",+0.076,revision1/canonical/tests_primary.csv,target=sequential_global,pooled_diff,1,value
+"Section 6, primary test",0.073,revision1/canonical/tests_primary.csv,target=sequential_global,boot_ci_low,1,value
+"Section 6, primary test",0.079,revision1/canonical/tests_primary.csv,target=sequential_global,boot_ci_high,1,value
+"Section 6, LSTM against XGBoost",-0.008,revision1/canonical/tests_seq_vs_nonseq.csv,target=active_reflective,block_weighted_mean_diff,1,value
+"Section 6, LSTM against XGBoost",3,revision1/canonical/tests_seq_vs_nonseq.csv,target=active_reflective,n_blocks_a_better,1,value
+"Section 6, LSTM against XGBoost",11,revision1/canonical/tests_seq_vs_nonseq.csv,target=active_reflective,n_blocks,1,value
+"Section 6, LSTM against XGBoost",0.12,revision1/canonical/tests_seq_vs_nonseq.csv,target=active_reflective,wilcoxon_p,1,value
+"Section 6, LSTM against XGBoost",+0.029,revision1/canonical/tests_seq_vs_nonseq.csv,target=sensing_intuitive,block_weighted_mean_diff,1,value
+"Section 6, LSTM against XGBoost",5,revision1/canonical/tests_seq_vs_nonseq.csv,target=sensing_intuitive,n_blocks_a_better,1,value
+"Section 6, LSTM against XGBoost",6,revision1/canonical/tests_seq_vs_nonseq.csv,target=sensing_intuitive,n_blocks,1,value
+"Section 6, LSTM against XGBoost",0.063,revision1/canonical/tests_seq_vs_nonseq.csv,target=sensing_intuitive,wilcoxon_p,1,value
+"Section 6, LSTM against XGBoost",-0.002,revision1/canonical/tests_seq_vs_nonseq.csv,target=sequential_global,block_weighted_mean_diff,1,value
+"Section 6, LSTM against XGBoost",6,revision1/canonical/tests_seq_vs_nonseq.csv,target=sequential_global,n_blocks_a_better,1,value
+"Section 6, LSTM against XGBoost",11,revision1/canonical/tests_seq_vs_nonseq.csv,target=sequential_global,n_blocks,1,value
+"Section 6, LSTM against XGBoost",0.64,revision1/canonical/tests_seq_vs_nonseq.csv,target=sequential_global,wilcoxon_p,1,value
+"Section 6, LSTM against XGBoost",-0.015,revision1/canonical/tests_seq_vs_nonseq.csv,target=active_reflective,pooled_diff,1,value
+"Section 6, LSTM against XGBoost",+0.035,revision1/canonical/tests_seq_vs_nonseq.csv,target=sensing_intuitive,pooled_diff,1,value
+"Section 6, LSTM against XGBoost",-0.006,revision1/canonical/tests_seq_vs_nonseq.csv,target=sequential_global,pooled_diff,1,value
+"Section 6.1, baselines",0.465,revision1/C_baselines_summary.csv,target=active_reflective;method=calendar_only,macro_f1_mean,1,value
+"Section 6.1, baselines",0.568,revision1/C_baselines_summary.csv,target=active_reflective;method=persistence,macro_f1_mean,1,value
+"Section 6.1, baselines",0.361,revision1/C_baselines_summary.csv,target=sensing_intuitive;method=calendar_only,macro_f1_mean,1,value
+"Section 6.1, baselines",0.421,revision1/C_baselines_summary.csv,target=sensing_intuitive;method=persistence,macro_f1_mean,1,value
+"Section 6.1, baselines",0.498,revision1/C_baselines_summary.csv,target=sequential_global;method=calendar_only,macro_f1_mean,1,value
+"Section 6.1, baselines",0.486,revision1/C_baselines_summary.csv,target=sequential_global;method=persistence,macro_f1_mean,1,value
+"Section 6.1, baselines",0.607,revision1/C_baselines_summary.csv,target=active_reflective;method=history_only,macro_f1_mean,1,value
+"Section 6.1, baselines",0.539,revision1/C_baselines_summary.csv,target=sequential_global;method=history_only,macro_f1_mean,1,value
+"Section 6.1, baselines",0.384,revision1/C_baselines_summary.csv,target=sensing_intuitive;method=history_only,macro_f1_mean,1,value
+"Section 6, clustering range",0.418,revision1/canonical/table4_main.csv,mode=full;method=kmeans_svm|fcm_svm|spectral_svm|dpc_svm;target=active_reflective|sensing_intuitive|sequential_global,macro_f1_mean,1,min
+"Section 6, clustering range",0.545,revision1/canonical/table4_main.csv,mode=full;method=kmeans_svm|fcm_svm|spectral_svm|dpc_svm;target=active_reflective|sensing_intuitive|sequential_global,macro_f1_mean,1,max
+"Section 6, cost",24,revision1/canonical/cluster_cost/cluster_cost_timing.csv,method=spectral;n=10000,seconds,1,value
+"Section 6, cost",383,revision1/canonical/cluster_cost/cluster_cost_timing.csv,method=spectral;n=20000,seconds,1,value
+"Section 6, cost",2693,revision1/canonical/cluster_cost/cluster_cost_timing.csv,method=spectral;n=40000,seconds,1,value
+"Section 6.2, partial ablation",0.578,revision1/canonical/ablation_table.csv,target=active_reflective;method=xgboost;mode=family,macro_f1_mean,1,value
+"Section 6.2, partial ablation",0.636,revision1/canonical/ablation_table.csv,target=active_reflective;method=xgboost;mode=full,macro_f1_mean,1,value
+"Section 6.2, partial ablation",0.612,revision1/canonical/ablation_table.csv,target=active_reflective;method=lstm;mode=family,macro_f1_mean,1,value
+"Section 6.2, partial ablation",0.621,revision1/canonical/ablation_table.csv,target=active_reflective;method=lstm;mode=full,macro_f1_mean,1,value
+"Section 6.2, strict ablation",0.516,revision1/canonical/ablation_table.csv,target=active_reflective;mode=family_strict;method=xgboost,macro_f1_mean,1,value
+"Section 6.2, strict ablation",0.482,revision1/canonical/ablation_table.csv,target=sensing_intuitive;mode=family_strict;method=lstm,macro_f1_mean,1,value
+"Section 6.2, strict ablation",+0.060,revision1/canonical/ablation_table.csv,target=sensing_intuitive;mode=family_strict;method=lstm,diff_vs_persistence,1,value
+"Section 6.2, strict ablation",0.055,revision1/canonical/ablation_table.csv,target=sensing_intuitive;mode=family_strict;method=lstm,ci_low,1,value
+"Section 6.2, strict ablation",0.066,revision1/canonical/ablation_table.csv,target=sensing_intuitive;mode=family_strict;method=lstm,ci_high,1,value
+"Section 6.2, strict ablation",0.507,revision1/canonical/ablation_table.csv,target=sequential_global;mode=family_strict;method=lstm,macro_f1_mean,1,value
+"Section 6.2, strict ablation",+0.022,revision1/canonical/ablation_table.csv,target=sequential_global;mode=family_strict;method=lstm,diff_vs_persistence,1,value
+"Section 6.2, strict ablation",0.018,revision1/canonical/ablation_table.csv,target=sequential_global;mode=family_strict;method=lstm,ci_low,1,value
+"Section 6.2, strict ablation",0.026,revision1/canonical/ablation_table.csv,target=sequential_global;mode=family_strict;method=lstm,ci_high,1,value
+"Section 6.4, degenerate label",98.9,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=majority,accuracy_mean,100,value
+"Section 6.4, degenerate label",0.331,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=majority,macro_f1_mean,1,value
+"Section 6.4, degenerate label",0.000,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=majority,kappa_mean,1,value
+"Section 6.4, degenerate label",98.9,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=xgboost,accuracy_mean,100,value
+"Section 6.4, degenerate label",0.350,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=xgboost,macro_f1_mean,1,value
+"Section 6.4, degenerate label",0.050,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=xgboost,kappa_mean,1,value
+"Section 6.4, degenerate label",89.0,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=lstm,accuracy_mean,100,value
+"Section 6.4, degenerate label",0.523,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=lstm,balanced_acc_mean,1,value
+"Section 6.4, degenerate label",294,revision1/canonical/per_class_pooled.csv,target=visual_verbal;method=xgboost;cls=1,support,1,value
+"Section 6.4, degenerate label",3.0,revision1/canonical/per_class_pooled.csv,target=visual_verbal;method=xgboost;cls=2,recall,100,value
+"Section 6.4, degenerate label",1651,revision1/canonical/per_class_pooled.csv,target=visual_verbal;method=xgboost;cls=2,support,1,value
+"Section 7, SHAP shares",21.1,revision1/canonical/shap/shap_groups_active_reflective.csv,group=dimension_activity_types,share_allclass,100,value
+"Section 7, SHAP shares",20.5,revision1/canonical/shap/shap_groups_active_reflective.csv,group=assessment_timing,share_allclass,100,value
+"Section 7, SHAP shares",25.9,revision1/canonical/shap/shap_groups_sensing_intuitive.csv,group=assessment_timing,share_allclass,100,value
+"Section 7, SHAP shares",28.9,revision1/canonical/shap/shap_groups_sequential_global.csv,group=assessment_timing,share_allclass,100,value
+"Section 7, SHAP shares",35.1,revision1/canonical/shap/shap_groups_sensing_intuitive.csv,group=assessment_timing|course_position,share_allclass,100,sum
+"Section 7, SHAP shares",33.6,revision1/canonical/shap/shap_groups_sequential_global.csv,group=assessment_timing|course_position,share_allclass,100,sum
+"Section 7, SHAP shares",27.1,revision1/canonical/shap/shap_groups_active_reflective.csv,group=assessment_timing|course_position,share_excl_rare_type_artefacts,100,sum
+"Section 7, SHAP shares",35.2,revision1/canonical/shap/shap_groups_sensing_intuitive.csv,group=assessment_timing|course_position,share_excl_rare_type_artefacts,100,sum
+"Section 7, SHAP shares",35.1,revision1/canonical/shap/shap_groups_sequential_global.csv,group=assessment_timing|course_position,share_excl_rare_type_artefacts,100,sum
+"Section 7.1, absolute fit",0.018,revision1/D_rq4_fit.csv,indicator=(none);model=FE_only,mcfadden_r2,1,value
+"Section 7.1, absolute fit",0.59,revision1/D_rq4_fit.csv,indicator=(none);model=FE_only,auc_insample,1,value
+"Section 7.1, absolute fit",0.461,revision1/D_rq4_fit.csv,indicator=(none);model=V_volume_only,mcfadden_r2,1,value
+"Section 7.1, absolute fit",0.899,revision1/D_rq4_fit.csv,indicator=(none);model=V_volume_only,auc_insample,1,value
+"Section 7.1, absolute fit",0.001,revision1/D_rq4_fit.csv,model=M1_indicator_only,delta_mcfadden_vs_fe_only,1,min
+"Section 7.1, absolute fit",0.004,revision1/D_rq4_fit.csv,model=M1_indicator_only,delta_mcfadden_vs_fe_only,1,max
+"Section 7.1, absolute fit",0.006,revision1/D_rq4_fit.csv,model=M2_volume_controlled,delta_mcfadden_vs_volume_only,1,min
+"Section 7.1, absolute fit",0.017,revision1/D_rq4_fit.csv,model=M2_volume_controlled,delta_mcfadden_vs_volume_only,1,max
+"Section 7.1, absolute fit",0.003,revision1/D_rq4_fit.csv,model=M2_volume_controlled,delta_auc_vs_volume_only,1,max
+"Section 7.1, odds ratios",1.19,rq4_logistic_models.csv,model=M1_indicator_only;indicator=rule_active_reflective;term=rule_active_reflective,odds_ratio,1,value
+"Section 7.1, odds ratios",1.14,rq4_logistic_models.csv,model=M1_indicator_only;indicator=rule_active_reflective;term=rule_active_reflective,ci_low,1,value
+"Section 7.1, odds ratios",1.23,rq4_logistic_models.csv,model=M1_indicator_only;indicator=rule_active_reflective;term=rule_active_reflective,ci_high,1,value
+"Section 7.1, odds ratios",0.72,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=rule_active_reflective,odds_ratio,1,value
+"Section 7.1, odds ratios",0.68,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=rule_active_reflective,ci_low,1,value
+"Section 7.1, odds ratios",0.77,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=rule_active_reflective,ci_high,1,value
+"Section 8, label definitions",0.178,revision1/canonical/robust/table_mapping_robustness.csv,,icc,1,min
+"Section 8, label definitions",0.470,revision1/canonical/robust/table_mapping_robustness.csv,,icc,1,max
+"Section 8, label definitions",0.080,revision1/canonical/robust/table_mapping_robustness.csv,,best_minus_persistence,1,max
+"Section 8, unseen module",0.635,revision1/E_leave_module_out_summary.csv,target=active_reflective;held_out_module=BBB;method=xgboost_leave_module_out,macro_f1_mean,1,value
+"Section 8, unseen module",0.598,revision1/E_leave_module_out_summary.csv,target=active_reflective;held_out_module=BBB;method=xgboost_paper_in_module,macro_f1_mean,1,value
+"Section 8, unseen module",0.556,revision1/E_leave_module_out_summary.csv,target=sequential_global;held_out_module=BBB;method=xgboost_leave_module_out,macro_f1_mean,1,value
+"Section 8, unseen module",0.420,revision1/E_leave_module_out_summary.csv,target=sequential_global;held_out_module=BBB;method=xgboost_paper_in_module,macro_f1_mean,1,value
+"Section 8, label shuffles",0.28,revision1/canonical/robust/nulls.csv,method=persistence|xgboost,global,1,min
+"Section 8, label shuffles",0.33,revision1/canonical/robust/nulls.csv,method=persistence|xgboost,global,1,max
+"Section 8, label shuffles",0.046,revision1/canonical/robust/nulls.csv,method=xgboost,real_minus_within,1,min
+"Section 8, label shuffles",0.080,revision1/canonical/robust/nulls.csv,method=xgboost,real_minus_within,1,max
+"Section 10, prefix cohort",0.009,revision1/canonical/robust/prefix_check.csv,,prefix_minus_retrospective,1,maxabs
+"Section 10, prefix cohort",136031,revision1/canonical/robust/prefix_check.csv,index=active_reflective;method=xgboost,n_test__prefix,1,value
+"Section 10, prefix cohort",157748,revision1/canonical/robust/prefix_check.csv,index=sequential_global;method=xgboost,n_test__prefix,1,value
+"Section 10, prefix cohort",140613,revision1/canonical/robust/prefix_check.csv,index=active_reflective;method=xgboost,n_test_retrospective,1,value
+"Section 10, prefix cohort",163539,revision1/canonical/robust/prefix_check.csv,index=sequential_global;method=xgboost,n_test_retrospective,1,value
+Abstract,98.9,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=majority,accuracy_mean,100,value
+Abstract,53,reliability.csv,index=active_reflective|sensing_intuitive|sequential_global;scope=all_modules,share_variance_within_learner,100,min
+Abstract,60,reliability.csv,index=active_reflective|sensing_intuitive|sequential_global;scope=all_modules,share_variance_within_learner,100,max
+Abstract,78,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_students_with_any_change,100,min
+Abstract,95,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_students_with_any_change,100,max
+Section 12,53,reliability.csv,index=active_reflective|sensing_intuitive|sequential_global;scope=all_modules,share_variance_within_learner,100,min
+Section 12,60,reliability.csv,index=active_reflective|sensing_intuitive|sequential_global;scope=all_modules,share_variance_within_learner,100,max
+Section 12,78,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_students_with_any_change,100,min
+Section 12,95,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_students_with_any_change,100,max
+Abstract,0.99,revision1/B_design_ladder_summary.csv,target_type=contemp;split=temporal;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,min
+Abstract,0.46,revision1/B_design_ladder_summary.csv,target_type=next;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,min
+Abstract,0.68,revision1/B_design_ladder_summary.csv,target_type=next;features=full;method=xgboost;eval_rows=all_test,macro_f1_mean,1,max
+"Section 3.1, data",32593,feasibility_summary.json,,student_presentations,1,value
+"Section 3.1, data",28785,feasibility_summary.json,,unique_students,1,value
+"Section 3.1, data",10655280,build_weekly_log.json,,studentvle_rows,1,value
+"Section 3.1, data",39605099,build_weekly_log.json,,studentvle_clicks,1,value
+"Section 3.2, data",1212577,feasibility_summary.json,,student_weeks,1,value
+"Section 3.2, data",5.42,feasibility_summary.json,,share_clicks_precourse,100,value
+"Section 3.3, cut points",-0.792,revision1/details/r15_cut_points.csv,index=active_reflective,modelling_main_low,1,value
+"Section 3.3, cut points",0.607,revision1/details/r15_cut_points.csv,index=active_reflective,modelling_main_high,1,value
+"Section 3.3, cut points",-1.000,revision1/details/r15_cut_points.csv,index=sensing_intuitive,modelling_main_low,1,value
+"Section 3.3, cut points",-0.750,revision1/details/r15_cut_points.csv,index=sensing_intuitive,modelling_main_high,1,value
+"Section 3.3, cut points",-0.048,revision1/details/r15_cut_points.csv,index=sequential_global,modelling_main_low,1,value
+"Section 3.3, cut points",0.774,revision1/details/r15_cut_points.csv,index=sequential_global,modelling_main_high,1,value
+"Section 3.3, cut points",-0.717,revision1/details/r15_cut_points.csv,index=active_reflective,descriptive_label_design_low,1,value
+"Section 3.3, cut points",0.625,revision1/details/r15_cut_points.csv,index=active_reflective,descriptive_label_design_high,1,value
+"Section 3.3, cut points",-1.000,revision1/details/r15_cut_points.csv,index=sensing_intuitive,descriptive_label_design_low,1,value
+"Section 3.3, cut points",-0.556,revision1/details/r15_cut_points.csv,index=sensing_intuitive,descriptive_label_design_high,1,value
+"Section 3.3, cut points",0.000,revision1/details/r15_cut_points.csv,index=sequential_global,descriptive_label_design_low,1,value
+"Section 3.3, cut points",0.727,revision1/details/r15_cut_points.csv,index=sequential_global,descriptive_label_design_high,1,value
+"Section 3.3, class 0 share",58.1,instance_counts.csv,target=sensing_intuitive;split=train,share_class_0,100,value
+"Section 3.3, class 0 share",62.9,instance_counts.csv,target=sensing_intuitive;split=test,share_class_0,100,value
+"Section 3.5, cohort",1801,revision1/details/r14_summary.json,,all_oulad_students_in_more_than_one_year,1,value
+"Section 3.5, cohort",9689,revision1/details/r14_summary.json,,modelled_sp_by_year/2013,1,value
+"Section 3.5, cohort",9695,revision1/details/r14_summary.json,,modelled_sp_by_year/2014,1,value
+"Section 3.5, risk set",177430,revision1/canonical/table4_main.csv,target=active_reflective;mode=full;method=xgboost,n_test,1,value
+"Section 3.5, risk set",89206,revision1/canonical/table4_main.csv,target=sensing_intuitive;mode=full;method=xgboost,n_test,1,value
+"Section 3.5, risk set",203966,revision1/canonical/table4_main.csv,target=sequential_global;mode=full;method=xgboost,n_test,1,value
+"Section 3.5, withdrawals",2291,revision1/details/r14_summary.json,,withdrawals/sp_withdrawn_in_model_cohort,1,value
+"Section 3.5, withdrawals",11.8,revision1/details/r14_summary.json,,withdrawals/share_sp_withdrawn,100,value
+"Section 3.5, withdrawals",143,revision1/details/r14_summary.json,,withdrawals/labelled_ar_test_instances_after_unregistration,1,value
+"Section 3.5, withdrawals",18419,revision1/details/r14_summary.json,,withdrawals/test_instances_t_plus_1_after_unregistration,1,value
+"Section 3.5, undefined current week",21.9,revision1/details/r14_coverage_by_method.csv,index=active_reflective;protocol^=main,persistence_share_fallback_to_train_majority,100,value
+"Section 3.5, undefined current week",28.0,revision1/details/r14_coverage_by_method.csv,index=sensing_intuitive;protocol^=main,persistence_share_fallback_to_train_majority,100,value
+"Section 3.5, undefined current week",17.7,revision1/details/r14_coverage_by_method.csv,index=sequential_global;protocol^=main,persistence_share_fallback_to_train_majority,100,value
+"Section 3.5, undefined current week",78,revision1/canonical/persistence_subset.csv,target=active_reflective;subset=persistence_defined;method=persistence,share_of_test,100,value
+"Section 3.5, undefined current week",72,revision1/canonical/persistence_subset.csv,target=sensing_intuitive;subset=persistence_defined;method=persistence,share_of_test,100,value
+"Section 3.5, undefined current week",82,revision1/canonical/persistence_subset.csv,target=sequential_global;subset=persistence_defined;method=persistence,share_of_test,100,value
+"Section 3.5, banked submissions",1909,feasibility_summary.json,,assessment/banked_submissions,1,value
+"Section 4, understanding dimension",161,fslsm_dimension_coverage.csv,dimension=understanding,clicks,1,value
+"Section 4, understanding dimension",37.5,feasibility_summary.json,,clicks_in_course,1e-06,value
+"Section 4, understanding dimension",0.00043,fslsm_dimension_coverage.csv,dimension=understanding,share_clicks,100,value
+"Section 4, understanding dimension",2,fslsm_dimension_coverage.csv,dimension=understanding,n_modules,1,value
+"Section 4, visual_verbal",98.9,revision1/canonical/table4_main.csv,target=visual_verbal;mode=full;method=majority,accuracy_mean,100,value
+"Section 4, sparsity",52.21,feasibility_summary.json,,share_student_weeks_zero_clicks,100,value
+"Section 4, sparsity",1212577,feasibility_summary.json,,student_weeks,1,value
+"Section 4, sparsity",12.56,feasibility_summary.json,,share_student_presentations_never_active,100,value
+"Section 4, sparsity",18,feasibility_summary.json,,active_weeks_per_student/50%,1,value
+"Section 4, sparsity",68.9,feasibility_summary.json,,share_with_ge8_active_weeks,100,value
+"Section 5, variance",53,reliability.csv,index=active_reflective|sensing_intuitive|sequential_global;scope=all_modules,share_variance_within_learner,100,min
+"Section 5, variance",60,reliability.csv,index=active_reflective|sensing_intuitive|sequential_global;scope=all_modules,share_variance_within_learner,100,max
+"Section 5, class change",39,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_pairs_class_changed,100,min
+"Section 5, class change",43,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_pairs_class_changed,100,max
+"Section 5, class change",78,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_students_with_any_change,100,min
+"Section 5, class change",95,label_change_rates.csv,index=active_reflective|sensing_intuitive|sequential_global,share_students_with_any_change,100,max
+Figure 1,14098,revision1/canonical/fig1_summary.json,,pool_size,1,value
+"Section 5, ICC",0.47,reliability.csv,index=active_reflective;scope=all_modules,icc,1,value
+"Section 5, ICC",0.40,reliability.csv,index=sequential_global;scope=all_modules,icc,1,value
+"Section 5, ICC",0.45,reliability.csv,index=sensing_intuitive;scope=all_modules,icc,1,value
+"Section 5, ICC",86.2,reliability.csv,index=sensing_intuitive;scope=canonical,share_variance_within_learner,100,value
+"Section 5, ICC",0.14,reliability.csv,index=sensing_intuitive;scope=canonical,icc,1,value
+"Section 5, schedule adjustment",29,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=all;series=adjusted_mpw_fe,fe_r2_of_index_full_scope,100,value
+"Section 5, schedule adjustment",33,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=all;series=adjusted_mpw_fe,fe_r2_of_index_full_scope,100,value
+"Section 5, schedule adjustment",13,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=all;series=adjusted_mpw_fe,fe_r2_of_index_full_scope,100,value
+"Section 5, schedule adjustment",0.53,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=all;series=raw,share_within,1,value
+"Section 5, schedule adjustment",0.64,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=all;series=adjusted_mpw_fe,share_within,1,value
+"Section 5, schedule adjustment",0.60,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=all;series=raw,share_within,1,value
+"Section 5, schedule adjustment",0.78,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=all;series=adjusted_mpw_fe,share_within,1,value
+"Section 5, schedule adjustment",0.86,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=all;series=raw,share_within,1,value
+"Section 5, schedule adjustment",0.87,revision1/A_stability_adjusted.csv,index=sensing_intuitive;scope=canonical;support_stratum=all;series=adjusted_mpw_fe,share_within,1,value
+"Section 5, schedule adjustment",44,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=all,change_rate_adjusted_residual_tertiles,100,value
+"Section 5, schedule adjustment",52,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=all,change_rate_adjusted_residual_tertiles,100,value
+"Section 5, schedule adjustment",51,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=all,change_rate_adjusted_residual_tertiles,100,value
+"Section 5, schedule adjustment",15,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=all,schedule_ref_modal_class_change,100,value
+"Section 5, schedule adjustment",13,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=all,schedule_ref_modal_class_change,100,value
+"Section 5, schedule adjustment",20,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=all,schedule_ref_modal_class_change,100,value
+"Section 5, weeks with many clicks",0.31,revision1/A_stability_adjusted.csv,index=active_reflective;scope=all_modules;support_stratum=50+;series=raw,share_within,1,value
+"Section 5, weeks with many clicks",0.35,revision1/A_stability_adjusted.csv,index=sequential_global;scope=all_modules;support_stratum=50+;series=raw,share_within,1,value
+"Section 5, weeks with many clicks",27,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=50+,change_rate_raw,100,value
+"Section 5, weeks with many clicks",20,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=50+,change_rate_raw,100,value
+"Section 5, weeks with many clicks",45,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=1-4,change_rate_raw,100,value
+"Section 5, weeks with many clicks",58,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=1-4,change_rate_raw,100,value
+"Table 3, caption",15.0,revision1/A_change_rates.csv,index=active_reflective;scope=all_modules;pair_support_stratum=all,schedule_ref_modal_class_change,100,value
+"Table 3, caption",20.2,revision1/A_change_rates.csv,index=sensing_intuitive;scope=canonical;pair_support_stratum=all,schedule_ref_modal_class_change,100,value
+"Table 3, caption",12.7,revision1/A_change_rates.csv,index=sequential_global;scope=all_modules;pair_support_stratum=all,schedule_ref_modal_class_change,100,value
+"Section 6, clustering",-0.003,revision1/canonical/tests_vs_persistence.csv,target=sensing_intuitive;model_a=kmeans_svm,pooled_diff,1,value
+"Section 6, clustering",-0.007,revision1/canonical/tests_vs_persistence.csv,target=sensing_intuitive;model_a=kmeans_svm,boot_ci_low,1,value
+"Section 6, clustering",+0.002,revision1/canonical/tests_vs_persistence.csv,target=sensing_intuitive;model_a=kmeans_svm,boot_ci_high,1,value
+"Section 6, Holm adjustment",0.38,revision1/canonical/tests_vs_persistence.csv,target=active_reflective;model_a=lstm,wilcoxon_p_holm_all,1,value
+"Section 6, Holm adjustment",0.063,revision1/canonical/tests_vs_persistence.csv,target=active_reflective;model_a=xgboost,wilcoxon_p_holm_all,1,value
+"Section 6.2, strict ablation",0.068,revision1/canonical/tests_primary.csv,target=active_reflective,pooled_diff,1,value
+"Section 6.3, data",281561,revision1/B_design_ladder_log.json,,active_reflective/n_rows_common,1,value
+"Section 6.3, data",134347,revision1/B_design_ladder_log.json,,sensing_intuitive/n_rows_common,1,value
+"Section 6.3, data",342692,revision1/B_design_ladder_log.json,,sequential_global/n_rows_common,1,value
+"Section 6.4, module rule",5442,revision1/details/r15_sensing_10pct_rule.csv,code_module=AAA,denominator_train_split_labelled,1,value
+"Section 6.4, module rule",58.6,revision1/details/r15_sensing_10pct_rule.csv,code_module=DDD,share_class0_pole_B_side,100,value
+"Section 6.4, module rule",24.4,revision1/details/r15_sensing_10pct_rule.csv,code_module=DDD,share_class2_pole_A_side,100,value
+"Section 6.4, module rule",58.1,revision1/details/r15_sensing_10pct_rule.csv,code_module=FFF,share_class0_pole_B_side,100,value
+"Section 6.4, module rule",29.2,revision1/details/r15_sensing_10pct_rule.csv,code_module=FFF,share_class2_pole_A_side,100,value
+"Section 6.4, module rule",57.0,revision1/details/r15_sensing_10pct_rule.csv,code_module=GGG,share_class0_pole_B_side,100,value
+"Section 6.4, module rule",35.6,revision1/details/r15_sensing_10pct_rule.csv,code_module=GGG,share_class2_pole_A_side,100,value
+"Section 6.4, module rule",100,revision1/details/r15_sensing_10pct_rule.csv,code_module=AAA,share_class0_pole_B_side,100,value
+"Section 6.4, module rule",0,revision1/details/r15_sensing_10pct_rule.csv,code_module=AAA,share_class2_pole_A_side,100,value
+"Section 6.4, module rule",83.3,revision1/details/r15_sensing_10pct_rule.csv,code_module=EEE,share_class0_pole_B_side,100,value
+"Section 6.4, module rule",8.1,revision1/details/r15_sensing_10pct_rule.csv,code_module=EEE,share_class2_pole_A_side,100,value
+"Section 6.4, module rule",9.1,revision1/details/r15_sensing_10pct_rule.csv,code_module=BBB,share_class0_pole_B_side,100,value
+"Section 6.4, module rule",89.9,revision1/details/r15_sensing_10pct_rule.csv,code_module=BBB,share_class2_pole_A_side,100,value
+"Section 6.5, label shift",74.6,label_shift_by_module.csv,target=active_reflective;code_module=BBB,share_2013_c2,100,value
+"Section 6.5, label shift",29.9,label_shift_by_module.csv,target=active_reflective;code_module=BBB,share_2014_c2,100,value
+"Section 6.5, label shift",0.447,label_shift_by_module.csv,target=active_reflective;code_module=BBB,total_variation_distance,1,value
+"Section 6.5, label shift",0.493,revision1/canonical/block_scores_seed_avg.csv,target=active_reflective;block^=BBB,persistence,1,mean
+"Section 6.5, label shift",0.493,revision1/canonical/block_scores_seed_avg.csv,target=active_reflective;block^=BBB,lstm,1,mean
+"Section 6.5, label shift",0.512,revision1/canonical/block_scores_seed_avg.csv,target=active_reflective;block^=BBB,xgboost,1,mean
+"Section 7.1, effect sizes",0.07,rq4_effect_sizes.csv,indicator=rule_active_reflective|rule_sensing_intuitive|rule_sequential_global,hedges_g,1,minabs
+"Section 7.1, effect sizes",0.16,rq4_effect_sizes.csv,indicator=rule_active_reflective|rule_sensing_intuitive|rule_sequential_global,hedges_g,1,maxabs
+"Section 7.1, effect sizes",0.071,rq4_effect_sizes.csv,indicator=rule_active_reflective,hedges_g,1,value
+"Section 7.1, effect sizes",0.041,rq4_effect_sizes.csv,indicator=rule_active_reflective,g_ci_low,1,value
+"Section 7.1, effect sizes",0.102,rq4_effect_sizes.csv,indicator=rule_active_reflective,g_ci_high,1,value
+"Section 7.1, odds ratios",4.76,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=active_weeks,odds_ratio,1,value
+"Section 7.1, odds ratios",4.35,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=active_weeks,ci_low,1,value
+"Section 7.1, odds ratios",5.22,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=active_weeks,ci_high,1,value
+"Section 7.1, odds ratios",4.42,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=submissions,odds_ratio,1,value
+"Section 7.1, odds ratios",4.04,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=submissions,ci_low,1,value
+"Section 7.1, odds ratios",4.82,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_active_reflective;term=submissions,ci_high,1,value
+"Section 7.1, odds ratios",1.13,rq4_logistic_models.csv,model=M1_indicator_only;indicator=rule_sensing_intuitive;term=rule_sensing_intuitive,odds_ratio,1,value
+"Section 7.1, odds ratios",0.48,rq4_logistic_models.csv,model=M2_volume_controlled;indicator=rule_sensing_intuitive;term=rule_sensing_intuitive,odds_ratio,1,value
+"Section 7.1, decision point",11054,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,n_train,1,value
+"Section 7.1, decision point",11009,revision1/D_decision_point_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base,n_test,1,value
+"Section 7.1, decision point",0.0000,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,delta_auc,1,value
+"Section 7.1, decision point",-0.0026,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,boot_ci_low,1,value
+"Section 7.1, decision point",+0.0025,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,boot_ci_high,1,value
+"Section 7.1, decision point",+0.0022,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,delta_brier,1,value
+"Section 7.1, decision point",+0.0014,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,delta_auc,1,value
+"Section 7.1, decision point",0.0000,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,boot_ci_low,1,value
+"Section 7.1, decision point",0.0028,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_idx,boot_ci_high,1,value
+"Section 7.1, decision point",+0.015,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,delta_auc,1,value
+"Section 7.1, decision point",+0.024,revision1/D_decision_point_delta_auc.csv,decision_week=16;cohort=decision_point;outcome_coding=state_withdrawn_as_fail;model=base_clicktraj,delta_auc,1,value
+"Section 7.1, decision point",+0.005,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=paper_model_cohort_at_D;outcome_coding=state_withdrawn_as_fail;model=base_idx,delta_auc,1,value
+"Section 7.1, decision point",0.000,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=paper_model_cohort_at_D;outcome_coding=state_withdrawn_as_fail;model=base_idx,boot_ci_low,1,value
+"Section 7.1, decision point",0.009,revision1/D_decision_point_delta_auc.csv,decision_week=8;cohort=paper_model_cohort_at_D;outcome_coding=state_withdrawn_as_fail;model=base_idx,boot_ci_high,1,value
+"Section 8, label definitions",11.5,mapping_variants_reliability.csv,index=naz_processing|naz_perception|naz_input|active_reflective|sensing_intuitive|sequential_global|dd_share_G1|dd_share_G2|dd_G1_vs_G2|consumption_vs_interaction,share_pairs_class_changed,100,min
+"Section 8, label definitions",49.6,mapping_variants_reliability.csv,index=naz_processing|naz_perception|naz_input|active_reflective|sensing_intuitive|sequential_global|dd_share_G1|dd_share_G2|dd_G1_vs_G2|consumption_vs_interaction,share_pairs_class_changed,100,max
+"Section 8, label definitions",147170,revision1/canonical/robust/table_mapping_robustness.csv,label_definition=B_ours;index=sensing_intuitive,n_test,1,value
+"Section 8, label definitions",0.078,revision1/canonical/robust/table_mapping_robustness.csv,label_definition=B_ours;index=sensing_intuitive,best_minus_persistence,1,value
+"Section 9, EPM",0.190,table_epm_replication.csv,,icc,1,min
+"Section 9, EPM",0.360,table_epm_replication.csv,,icc,1,max
+"Section 9, EPM",60,table_epm_replication.csv,,session_change_rate,100,min
+"Section 9, EPM",66,table_epm_replication.csv,,session_change_rate,100,max
+"Section 9, EPM",90,table_epm_replication.csv,,share_learners_changing_once,100,min
+"Section 9, EPM",96,table_epm_replication.csv,,share_learners_changing_once,100,max
+"Section 9, EPM",-0.30,table_epm_replication.csv,,lag1_within_learner_r,1,min
+"Section 9, EPM",-0.21,table_epm_replication.csv,,lag1_within_learner_r,1,max
+"Section 9, EPM",0.31,table_epm_replication.csv,,persistence_f1,1,min
+"Section 9, EPM",0.39,table_epm_replication.csv,,persistence_f1,1,max
+"Section 9, EPM",0.47,table_epm_replication.csv,,null_within_learner_persistence,1,min
+"Section 9, EPM",0.53,table_epm_replication.csv,,null_within_learner_persistence,1,max

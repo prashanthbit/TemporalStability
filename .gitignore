@@ -1,0 +1,21 @@
+# The datasets are not redistributed here (see docs/DATA.md)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model checkpoints
+*.ckpt
+*.pt
+*.pth
+*.h5
+
+.DS_Store
+
+# Run logs from the shell drivers
+logs/

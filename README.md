@@ -5,8 +5,8 @@ Code and results for the paper *States, Not Traits? An Audit of the Temporal Sta
 The paper audits automatic learning-style detection on the Open University Learning
 Analytics Dataset (OULAD) and reports three findings: one Felder–Silverman dimension is
 supported by 161 clicks in the whole dataset, a second yields a label whose majority class
-alone scores 98.9% accuracy, and under a temporal split a naive persistence rule beats
-every clustering-then-classification pipeline tested. This repository is what those claims
+alone scores 98.9% accuracy, and under a temporal split no
+clustering-then-classification pipeline tested beats a naive persistence rule. This repository is what those claims
 rest on.
 
 ## Verify the paper's numbers in under a minute
@@ -17,21 +17,32 @@ No dataset download, no model training, no GPU:
 pip install pandas && python verify.py
 ```
 
-`verify.py` re-derives the paper's numbers from the raw pipeline output committed in
-`results/` and compares them with `results/paper_numbers.json`, which is the only file the
-manuscript quotes from. It checks:
+`verify.py` reads only the result files committed in `results/`.
 
-| Check | What it confirms |
+**The revised article.** [`results/reported_numbers.csv`](results/reported_numbers.csv) lists 541
+numbers as they are printed in the article, each with the result file, row and column it comes
+from. `verify.py` looks each one up, rounds it to the printed number of decimals and compares:
+
+| Part of the article | Numbers |
 |---|---|
-| Declared sources exist | all 45 files and scripts that `paper_numbers.json` names are present |
-| **Table 4 — 160 cells** | every macro-F1, balanced accuracy, κ and accuracy cell matches `results/table_main.csv` |
-| Table 3 | the class-change rates match `results/label_change_rates.csv` |
-| Table 5 — 24 shares | the SHAP feature-group shares match `results/shap_groups_*.csv` and sum to 1 |
-| Degenerate-label example | accuracy is never reported without macro-F1 and κ beside it |
-| Seeds | the five fixed seeds are recorded in the provenance block |
+| Table 2 (weekly movement of the indicators) | 16 |
+| Table 3 (schedule adjustment and event support, with its caption) | 39 |
+| Table 4 (forecasting the next week) | 69 |
+| Table 5 (design ladder) | 60 |
+| Table 6 (outcomes at a fixed decision point) | 42 |
+| Numbers quoted in the abstract, the text and Figure 1 | 315 |
 
-Expected output: `6 of 6 checks passed`, and a SHA-256 manifest of `results/` so you can
-confirm nothing was edited after the fact.
+Table 1 is from the cited literature. Differences and ranges that the text works out from table
+cells are not listed separately. `python verify.py --list` prints every number next to its source.
+
+**The submitted version.** Six further checks compare `results/paper_numbers.json`, the number file
+of the submitted version, with the original pipeline output, as in version 1.0.
+
+Expected output: `12 of 12 checks passed`, and a SHA-256 manifest of `results/`.
+
+**File paths.** The article gives some paths as `code/results/...`. `code/` is the root of this
+repository, so `code/results/revision1/canonical/table4_main.csv` is
+`results/revision1/canonical/table4_main.csv` here.
 
 Then run the unit tests for the audit package:
 
@@ -94,6 +105,9 @@ Environments"). It fixes two feature-processing errors and adds new analyses. Ev
 | Leave-module-out | `E_*.csv` | `e_leave_module_out.py` |
 | LaTeX of every revised table | `tex/` | `tex_tables.py`, `tex_tables_canon.py` |
 
+The supplementary material of the article (Tables S1-S17, Figure S1, Notes 1-4) is
+`results/supplement/supplementary-material.pdf`.
+
 `results/revision1/canonical/CANONICAL.md` lists every corrected number next to the
 submitted one. `results/revision1/REPORT.md` describes the new analyses.
 
@@ -106,10 +120,10 @@ make revision1        # or: make all   (original pipeline + EPM replication + re
 `PY=python` tells the shell runners which interpreter to use; by default they look for
 `./.venv/bin/python`.
 
-`verify.py` checks the numbers of the *submitted* version (`results/paper_numbers.json`).
-The corrected numbers of the revised version are in `results/revision1/canonical/`.
+## Where each element of the submitted version comes from
 
-## Where each paper element comes from
+Table and figure numbers in this section are those of the submitted version. For the revised
+article, see the table above.
 
 | Paper element | Command | Output file |
 |---|---|---|
@@ -127,7 +141,7 @@ The corrected numbers of the revised version are in `results/revision1/canonical
 | Supplement S1 (four label definitions) | `python mapping_variants.py`, `./run_mapping_robustness.sh`, `python table_mapping_robustness.py` | `results/table_mapping_robustness.csv` |
 | Supplement S1.3 (permutation nulls) | `./run_robustness_extras.sh && python table_mapping_robustness.py` | `results/table_permutation_null.csv` |
 | Supplement S2 (EPM replication) | `python epm_build.py && python epm_indices.py && python epm_forecast.py && python epm_report.py` | `results/table_epm_replication.csv` |
-| **Every number in the manuscript** | `python make_paper_numbers.py` | `results/paper_numbers.json` |
+| **Every number in the submitted manuscript** | `python make_paper_numbers.py` | `results/paper_numbers.json` |
 
 The full maps, including intermediate tables not quoted in the paper, are in
 [docs/PIPELINE.md](docs/PIPELINE.md).
@@ -158,7 +172,7 @@ python -m lsaudit.example_oulad           # worked example on OULAD: needs the p
 ## Repository layout
 
 ```
-verify.py                 independent check of the paper's numbers
+verify.py                 checks the printed numbers against results/
 config.py                 paths, the single global seed, the FSLSM activity-type mapping
 build_weekly.py           10.7M OULAD interaction rows -> 1.2M student-weeks
 feasibility.py            how much data stands behind each FSLSM dimension (Table 2)

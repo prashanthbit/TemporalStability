@@ -1,19 +1,26 @@
 #!/usr/bin/env python3
-"""Independently check the paper's numbers against the committed result tables.
+"""Check the paper's printed numbers against the committed result files.
 
 This needs no dataset download and no model training: it reads the CSV and JSON
-files in ``results/`` -- the raw output of the pipeline -- and re-derives the
-values that ``results/paper_numbers.json`` reports, which is the only file the
-manuscript quotes from.
+files in ``results/``, the raw output of the pipeline.
+
+1. Revised article: ``results/reported_numbers.csv`` lists the numbers printed in
+   Tables 2-6 and quoted in the text, each with the result file, row and column it
+   comes from. Each one is looked up again, rounded to the printed number of
+   decimals and compared.
+2. Submitted version: ``results/paper_numbers.json`` is compared with the original
+   pipeline output, as in version 1.0.
 
     python verify.py            # full check
     python verify.py --quiet    # one line per section
+    python verify.py --list     # also print every number of the revised article
 
 Exit status is 0 only if every check passes.
 """
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import sys
@@ -35,6 +42,69 @@ def close(a: float, b: float, tol: float = TOL) -> bool:
     return a is not None and b is not None and abs(float(a) - float(b)) <= tol
 
 
+# ------------------------------------------------------- A. the revised article
+_frames: dict[str, pd.DataFrame] = {}
+
+
+def rows_of(file: str, select: str) -> pd.DataFrame:
+    """The rows of a result file that match ``key=a|b;key^=prefix``."""
+    if file not in _frames:
+        _frames[file] = pd.read_csv(RESULTS / file, dtype=str, keep_default_na=False)
+    df = _frames[file]
+    for term in filter(None, select.split(";")):
+        key, want = term.split("=", 1)
+        if key.endswith("^"):
+            df = df[df[key[:-1]].str.startswith(want)]
+        else:
+            df = df[df[key].isin(want.split("|"))]
+    return df
+
+
+def look_up(ref: dict) -> float:
+    if ref["file"].endswith(".json"):
+        node = json.loads((RESULTS / ref["file"]).read_text())
+        for key in ref["column"].split("/"):
+            node = node[key]
+        value = float(node)
+    else:
+        df = rows_of(ref["file"], ref["select"])
+        values = pd.to_numeric(df[ref["column"]].replace("", "nan")).dropna()
+        if values.empty or (ref["op"] == "value" and len(values) != 1):
+            raise LookupError(f"{len(values)} rows match")
+        value = {"value": lambda v: v.iloc[0], "min": lambda v: v.min(), "max": lambda v: v.max(),
+                 "sum": lambda v: v.sum(), "range": lambda v: v.max() - v.min(),
+                 "mean": lambda v: v.mean(), "minabs": lambda v: v.abs().min(),
+                 "maxabs": lambda v: v.abs().max()}[ref["op"]](values)
+    return float(value) * float(ref["scale"])
+
+
+def check_article(show: bool = False) -> None:
+    """Every listed number equals its source at the printed number of decimals."""
+    with (RESULTS / "reported_numbers.csv").open(newline="") as f:
+        refs = list(csv.DictReader(f))
+    groups: dict[str, list[str]] = {}
+    sizes: dict[str, int] = {}
+    for ref in refs:
+        head = ref["where"].split(",")[0]
+        group = head if head.startswith("Table") else "Numbers quoted in the text"
+        bad = groups.setdefault(group, [])
+        sizes[group] = sizes.get(group, 0) + 1
+        decimals = len(ref["reported"].partition(".")[2])
+        try:
+            value = look_up(ref)
+            ok = abs(value - float(ref["reported"])) <= 0.5 * 10 ** -decimals + 1e-9
+            found = f"{value:.{decimals + 3}f}"
+        except Exception as exc:
+            ok, found = False, f"{type(exc).__name__}: {exc}"
+        if show:
+            print(f"{'ok ' if ok else 'BAD'} {ref['where']}: {ref['reported']} <- {found} ({ref['file']})")
+        if not ok:
+            bad.append(f"{ref['where']}: printed {ref['reported']}, {ref['file']} has {found}")
+    for group, bad in groups.items():
+        record(f"Revised article, {group} ({sizes[group]} values)", not bad, "; ".join(bad[:5]))
+
+
+# -------------------------------------------------- B. the submitted version
 # ---------------------------------------------------------------- 1. provenance
 def check_sources(pn: dict) -> None:
     """Every file paper_numbers.json claims to come from must be present."""
@@ -171,6 +241,7 @@ def manifest() -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--list", action="store_true", help="print every checked number")
     args = ap.parse_args()
 
     pn_path = RESULTS / "paper_numbers.json"
@@ -179,6 +250,11 @@ def main() -> int:
         return 2
     pn = json.loads(pn_path.read_text())
 
+    try:
+        check_article(args.list)
+    except Exception as exc:
+        record("Revised article", False, f"{type(exc).__name__}: {exc}")
+    first_submitted = len(checks)
     for fn in (check_sources, check_main_results, check_instability,
                check_shap, check_pathology, check_seeds):
         try:
@@ -186,8 +262,10 @@ def main() -> int:
         except Exception as exc:                        # a broken check is a failed check
             record(fn.__name__, False, f"{type(exc).__name__}: {exc}")
 
+    checks[first_submitted:] = [(f"Submitted version, {n}", ok, d) for n, ok, d in checks[first_submitted:]]
+
     width = max(len(n) for n, _, _ in checks)
-    print("\nVerifying the manuscript's numbers against results/\n" + "-" * (width + 10))
+    print("\nChecking the paper's numbers against results/\n" + "-" * (width + 10))
     for name, ok, detail in checks:
         print(f"{'PASS' if ok else 'FAIL'}  {name.ljust(width)}")
         if detail and (not ok or not args.quiet):

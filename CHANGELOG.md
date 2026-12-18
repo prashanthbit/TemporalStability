@@ -16,6 +16,8 @@
 - Added: `make epm` (EPM replication), now part of `make all`; clustering cost timings
   (`revision1/canon_cluster_cost.py`).
 - Added: `make revision1` and `make all`.
+- Changed: `make verify` now checks the numbers printed in the revised article
+  (`results/reported_numbers.csv`) as well as those of the submitted version.
 
 ## 1.0.0 — submitted version
 
